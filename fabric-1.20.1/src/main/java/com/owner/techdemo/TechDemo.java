@@ -1,5 +1,6 @@
 package com.owner.techdemo;
 
+import com.owner.techdemo.block.ModBlocks;
 import com.owner.techdemo.block.TechCoreBlock;
 import com.owner.techdemo.block.entity.ModBlockEntities;
 import com.owner.techdemo.item.EnergyChipItem;
@@ -25,19 +26,34 @@ public class TechDemo implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        // Demo 1: 核心方块 / 物品
         Registry.register(Registries.BLOCK, id("tech_core"), TECH_CORE);
         Registry.register(Registries.ITEM, id("tech_core"), new BlockItem(TECH_CORE, new Item.Settings()));
         Registry.register(Registries.ITEM, id("energy_chip"), ENERGY_CHIP);
 
-        // Demo 2: 注册方块实体类型
+        // Demo 3: 10 个新方块及其方块物品
+        ModBlocks.register();
+
+        // Demo 2 + 3: 方块实体类型
         ModBlockEntities.register();
 
+        // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
             entries.add(ENERGY_CHIP);
+            entries.add(ModBlocks.ADVANCED_HOPPER);
+            entries.add(ModBlocks.FAN);
+            entries.add(ModBlocks.CONVEYOR);
+            entries.add(ModBlocks.CARDBOARD);
+            entries.add(ModBlocks.PC_CASE);
+            entries.add(ModBlocks.WHEEL);
+            entries.add(ModBlocks.SUPER_MOTOR);
+            entries.add(ModBlocks.SHARED_CHEST);
+            entries.add(ModBlocks.TELEPORTER);
+            entries.add(ModBlocks.AXLE);
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Demo 2)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Demo 3)");
     }
 
     public static Identifier id(String path) {

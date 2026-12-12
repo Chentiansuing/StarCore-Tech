@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Generate blockstates and block models for StarCore Tech Demo 3 blocks."""
+import json
+import os
+import sys
+
+BLOCKS = [
+    "advanced_hopper", "fan", "conveyor", "cardboard", "pc_case",
+    "wheel", "super_motor", "shared_chest", "teleporter", "axle",
+]
+
+
+def write(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
+def main():
+    root = sys.argv[1] if len(sys.argv) > 1 else "."
+    for version in ("fabric-1.20.1", "fabric-1.20.4"):
+        assets = os.path.join(root, version, "src/main/resources/assets/starcoretech")
+        for name in BLOCKS:
+            # blockstate: single variant
+            state_path = os.path.join(assets, "blockstates", name + ".json")
+            write(state_path, {
+                "variants": {
+                    "": { "model": "starcoretech:block/" + name }
+                }
+            })
+            # model: cube with all six faces using the same texture
+            model_path = os.path.join(assets, "models/block", name + ".json")
+            tex = "starcoretech:block/" + name
+            write(model_path, {
+                "parent": "minecraft:block/cube_all",
+                "textures": { "all": tex }
+            })
+            # item model: references the block model
+            item_path = os.path.join(assets, "models/item", name + ".json")
+            write(item_path, {
+                "parent": "starcoretech:block/" + name
+            })
+    print(f"Generated blockstates/models for {len(BLOCKS)} blocks x 2 versions")
+
+
+if __name__ == "__main__":
+    main()

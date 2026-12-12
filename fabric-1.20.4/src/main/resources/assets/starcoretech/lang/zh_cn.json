@@ -1,5 +1,25 @@
 {
   "block.starcoretech.tech_core": "星核能量核心",
   "item.starcoretech.tech_core": "星核能量核心",
-  "item.starcoretech.energy_chip": "能量晶片"
+  "item.starcoretech.energy_chip": "能量晶片",
+  "block.starcoretech.advanced_hopper": "高级漏斗",
+  "item.starcoretech.advanced_hopper": "高级漏斗",
+  "block.starcoretech.fan": "风扇",
+  "item.starcoretech.fan": "风扇",
+  "block.starcoretech.conveyor": "传送带",
+  "item.starcoretech.conveyor": "传送带",
+  "block.starcoretech.cardboard": "纸壳",
+  "item.starcoretech.cardboard": "纸壳",
+  "block.starcoretech.pc_case": "初级电脑机箱",
+  "item.starcoretech.pc_case": "初级电脑机箱",
+  "block.starcoretech.wheel": "车轮",
+  "item.starcoretech.wheel": "车轮",
+  "block.starcoretech.super_motor": "超级马达",
+  "item.starcoretech.super_motor": "超级马达",
+  "block.starcoretech.shared_chest": "共享箱",
+  "item.starcoretech.shared_chest": "共享箱",
+  "block.starcoretech.teleporter": "传送器",
+  "item.starcoretech.teleporter": "传送器",
+  "block.starcoretech.axle": "机轴",
+  "item.starcoretech.axle": "机轴"
 }

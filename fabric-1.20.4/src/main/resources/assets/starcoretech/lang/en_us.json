@@ -1,5 +1,25 @@
 {
   "block.starcoretech.tech_core": "Tech Core",
   "item.starcoretech.tech_core": "Tech Core",
-  "item.starcoretech.energy_chip": "Energy Chip"
+  "item.starcoretech.energy_chip": "Energy Chip",
+  "block.starcoretech.advanced_hopper": "Advanced Hopper",
+  "item.starcoretech.advanced_hopper": "Advanced Hopper",
+  "block.starcoretech.fan": "Fan",
+  "item.starcoretech.fan": "Fan",
+  "block.starcoretech.conveyor": "Conveyor Belt",
+  "item.starcoretech.conveyor": "Conveyor Belt",
+  "block.starcoretech.cardboard": "Cardboard",
+  "item.starcoretech.cardboard": "Cardboard",
+  "block.starcoretech.pc_case": "Basic PC Case",
+  "item.starcoretech.pc_case": "Basic PC Case",
+  "block.starcoretech.wheel": "Wheel",
+  "item.starcoretech.wheel": "Wheel",
+  "block.starcoretech.super_motor": "Super Motor",
+  "item.starcoretech.super_motor": "Super Motor",
+  "block.starcoretech.shared_chest": "Shared Chest",
+  "item.starcoretech.shared_chest": "Shared Chest",
+  "block.starcoretech.teleporter": "Teleporter",
+  "item.starcoretech.teleporter": "Teleporter",
+  "block.starcoretech.axle": "Axle",
+  "item.starcoretech.axle": "Axle"
 }

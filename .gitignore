@@ -19,3 +19,6 @@ Thumbs.db
 *.class
 *.log
 .workbuddy/
+
+# temp preview
+texture_preview.png
