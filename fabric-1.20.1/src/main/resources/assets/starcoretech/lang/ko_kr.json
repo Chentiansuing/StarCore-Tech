@@ -75,5 +75,7 @@
   "block.starcoretech.gear_item": "Gear (Item)",
   "item.starcoretech.gear_item": "Gear (Item)",
   "block.starcoretech.lock_item": "Lock (Item)",
-  "item.starcoretech.lock_item": "Lock (Item)"
+  "item.starcoretech.lock_item": "Lock (Item)",
+  "key.starcoretech.ponder": "사색 (길게 누르기)",
+  "category.starcoretech.ponder": "StarCore Tech"
 }

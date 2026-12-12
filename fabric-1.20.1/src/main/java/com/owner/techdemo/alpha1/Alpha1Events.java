@@ -52,6 +52,19 @@ public final class Alpha1Events {
                         openGui(p, Text.literal("StarCore 终端"));
                         return 1;
                     }))
+                    // Ponder 思索系统（对标 Create）：/starcore ponder [方块名]，无参数打开索引
+                    .then(literal("ponder").executes(ctx -> {
+                        PlayerEntity p = ctx.getSource().getPlayerOrThrow();
+                        p.useBook(com.owner.techdemo.ponder.PonderIndex.create(), net.minecraft.util.Hand.MAIN_HAND);
+                        ctx.getSource().sendMessage(Text.literal("§b[思索] 已打开 Ponder 索引 — 准星指向方块长按 W 查看教程"));
+                        return 1;
+                    })
+                    .then(argument("target", com.mojang.brigadier.arguments.StringArgumentType.string()).executes(ctx -> {
+                        PlayerEntity p = ctx.getSource().getPlayerOrThrow();
+                        String target = com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "target");
+                        p.useBook(com.owner.techdemo.ponder.PonderRegistry.bookFor(target), net.minecraft.util.Hand.MAIN_HAND);
+                        return 1;
+                    })))
             );
         });
 
@@ -78,7 +91,7 @@ public final class Alpha1Events {
             return TypedActionResult.pass(stack);
         });
 
-        // === 方块右击：齿轮网络 / GUI（机器方块打开界面） / 思索给经验 ===
+        // === 方块右击：齿轮网络 / GUI / 思索索引（对标 Create Ponder） ===
         UseBlockCallback.EVENT.register((player, world, hand, hit) -> {
             BlockEntity be = world.getBlockEntity(hit.getBlockPos());
             if (world.isClient) return ActionResult.PASS;
@@ -88,8 +101,8 @@ public final class Alpha1Events {
                 return ActionResult.SUCCESS;
             }
             if (st.isOf(Alpha1Blocks.PONDER)) {
-                player.addExperience(5);
-                player.sendMessage(Text.literal("§b[思索] 获得 5 点经验"), false);
+                // 对标机械动力 Create 的 Ponder：右击打开思索索引手册
+                player.useBook(com.owner.techdemo.ponder.PonderIndex.create(), hand);
                 return ActionResult.SUCCESS;
             }
             if (be instanceof MachineBlockEntity mb) {

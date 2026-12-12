@@ -125,5 +125,7 @@
   "block.starcoretech.npc_worker": "NPC Worker",
   "item.starcoretech.npc_worker": "NPC Worker",
   "block.starcoretech.cable_item": "Cable",
-  "item.starcoretech.cable_item": "Cable"
+  "item.starcoretech.cable_item": "Cable",
+  "key.starcoretech.ponder": "Ponder (hold)",
+  "category.starcoretech.ponder": "StarCore Tech"
 }

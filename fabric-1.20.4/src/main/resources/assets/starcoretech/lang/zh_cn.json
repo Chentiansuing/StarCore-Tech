@@ -125,5 +125,7 @@
   "block.starcoretech.npc_worker": "NPC工人",
   "item.starcoretech.npc_worker": "NPC工人",
   "block.starcoretech.cable_item": "钢缆(物品)",
-  "item.starcoretech.cable_item": "钢缆(物品)"
+  "item.starcoretech.cable_item": "钢缆(物品)",
+  "key.starcoretech.ponder": "思索（长按）",
+  "category.starcoretech.ponder": "星核科技"
 }
