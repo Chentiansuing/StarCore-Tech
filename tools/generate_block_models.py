@@ -21,6 +21,11 @@ BLOCKS = [
     "connector", "large_gear", "gear_item", "excavator", "vacuum_hopper",
     "fast_redstone", "oil_drum", "steam_engine", "power_axle", "crusher_wheel",
     "water_wheel", "windmill_fan", "npc_worker",
+    # Alpha 2
+    "computer", "network_core", "network_cable", "energy_wire",
+    "energy_distributor", "fluid_pipe", "fluid_pump", "fluid_valve",
+    "machine_frame", "machine_core", "conveyor_v2", "item_splitter",
+    "item_merger", "network_terminal", "logic_gate", "sensor", "charger_station",
 ]
 
 

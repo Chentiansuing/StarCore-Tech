@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **Alpha 1** 阶段：59 个方块/物品 + 统一存储 + 电力/传动网络 + GUI + 配置 + 命令 + NPC + 8 种语言 + 手绘像素纹理。
+当前处于 **Alpha 2** 阶段：76 个方块/物品 + **真正的 BFS 网络系统**（能量/流体/数据/机械）+ 可用电脑 + 可建造机械 + 传送带 + 8 种语言 + 手绘像素纹理。
 
 ## 支持版本
 
@@ -21,9 +21,25 @@
 - [x] **Demo 4**：存储系统大扩充（三级电池 + 54 格箱 + 流体罐）、功能逻辑（漏斗吸吐 / 传送带推进 / 传送器 / 自动熔炉）、Apache 2.0
 - [x] **Pre-Alpha 1**：20 项新内容（19 方块/物品 + 模组更新通知系统），全部带功能
 - [x] **Alpha 1**：25 项新内容（电力/传动/工具/载具 + GUI + 配置 + 命令 + NPC + 8 种语言）
-- [ ] 能量网络与管道传输、多方块机器 GUI、JEI / REI 兼容
+- [x] **Alpha 2**：能量网络与管道传输（BFS 图搜索）+ 可用电脑 + 可建造机械 + 高速传送带 + 17 个新方块
+- [ ] 多方块机器 GUI、JEI / REI 兼容
 
 ## 内容一览
+
+### Alpha 2 — 网络系统（真正的图搜索）
+| 类别 | 内容 | 功能 |
+|---|---|---|
+| **核心算法** | `NetworkManager` | **BFS 广度优先搜索**找出同类型连通网络，双向连接判定，每 20tick 重算 |
+| **网络类型** | `NetworkType` | 能量 / 流体 / 数据 / 机械 四大网络 |
+| **可用电脑** | `computer` | 数据网络服务器，GUI 显示网络诊断（节点数/产出/消耗/运行周期/上次命令），缓存 NBT |
+| 数据网络 | 网络核心/电缆/终端 | 组成数据网络，终端右击显示统计，传感器按节点数发红石信号 |
+| 能量网络 | 能量导线/分配器/充电站 | BFS 连通后按节点平均分配能量 |
+| 流体网络 | 流体管道/泵/阀门 | BFS 连通的流体传输网络 |
+| 可建造机械 | 机械框架/机械核心 | 相邻框架组成装配体，机械网络供能后 9 格库存可用 |
+| 高速传送带 | `conveyor_v2` | 5 档速度可调（潜行右击），推动物品实体，记录运送数量 |
+| 物流 | 物品分流器/合并器 | 物流网络节点 |
+| 逻辑 | 逻辑门/传感器 | 红石逻辑与网络感知 |
+| **命令** | `/network scan` | 扫描脚下四种网络节点数；`/network diag` 查电脑；`/network type <类型>` 查指定网络 |
 
 ### Alpha 1 — 25 项新内容（全部有功能）
 | 类别 | 内容 | 功能 |
@@ -90,7 +106,7 @@
 - **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 兼容 1.20.1/1.20.4
 - **Demo 3**：高级漏斗/共享箱/传送带/传送器的 BlockEntity + NBT
 
-共 **59 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_textures_a1.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
+共 **76 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_textures_a1.py`、`tools/generate_textures_a2.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
 
 ## 构建
 
@@ -100,7 +116,7 @@
 gradlew build
 ```
 
-产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 74 个 class + 59 张纹理 + 8 种语言）。
+产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 97 个 class + 76 张纹理 + 8 种语言）。
 
 ## 许可
 
