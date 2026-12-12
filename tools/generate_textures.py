@@ -226,6 +226,79 @@ def axle():
     return px
 
 
+def large_chest():
+    px = blank(*(132, 88, 48, 255))
+    for y in range(SIZE):
+        for x in range(SIZE):
+            if (x + y) % 4 == 0:
+                setp(px, x, y, (112, 72, 40, 255))
+    rect(px, 0, 0, 15, 2, (96, 60, 32, 255))
+    rect(px, 0, 3, 15, 3, GOLD)
+    rect(px, 0, 13, 15, 15, (96, 60, 32, 255))
+    rect(px, 6, 6, 9, 9, IRON_LT)          # lock
+    setp(px, 7, 7, CYAN)
+    setp(px, 8, 8, CYAN)
+    for x in (1, 7, 13):                     # triple bands (54 slots)
+        rect(px, x, 4, x, 12, GOLD)
+    return px
+
+
+def battery(tier_color):
+    px = blank(*DARK)
+    rect(px, 2, 1, 13, 14, STEEL)
+    rect(px, 3, 2, 12, 13, (28, 32, 36, 255))
+    rect(px, 4, 3, 11, 4, tier_color)       # charge bar top
+    rect(px, 4, 11, 11, 12, tier_color)     # charge bar bottom
+    rect(px, 6, 5, 9, 10, tier_color)       # core glow
+    setp(px, 7, 6, (255, 255, 255, 255))
+    setp(px, 8, 7, (255, 255, 255, 255))
+    rect(px, 0, 6, 1, 9, IRON_LT)           # terminals
+    rect(px, 14, 6, 15, 9, IRON_LT)
+    return px
+
+
+def battery_basic():
+    return battery(GREEN)
+
+
+def battery_advanced():
+    return battery(BLUE)
+
+
+def battery_ultimate():
+    return battery((200, 80, 220, 255))
+
+
+def fluid_tank():
+    px = blank(*STEEL)
+    rect(px, 2, 0, 13, 15, (48, 60, 72, 255))    # glass body
+    rect(px, 4, 6, 11, 14, (64, 140, 200, 255))  # fluid level
+    rect(px, 4, 6, 11, 6, CYAN)                   # surface
+    rect(px, 0, 0, 15, 1, IRON_LT)                # metal rims
+    rect(px, 0, 14, 15, 15, IRON_LT)
+    rect(px, 0, 0, 1, 15, IRON_LT)
+    rect(px, 14, 0, 15, 15, IRON_LT)
+    for y in (3, 9):
+        setp(px, 3, y, IRON_LT)
+        setp(px, 12, y, IRON_LT)
+    return px
+
+
+def auto_furnace():
+    px = blank(*(110, 110, 114, 255))
+    for y in range(SIZE):
+        for x in range(SIZE):
+            if (x + y) % 6 == 0:
+                setp(px, x, y, (96, 96, 100, 255))
+    rect(px, 1, 1, 14, 14, (88, 88, 92, 255))
+    rect(px, 3, 4, 12, 10, DARK)                   # furnace mouth
+    rect(px, 4, 7, 11, 10, (220, 96, 32, 255))     # fire
+    rect(px, 5, 8, 10, 9, (255, 180, 48, 255))
+    rect(px, 3, 12, 12, 13, IRON_LT)               # energy slot
+    rect(px, 11, 2, 13, 3, GREEN)                  # power LED
+    return px
+
+
 TEXTURES = {
     "advanced_hopper": advanced_hopper,
     "fan": fan,
@@ -237,6 +310,12 @@ TEXTURES = {
     "shared_chest": shared_chest,
     "teleporter": teleporter,
     "axle": axle,
+    "large_chest": large_chest,
+    "battery_basic": battery_basic,
+    "battery_advanced": battery_advanced,
+    "battery_ultimate": battery_ultimate,
+    "fluid_tank": fluid_tank,
+    "auto_furnace": auto_furnace,
 }
 
 
@@ -249,7 +328,7 @@ def main():
         for name, gen in TEXTURES.items():
             png(os.path.join(tex_dir, name + ".png"), gen())
             count += 1
-    print(f"Generated {count} textures (10 blocks x 2 versions)")
+    print(f"Generated {count} textures ({len(TEXTURES)} blocks x 2 versions)")
 
 
 if __name__ == "__main__":

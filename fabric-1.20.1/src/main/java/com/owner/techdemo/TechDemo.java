@@ -51,9 +51,16 @@ public class TechDemo implements ModInitializer {
             entries.add(ModBlocks.SHARED_CHEST);
             entries.add(ModBlocks.TELEPORTER);
             entries.add(ModBlocks.AXLE);
+            // Demo 4: 存储与功能机器
+            entries.add(ModBlocks.LARGE_CHEST);
+            entries.add(ModBlocks.BATTERY_BASIC);
+            entries.add(ModBlocks.BATTERY_ADVANCED);
+            entries.add(ModBlocks.BATTERY_ULTIMATE);
+            entries.add(ModBlocks.FLUID_TANK);
+            entries.add(ModBlocks.AUTO_FURNACE);
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Demo 3)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Demo 4)");
     }
 
     public static Identifier id(String path) {

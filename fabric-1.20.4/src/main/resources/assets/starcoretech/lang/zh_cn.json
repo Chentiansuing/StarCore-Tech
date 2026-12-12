@@ -21,5 +21,17 @@
   "block.starcoretech.teleporter": "传送器",
   "item.starcoretech.teleporter": "传送器",
   "block.starcoretech.axle": "机轴",
-  "item.starcoretech.axle": "机轴"
+  "item.starcoretech.axle": "机轴",
+  "block.starcoretech.large_chest": "大箱子",
+  "item.starcoretech.large_chest": "大箱子",
+  "block.starcoretech.battery_basic": "基础电池",
+  "item.starcoretech.battery_basic": "基础电池",
+  "block.starcoretech.battery_advanced": "高级电池",
+  "item.starcoretech.battery_advanced": "高级电池",
+  "block.starcoretech.battery_ultimate": "终极电池",
+  "item.starcoretech.battery_ultimate": "终极电池",
+  "block.starcoretech.fluid_tank": "流体储罐",
+  "item.starcoretech.fluid_tank": "流体储罐",
+  "block.starcoretech.auto_furnace": "自动熔炉",
+  "item.starcoretech.auto_furnace": "自动熔炉"
 }

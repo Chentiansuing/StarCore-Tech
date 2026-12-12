@@ -21,5 +21,17 @@
   "block.starcoretech.teleporter": "Teleporter",
   "item.starcoretech.teleporter": "Teleporter",
   "block.starcoretech.axle": "Axle",
-  "item.starcoretech.axle": "Axle"
+  "item.starcoretech.axle": "Axle",
+  "block.starcoretech.large_chest": "Large Chest",
+  "item.starcoretech.large_chest": "Large Chest",
+  "block.starcoretech.battery_basic": "Basic Battery",
+  "item.starcoretech.battery_basic": "Basic Battery",
+  "block.starcoretech.battery_advanced": "Advanced Battery",
+  "item.starcoretech.battery_advanced": "Advanced Battery",
+  "block.starcoretech.battery_ultimate": "Ultimate Battery",
+  "item.starcoretech.battery_ultimate": "Ultimate Battery",
+  "block.starcoretech.fluid_tank": "Fluid Tank",
+  "item.starcoretech.fluid_tank": "Fluid Tank",
+  "block.starcoretech.auto_furnace": "Auto Furnace",
+  "item.starcoretech.auto_furnace": "Auto Furnace"
 }

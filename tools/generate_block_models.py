@@ -7,6 +7,9 @@ import sys
 BLOCKS = [
     "advanced_hopper", "fan", "conveyor", "cardboard", "pc_case",
     "wheel", "super_motor", "shared_chest", "teleporter", "axle",
+    # Demo 4
+    "large_chest", "battery_basic", "battery_advanced", "battery_ultimate",
+    "fluid_tank", "auto_furnace",
 ]
 
 

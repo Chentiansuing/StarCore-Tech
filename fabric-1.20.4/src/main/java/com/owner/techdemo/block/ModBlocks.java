@@ -1,6 +1,7 @@
 package com.owner.techdemo.block;
 
 import com.owner.techdemo.TechDemo;
+import com.owner.techdemo.storage.StorageTier;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.block.Block;
 import net.minecraft.block.MapColor;
@@ -28,6 +29,14 @@ public final class ModBlocks {
     public static final Block SUPER_MOTOR = simple(5.0F, MapColor.ORANGE);
     public static final Block AXLE = simple(5.0F, MapColor.IRON_GRAY);
 
+    // Demo 4: 存储大扩充 + 功能机器
+    public static final Block LARGE_CHEST = new LargeChestBlock();
+    public static final Block BATTERY_BASIC = new BatteryBlock(StorageTier.BASIC);
+    public static final Block BATTERY_ADVANCED = new BatteryBlock(StorageTier.ADVANCED);
+    public static final Block BATTERY_ULTIMATE = new BatteryBlock(StorageTier.ULTIMATE);
+    public static final Block FLUID_TANK = new FluidTankBlock();
+    public static final Block AUTO_FURNACE = new AutoFurnaceBlock();
+
     private static Block simple(float hardness, MapColor color) {
         return new Block(FabricBlockSettings.create().hardness(hardness).resistance(hardness * 2).mapColor(color));
     }
@@ -43,6 +52,13 @@ public final class ModBlocks {
         register("wheel", WHEEL);
         register("super_motor", SUPER_MOTOR);
         register("axle", AXLE);
+        // Demo 4
+        register("large_chest", LARGE_CHEST);
+        register("battery_basic", BATTERY_BASIC);
+        register("battery_advanced", BATTERY_ADVANCED);
+        register("battery_ultimate", BATTERY_ULTIMATE);
+        register("fluid_tank", FLUID_TANK);
+        register("auto_furnace", AUTO_FURNACE);
     }
 
     private static void register(String path, Block block) {
