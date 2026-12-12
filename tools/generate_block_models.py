@@ -15,6 +15,12 @@ BLOCKS = [
     "cable", "pipe", "lamp", "parking_space", "bicycle", "mega_shared_chest",
     "lock", "power_station", "fast_redstone_repeater", "block_heater", "gear",
     "max_tnt", "explosion_suppressor", "pull_rope", "portable_teleporter",
+    # Alpha 1
+    "battery_tier1", "battery_tier2", "charger", "ponder", "steel_cable",
+    "cart", "snowplow", "disc_star", "disc_note", "disc_sun", "factory_power",
+    "connector", "large_gear", "gear_item", "excavator", "vacuum_hopper",
+    "fast_redstone", "oil_drum", "steam_engine", "power_axle", "crusher_wheel",
+    "water_wheel", "windmill_fan", "npc_worker",
 ]
 
 
