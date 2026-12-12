@@ -22,11 +22,11 @@ public final class ModBlocks {
     public static final Block TELEPORTER = new TeleporterBlock();
 
     // 特性 / 材质方块
-    public static final Block CARDBOARD = simple(3.0F, MapColor.SAND);
+    public static final Block CARDBOARD = simple(3.0F, MapColor.PALE_YELLOW);
     public static final Block PC_CASE = simple(4.0F, MapColor.GRAY);
     public static final Block WHEEL = simple(2.5F, MapColor.BLACK);
     public static final Block SUPER_MOTOR = simple(5.0F, MapColor.ORANGE);
-    public static final Block AXLE = simple(5.0F, MapColor.IRON);
+    public static final Block AXLE = simple(5.0F, MapColor.IRON_GRAY);
 
     private static Block simple(float hardness, MapColor color) {
         return new Block(FabricBlockSettings.create().hardness(hardness).resistance(hardness * 2).mapColor(color));

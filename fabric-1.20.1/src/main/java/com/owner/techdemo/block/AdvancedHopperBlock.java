@@ -18,7 +18,7 @@ import org.jetbrains.annotations.Nullable;
 public class AdvancedHopperBlock extends Block implements BlockEntityProvider {
 
     public AdvancedHopperBlock() {
-        super(FabricBlockSettings.create().hardness(4.0F).resistance(8.0F).mapColor(MapColor.IRON));
+        super(FabricBlockSettings.create().hardness(4.0F).resistance(8.0F).mapColor(MapColor.IRON_GRAY));
     }
 
     @Nullable

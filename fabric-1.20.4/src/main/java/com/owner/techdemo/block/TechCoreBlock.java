@@ -24,7 +24,7 @@ public class TechCoreBlock extends Block implements BlockEntityProvider {
                 .hardness(3.0F)
                 .resistance(6.0F)
                 .luminance(12)
-                .mapColor(MapColor.IRON));
+                .mapColor(MapColor.IRON_GRAY));
     }
 
     @Nullable

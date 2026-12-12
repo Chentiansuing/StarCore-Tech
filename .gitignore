@@ -22,3 +22,12 @@ Thumbs.db
 
 # temp preview
 texture_preview.png
+
+# local Gradle distribution (downloaded for builds)
+.gradle-dist/
+
+# WorkBuddy internal files
+*.miora
+
+# JVM crash logs
+hs_err_pid*.log

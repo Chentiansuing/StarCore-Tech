@@ -17,7 +17,7 @@ import org.jetbrains.annotations.Nullable;
 public class ConveyorBlock extends Block implements BlockEntityProvider {
 
     public ConveyorBlock() {
-        super(FabricBlockSettings.create().hardness(2.5F).resistance(5.0F).mapColor(MapColor.IRON));
+        super(FabricBlockSettings.create().hardness(2.5F).resistance(5.0F).mapColor(MapColor.IRON_GRAY));
     }
 
     @Nullable
