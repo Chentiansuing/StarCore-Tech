@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "starcoretech",
+  "version": "${version}",
+  "name": "StarCore Tech",
+  "description": "科技与自动化大型模组 - 最小可运行 Demo (Fabric 1.20.4)",
+  "authors": [
+    "Owner"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.owner.techdemo.TechDemo"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.20.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
