@@ -10,6 +10,11 @@ BLOCKS = [
     # Demo 4
     "large_chest", "battery_basic", "battery_advanced", "battery_ultimate",
     "fluid_tank", "auto_furnace",
+    # Pre-Alpha 1
+    "item_viewer", "advanced_furnace", "explosion_generator", "mid_pc_case",
+    "cable", "pipe", "lamp", "parking_space", "bicycle", "mega_shared_chest",
+    "lock", "power_station", "fast_redstone_repeater", "block_heater", "gear",
+    "max_tnt", "explosion_suppressor", "pull_rope", "portable_teleporter",
 ]
 
 

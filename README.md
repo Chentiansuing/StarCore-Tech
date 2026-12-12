@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **Demo 4** 阶段：16 个方块 + 统一存储系统 + 实际功能逻辑 + 手绘像素纹理。
+当前处于 **Pre-Alpha 1** 阶段：35 个方块/物品 + 统一存储 + 功能机器 + 事件系统 + 手绘像素纹理。
 
 ## 支持版本
 
@@ -13,42 +13,55 @@
 
 模组 ID：`starcoretech`　版本：`0.1.0`
 
-## Demo 进度
+## 开发进度
 
 - [x] **Demo 1**：项目骨架、方块 / 物品注册、合成配方、双语翻译、创造标签页
 - [x] **Demo 2**：能量存储系统（`EnergyStorage`）、方块实体（每 tick 发电 + NBT）、多方块结构框架
 - [x] **Demo 3**：10 个新方块 + 16×16 手绘像素纹理 + 4 个功能方块实体
-- [x] **Demo 4**：存储系统大扩充（统一 API + 三级电池 + 54 格箱 + 流体罐）、实际功能逻辑（漏斗吸吐 / 传送带推进 / 传送器实体传送 / 自动熔炉）、许可证切换 Apache 2.0
+- [x] **Demo 4**：存储系统大扩充（三级电池 + 54 格箱 + 流体罐）、功能逻辑（漏斗吸吐 / 传送带推进 / 传送器 / 自动熔炉）、Apache 2.0
+- [x] **Pre-Alpha 1**：20 项新内容（19 方块/物品 + 模组更新通知系统），全部带功能
 - [ ] 能量网络与管道传输、多方块机器 GUI、JEI / REI 兼容
 
 ## 内容一览
 
+### Pre-Alpha 1 — 20 项新内容（全部有功能）
+| 内容 | ID | 实际功能 |
+|---|---|---|
+| 物品查看器 | `item_viewer` | 右击显示相邻容器物品存量，结果写入 NBT |
+| 高级熔炉 | `advanced_furnace` | 6 格输入，能量驱动，烧炼速度 3×，NBT |
+| 爆炸发生器 | `explosion_generator` | 红石脉冲触发，可配置当量（0.5~20），带冷却 |
+| 中级电脑机箱 | `mid_pc_case` | 硬化的科技方块 |
+| 电线 | `cable` | 轻量导电方块（能量网络打底） |
+| 管道 | `pipe` | 轻量流体方块（流体网络打底） |
+| 灯 | `lamp` | 亮度 15 的发光方块 |
+| 停车位 | `parking_space` | 载具停放标记方块 |
+| 自行车 | `bicycle` | 右击获得 30 秒速度 III |
+| 超大型共享箱子 | `mega_shared_chest` | **108 格**存储 + owner 锁定字段，NBT |
+| 锁 | `lock` / `lock_item` | 高抗性方块 + 右击锁定提示物品 |
+| **模组更新通知** | 系统 | 玩家进服时推送版本通知（Fabric 事件） |
+| 发电站 | `power_station` | 500 能量/t 产出，500万容量，NBT |
+| 高速红石中继器 | `fast_redstone_repeater` | 恒定输出 15 级红石信号 |
+| 方块加热器 | `block_heater` | 每 tick 加热上方方块（冰→水、沙→玻璃等） |
+| 齿轮 | `gear` / `gear_item` | 传动方块 + 右击获得急迫 II 的物品 |
+| Max-TNT | `max_tnt` | 红石激活产生 12.0 当量超大爆炸，可被抑制器抵消 |
+| 爆炸抑制器 | `explosion_suppressor` | 8 格范围内抵消 Max-TNT 爆炸 |
+| 拉绳 | `pull_rope` | 红石激活时全服广播触发消息 |
+| 便携传送器 | `portable_teleporter` | 右击传送到当前坐标的地表 |
+
 ### 存储系统（Demo 4 核心）
 | 存储类型 | API | 实现 |
 |---|---|---|
-| 物品 | `SimpleInventory` | 9 格漏斗 / 27 格共享箱 / **54 格大箱子** |
-| 能量 | `EnergyStorage` | 能量核心 + **三级电池**（10万/40万/160万，按 tier 倍率，自发充电） |
-| 流体 | `FluidStorage` | **流体储罐**（8 桶，支持 insert/extract/NBT） |
-| 分级 | `StorageTier` | BASIC/ADVANCED/ULTIMATE 统一描述存储层级 |
+| 物品 | `SimpleInventory` | 9 格漏斗 / 27 格共享箱 / 54 格大箱子 / **108 格超大型箱** |
+| 能量 | `EnergyStorage` | 能量核心 + 三级电池 + **发电站**（500/t） |
+| 流体 | `FluidStorage` | 流体储罐（8 桶） |
+| 分级 | `StorageTier` | BASIC/ADVANCED/ULTIMATE 统一层级 |
 
-### Demo 4 功能机器
-| 方块 | ID | 实际功能 |
-|---|---|---|
-| 大箱子 | `large_chest` | 54 格物品存储，NBT 持久化 |
-| 基础/高级/终极电池 | `battery_*` | 分级容量 + 每 tick 自发充电 + NBT |
-| 流体储罐 | `fluid_tank` | 8 桶流体存储，NBT 持久化 |
-| 自动熔炉 | `auto_furnace` | 消耗能量推进烧炼进度，4 格库存 + NBT |
+### 功能逻辑
+- **Pre-Alpha 1**：`PA1Events`（UseItemCallback 物品右击 + UseBlockCallback 查看器 + JOIN 更新通知）、`PA1Logic`（爆炸/加热/抑制/拉绳）
+- **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 兼容 1.20.1/1.20.4
+- **Demo 3**：高级漏斗/共享箱/传送带/传送器的 BlockEntity + NBT
 
-### 实际功能逻辑（Demo 4 新接）
-- **高级漏斗**：每 tick 从上方容器/掉落物提取物品，向下方容器输出（`MachineLogic.hopperTick`）
-- **传送带**：推动上方物品实体沿朝向移动（`MachineLogic.conveyorTick`）
-- **传送器**：激活状态下把踩上去的实体传送到目标坐标（`MachineLogic.teleporterTick`）
-- **机器基类**：`MachineBlock<E>` 统一处理 BlockEntity + ticker 类型校验，兼容 1.20.1/1.20.4
-
-### Demo 3 — 10 个功能方块
-高级漏斗、风扇、传送带、纸壳、初级电脑机箱、车轮、超级马达、共享箱、传送器、机轴（均带 16×16 手绘纹理）
-
-全部 16 个方块的纹理可通过 `tools/generate_textures.py` 与 `tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
+共 **35 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
 
 ## 构建
 
@@ -58,7 +71,7 @@
 gradlew build
 ```
 
-产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（30 个 class + 16 张纹理的 jar）。
+产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 52 个 class + 35 张纹理）。
 
 ## 许可
 
