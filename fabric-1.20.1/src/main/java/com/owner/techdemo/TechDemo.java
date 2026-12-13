@@ -64,6 +64,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha4.Alpha4BlockEntities.register();
         com.owner.techdemo.alpha4.Alpha4Events.register();
 
+        // Beta 1 (Future-Platform): 成就/传送门/升级站/量子存储/自动采矿
+        com.owner.techdemo.beta1.Beta1Blocks.register();
+        com.owner.techdemo.beta1.Beta1BlockEntities.register();
+        com.owner.techdemo.beta1.Beta1Items.register();
+        com.owner.techdemo.beta1.Beta1Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -93,7 +99,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Alpha 4)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Beta 1 / Future-Platform)");
     }
 
     public static Identifier id(String path) {
