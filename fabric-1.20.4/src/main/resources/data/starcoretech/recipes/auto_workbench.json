@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "starcoretech:circuit_board"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:auto_workbench",
+    "count": 1
+  }
+}

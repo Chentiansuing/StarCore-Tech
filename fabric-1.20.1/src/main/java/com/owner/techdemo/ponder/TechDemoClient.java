@@ -27,6 +27,11 @@ public class TechDemoClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        // Alpha 4: 注册多方块工厂 GUI 客户端界面
+        net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
+                com.owner.techdemo.alpha4.TechDemoIds.FACTORY_SCREEN_HANDLER,
+                com.owner.techdemo.alpha4.gui.FactoryScreen::new);
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
             if (mc.player == null || mc.world == null) { holdTicks = 0; return; }

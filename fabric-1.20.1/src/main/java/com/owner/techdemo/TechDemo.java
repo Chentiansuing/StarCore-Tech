@@ -85,6 +85,12 @@ public class TechDemo implements ModInitializer {
             entries.add(ModBlocks.BATTERY_ULTIMATE);
             entries.add(ModBlocks.FLUID_TANK);
             entries.add(ModBlocks.AUTO_FURNACE);
+            // Pre-Beta 1: 自动把所有本模组物品加入创造标签（142 个，永不再漏）
+            net.minecraft.registry.Registries.ITEM.forEach(item -> {
+                if (net.minecraft.registry.Registries.ITEM.getId(item).getNamespace().equals(MOD_ID)) {
+                    entries.add(item);
+                }
+            });
         });
 
         System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Alpha 4)");

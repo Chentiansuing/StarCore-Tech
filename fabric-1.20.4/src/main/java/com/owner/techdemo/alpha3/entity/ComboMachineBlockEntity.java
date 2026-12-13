@@ -78,7 +78,14 @@ public class ComboMachineBlockEntity extends BlockEntity {
                 for (int i = 0; i < SLOTS - 1; i++) {
                     ItemStack in = be.inventory.getStack(i);
                     if (!in.isEmpty()) {
-                        ItemStack out = be.outputFor(in);
+                        // Pre-Beta 1 系统集成：优先走 Alpha4 自定义配方系统
+                        com.owner.techdemo.alpha4.recipe.MachineRecipe.Kind rk =
+                                be.kind.contains("crush") || be.kind.equals("pulverizer") ? com.owner.techdemo.alpha4.recipe.MachineRecipe.Kind.CRUSHING
+                                : be.kind.contains("furnace") || be.kind.equals("smelter") ? com.owner.techdemo.alpha4.recipe.MachineRecipe.Kind.REFINING
+                                : com.owner.techdemo.alpha4.recipe.MachineRecipe.Kind.ASSEMBLING;
+                        com.owner.techdemo.alpha4.recipe.MachineRecipe recipe =
+                                com.owner.techdemo.alpha4.recipe.RecipeLookup.find(world, rk, in);
+                        ItemStack out = recipe != null ? recipe.getResult() : be.outputFor(in);
                         in.decrement(1);
                         be.inventory.addStack(out);
                         be.crafted++;
