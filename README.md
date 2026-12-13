@@ -4,6 +4,17 @@
 
 当前处于 **Pre-release 2**（`v0.9.0-rc2`，`Future-Platform` 分支）：282 个方块/物品 + 320 条配方 + 核电站 + 公司系列 80 种 + 生态总线 + 内置 MixinExtras + 14 个成就 + 8 种语言。**发布候选版，功能完整，等待最终游玩测试。** 详见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
 
+## 📦 下载（Pre-release 2）
+
+GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v0.9.0-rc2**
+
+| 版本 | jar |
+|---|---|
+| Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-0.9.0-rc2.jar` |
+| Minecraft 1.20.4 | `starcore-tech-fabric-1.20.4-0.9.0-rc2.jar` |
+
+依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
+
 ## 支持版本
 
 | 目录 | Minecraft | 加载器 | Java | 构建栈 |
