@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "starcoretech:block/corp_calculator_item"
-  }
-}

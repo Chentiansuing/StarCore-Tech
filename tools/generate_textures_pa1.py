@@ -278,7 +278,7 @@ def main():
     import sys
     root = sys.argv[1] if len(sys.argv) > 1 else "."
     count = 0
-    for version in ("fabric-1.20.1", "fabric-1.20.4"):
+    for version in ("fabric-1.20.1",):
         tex_dir = os.path.join(root, version, "src/main/resources/assets/starcoretech/textures/block")
         for name, gen in TEXTURES.items():
             png(os.path.join(tex_dir, name + ".png"), gen())

@@ -11,7 +11,6 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 | 版本 | jar |
 |---|---|
 | Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-1.0.0.jar` |
-| Minecraft 1.20.4 | `starcore-tech-fabric-1.20.4-1.0.0.jar` |
 
 依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
 
@@ -20,7 +19,6 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 | 目录 | Minecraft | 加载器 | Java | 构建栈 |
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
-| `fabric-1.20.4/` | 1.20.4 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.4+build.3` |
 
 模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build110a`
 
@@ -41,7 +39,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 - [x] **Beta 2**（Future-Platform 分支）：跨系统生态总线 + 科技维度 + 升级实装 + 生态核心 + 增幅处理器 + 24 新方块
 - [x] **Beta 3**（Future-Platform 分支）：核电站链式反应 + 公司系列 80 种 + 内置 MixinExtras + 6 成就
 - [x] **Pre-release 1**（v0.9.0-rc1）：全量审计 0 遗漏 + 经济防刷/泄漏/性能修复 + 发布说明
-- [x] **Pre-release 2**（v0.9.0-rc2）：修复 1.20.4 Mixin 未同步漏洞 + 版本一致性审计 + GitHub Release 发布
+- [x] **Pre-release 2**（v0.9.0-rc2）：修复 Mixin 注入崩溃 + 静态初始化崩溃 + GitHub Release 发布
 
 ## 内容一览
 
@@ -83,12 +81,12 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 | **客户端 GUI** | `FactoryScreen` + `ScreenRegistry` | 修复多方块工厂 GUI 无客户端渲染的崩溃；绘制进度条、成型指示灯、产量显示 |
 | **创造标签自动补全** | Registry 遍历 | 全部 142 个模组物品自动进创造标签，新增方块永不再漏 |
 | **系统集成** | Alpha3 × Alpha4 | 12 台组合机械接入自定义配方系统：粉碎类→CRUSHING、熔炉类→REFINING、其余→ASSEMBLING，找不到配方回退硬编码 |
-| **构建** | 双版本 | 1.20.1: 134 class / 1.20.4: 132 class，各 155 配方 + 142 纹理 + 8 语言 |
+| **构建** | 单版本 1.20.1 | 198 class + 383 配方 + 375 纹理 + 8 语言 |
 
 ### Alpha 4 — 配方系统 + 多方块 + 机械臂/载具
 | 类别 | 内容 | 功能 |
 |---|---|---|
-| **配方系统** | `MachineRecipe` 自定义 RecipeType/Serializer | 12 条配方（组装/粉碎/精炼各4条），**JEI/REI 自动兼容**（1.20.1 标准配方注册表；1.20.4 用等价数据表） |
+| **配方系统** | `MachineRecipe` 自定义 RecipeType/Serializer | 12 条配方（组装/粉碎/精炼各4条），**JEI/REI 自动兼容**（标准配方注册表） |
 | **多方块机器** | 组装工厂核心 + 工厂外壳 | 3×3×3 外壳结构检测，成型后 200 能量/t，按配方自动组装 |
 | **专用 GUI** | `FactoryScreenHandler` | 9 格机器库存 + 玩家库存，PropertyDelegate 同步进度/成型状态/产量 |
 | 配方机器 | 粉碎机MK2 / 精炼塔 / 组装机MK2 | 能量驱动，按自定义配方加工，可查 `/alpha4 recipes` |
@@ -184,7 +182,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 
 ### 功能逻辑
 - **Pre-Alpha 1**：`PA1Events`（UseItemCallback 物品右击 + UseBlockCallback 查看器 + JOIN 更新通知）、`PA1Logic`（爆炸/加热/抑制/拉绳）
-- **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 兼容 1.20.1/1.20.4
+- **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 泛型实体基类
 - **Demo 3**：高级漏斗/共享箱/传送带/传送器的 BlockEntity + NBT
 
 共 **142 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_textures_a1.py`、`tools/generate_textures_a2.py`、`tools/generate_textures_a3.py`、`tools/generate_textures_a4.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
@@ -197,7 +195,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 gradlew build
 ```
 
-产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 130+ class + 142 张纹理 + 8 种语言 + 12 条配方）。
+产物位于 `build/libs/`，已通过 `gradle build` 验证（jar 含 198 class + 375 张纹理 + 8 种语言 + 383 条配方）。
 
 ## 许可
 

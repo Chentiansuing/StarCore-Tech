@@ -92,7 +92,7 @@ def write(path, obj):
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "."
-    for version in ("fabric-1.20.1", "fabric-1.20.4"):
+    for version in ("fabric-1.20.1",):
         assets = os.path.join(root, version, "src/main/resources/assets/starcoretech")
         for name in BLOCKS:
             # blockstate: single variant

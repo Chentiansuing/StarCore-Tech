@@ -21,7 +21,7 @@ import java.util.List;
  * 旧版包装 `ServerWorld.spawnEntity`，但 javap 反编译证明 dropStacks 字节码里
  * 根本没有该调用（实际是 getDroppedStacks + List.forEach + invokedynamic），
  * required mixin 注入失败 -> 游戏崩溃。
- * 现在包装真实存在的 `Block.getDroppedStacks`（已验证 1.20.1/1.20.4 均有此 6 参重载），
+ * 现在包装真实存在的 `Block.getDroppedStacks`（已用 javap 验证此 6 参重载存在），
  * 拿到掉落列表后追加公司代币。
  */
 @Mixin(Block.class)
