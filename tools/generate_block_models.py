@@ -26,6 +26,20 @@ BLOCKS = [
     "energy_distributor", "fluid_pipe", "fluid_pump", "fluid_valve",
     "machine_frame", "machine_core", "conveyor_v2", "item_splitter",
     "item_merger", "network_terminal", "logic_gate", "sensor", "charger_station",
+    # Alpha 3 - 组合机械
+    "auto_workbench", "combo_furnace", "pulverizer", "compressor", "assembler",
+    "smelter", "crafter", "recycler", "presser", "cutter", "mixer", "separator",
+    # Alpha 3 - 工具/轨道
+    "trash", "collector", "magnet", "timer", "counter",
+    "powered_rail", "detector_rail", "booster_rail", "cart_loader", "cart_unloader",
+    # Alpha 3 - 功能方块
+    "alloy_furnace", "quarry", "planter", "harvester", "water_pump", "liquid_tank",
+    "silo", "redstone_clock", "industrial_light", "reinforced_glass", "machine_casing",
+    "copper_block", "steel_block", "rubber_block", "circuit_board", "gearbox",
+    "bearing", "flywheel", "clutch", "piston_head", "drill_bit", "saw_blade",
+    "crusher_jaw", "heat_exchanger", "cooling_fin", "pressure_gauge", "valve_wheel",
+    "filter_mesh", "intake_fan", "exhaust_pipe", "lubricant_tank", "redstone_battery",
+    "solenoid", "capacitor", "transformer", "breaker",
 ]
 
 

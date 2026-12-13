@@ -54,6 +54,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha2.Alpha2BlockEntities.register();
         com.owner.techdemo.alpha2.Alpha2Events.register();
 
+        // Alpha 3: 组合机械 / 自动轨道 / 大量功能方块
+        com.owner.techdemo.alpha3.Alpha3Blocks.register();
+        com.owner.techdemo.alpha3.Alpha3BlockEntities.register();
+        com.owner.techdemo.alpha3.Alpha3Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -77,7 +82,7 @@ public class TechDemo implements ModInitializer {
             entries.add(ModBlocks.AUTO_FURNACE);
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.4, Alpha 2)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.4, Alpha 3)");
     }
 
     public static Identifier id(String path) {
