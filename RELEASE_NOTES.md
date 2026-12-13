@@ -1,7 +1,8 @@
-# StarCore Tech — Pre-release 1 (v0.9.0-rc1)
+# StarCore Tech — Pre-release 2 (v0.9.0-rc2)
 
 > 科技 / 自动化大型 Minecraft Fabric 模组的首个发布候选版
 > 分支：`Future-Platform` · 支持 Minecraft 1.20.1 / 1.20.4
+> **Pre-release 2 变更**：修复 1.20.4 版 Mixin 经济漏洞未同步、新增版本一致性审计防漏机制
 
 ## 发布状态
 
@@ -68,8 +69,8 @@
 ## 安装
 
 将对应版本的 jar 放入 `mods` 文件夹：
-- `starcore-tech-fabric-1.20.1-0.9.0-rc1.jar`
-- `starcore-tech-fabric-1.20.4-0.9.0-rc1.jar`
+- `starcore-tech-fabric-1.20.1-0.9.0-rc2.jar`
+- `starcore-tech-fabric-1.20.4-0.9.0-rc2.jar`
 
 依赖：Fabric Loader 0.15.11+、Fabric API（MixinExtras 已内置，无需单独安装）。
 
