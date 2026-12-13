@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/corp_package_wrapper"
+    }
+  }
+}

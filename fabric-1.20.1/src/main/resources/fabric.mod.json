@@ -18,7 +18,9 @@
       "com.owner.techdemo.ponder.TechDemoClient"
     ]
   },
-  "mixins": [],
+  "mixins": [
+    "starcoretech.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "~1.20.1",

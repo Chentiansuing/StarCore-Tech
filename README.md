@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **Beta 2**（`Future-Platform` 分支）：193 个方块/物品 + 211 条配方 + 跨系统生态总线 + 科技维度 + 升级实装 + 生态核心 + 8 种语言。
+当前处于 **Beta 3**（`Future-Platform` 分支）：282 个方块/物品 + 320 条配方 + 核电站 + 公司系列 80 种 + 内置 MixinExtras + 6 个新成就 + 8 种语言。
 
 ## 支持版本
 
@@ -28,8 +28,18 @@
 - [x] **Pre-Beta 1**：生存配方大全（155条）+ 客户端 GUI + 创造标签自动补全 + Alpha3×Alpha4 系统集成
 - [x] **Beta 1**（Future-Platform 分支）：成就系统 + 传送门 + 升级站 + 量子存储(108格) + 自动采矿 + 19 新方块 + 5 升级卡
 - [x] **Beta 2**（Future-Platform 分支）：跨系统生态总线 + 科技维度 + 升级实装 + 生态核心 + 增幅处理器 + 24 新方块
+- [x] **Beta 3**（Future-Platform 分支）：核电站链式反应 + 公司系列 80 种 + 内置 MixinExtras + 6 成就
 
 ## 内容一览
+
+### Beta 3 — 核能 + 公司帝国 + MixinExtras（Future-Platform 分支）
+| 类别 | 内容 | 功能 |
+|---|---|---|
+| **核电站** | 反应堆核心 + 冷却塔 + 控制棒 + 铀离心机 + 蒸汽涡轮 | 真正链式反应模拟：燃料消耗→热量积累→冷却塔散热→热量转电能（5000万容量）；过热警告；`/beta3 fuel|rods` |
+| **公司系列** | 80 种方块 + 20 种物品 | 五大类（办公/财务/物流/管理/装饰各16）+ 公司代币/合同/股票/债券等物品；公司终端管理资金/等级/员工 |
+| **MixinExtras** | 内置 `mixinextras-fabric:0.3.5` | 真实 `@WrapOperation` Mixin：挖矿 12% 概率掉落公司代币；`starcoretech.mixins.json` 已注册 |
+| **成就扩展** | +6 成就 | 核电工程师/链式反应/公司创始人/企业大亨/商业帝国/Mixin大师 |
+| **命令** | `/beta3 help|reactor|rods|fuel|corp|deposit|hire` | 核电站与公司管理命令集 |
 
 ### Beta 2 — 生态联动（Future-Platform 分支）
 | 类别 | 内容 | 功能 |

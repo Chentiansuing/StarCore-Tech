@@ -26,6 +26,13 @@ public final class Achievements {
         add("ponderer", "思索者", "打开 Ponder 教程", "starcoretech:ponder");
         add("rail_baron", "铁路大亨", "矿车经过检测轨道", "starcoretech:detector_rail");
         add("beta_tester", "Beta 测试员", "加入 Future-Platform", "starcoretech:tech_core");
+        // Beta 3 新增：核电 + 公司
+        add("nuclear_engineer", "核电工程师", "启动第一座核反应堆", "starcoretech:reactor_core");
+        add("chain_reaction", "链式反应", "反应堆累计发电 100 万", "starcoretech:fuel_rod");
+        add("corp_founder", "公司创始人", "建立第一家公司", "starcoretech:corp_terminal");
+        add("corp_tycoon", "企业大亨", "公司资金达到 10000 代币", "starcoretech:corp_coin");
+        add("corporate_empire", "商业帝国", "公司等级达到 10", "starcoretech:corp_badge");
+        add("mixin_master", "Mixin 大师", "通过公司代币掉落发现 MixinExtras", "starcoretech:corp_seal");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
