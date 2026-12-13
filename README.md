@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.0.0 正式版**（`Future-Platform` 分支 → 已发布）：282 个方块/物品 + 320 条配方 + 核电站 + 公司系列 80 种 + 生态总线 + 内置 MixinExtras + 14 成就 + 8 种语言。**第一个稳定版本，三次发布候选版崩溃已全部修复。** 详见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
+当前处于 **v1.1.0-alpha1（build 106a）**（`Future-Platform` 分支）：1.0 正式版之后的第一个 Alpha——智慧农业 + 机器人革命，27 个新方块 + 3 个成就 + `/alpha1x` 命令集。309 方块/物品 + 347 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -22,7 +22,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 | `fabric-1.20.4/` | 1.20.4 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.4+build.3` |
 
-模组 ID：`starcoretech`　版本：`1.0.0`（正式版）
+模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build106a`（稳定版为 1.0.0）
 
 ## 开发进度
 

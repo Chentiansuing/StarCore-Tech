@@ -33,6 +33,10 @@ public final class Achievements {
         add("corp_tycoon", "企业大亨", "公司资金达到 10000 代币", "starcoretech:corp_coin");
         add("corporate_empire", "商业帝国", "公司等级达到 10", "starcoretech:corp_badge");
         add("mixin_master", "Mixin 大师", "通过公司代币掉落发现 MixinExtras", "starcoretech:corp_seal");
+        // 1.1 Alpha 1：智慧农业 + 机器人
+        add("smart_farmer", "智慧农夫", "部署智能农场自动种植", "starcoretech:smart_farm");
+        add("ai_overlord", "AI 主宰", "AI 核心达到 5 级", "starcoretech:ai_core");
+        add("drone_pilot", "无人机飞行员", "发射第一架无人机", "starcoretech:drone_pad");
     }
 
     private static void add(String id, String title, String desc, String iconId) {

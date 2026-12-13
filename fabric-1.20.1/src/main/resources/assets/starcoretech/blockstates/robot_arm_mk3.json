@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/robot_arm_mk3"
+    }
+  }
+}

@@ -76,6 +76,8 @@ BLOCKS = [
     "corp_logo_block", "corp_neon_sign", "corp_floor_tile", "corp_ceiling_light", "corp_glass_wall",
     "corp_marble_column", "corp_reception_desk", "corp_lounge_sofa", "corp_coffee_machine", "corp_vending_machine",
     "corp_billboard", "corp_banner", "corp_potted_plant", "corp_fountain", "corp_statue", "corp_roof_beacon",
+    # 1.1 Alpha 1
+    "smart_farm", "ai_core", "drone_pad", "hydroponics_bed", "irrigation_sprinkler", "greenhouse_glass", "compost_tumbler", "biogas_generator", "mushroom_farm", "apiary", "seed_analyzer", "crop_scanner", "fertilizer_mixer", "auto_planter", "harvester_mk2", "robot_platform", "robot_arm_mk3", "robot_charger", "robot_programmer", "sensor_array", "servo_motor", "hydraulic_piston", "ai_server", "drone_launcher", "robot_storage", "signal_tower", "maintenance_bay",
 ]
 
 
