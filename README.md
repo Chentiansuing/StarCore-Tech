@@ -2,16 +2,16 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **Pre-release 2**（`v0.9.0-rc2-hotfix3`，`Future-Platform` 分支）：282 个方块/物品 + 320 条配方 + 核电站 + 公司系列 80 种 + 生态总线 + 内置 MixinExtras + 14 个成就 + 8 种语言。**发布候选版，功能完整，等待最终游玩测试。** 详见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
+当前处于 **v1.0.0 正式版**（`Future-Platform` 分支 → 已发布）：282 个方块/物品 + 320 条配方 + 核电站 + 公司系列 80 种 + 生态总线 + 内置 MixinExtras + 14 成就 + 8 种语言。**第一个稳定版本，三次发布候选版崩溃已全部修复。** 详见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
 
-## 📦 下载（Pre-release 2）
+## 📦 下载（v1.0.0 正式版）
 
-GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v0.9.0-rc2-hotfix3**
+GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.0.0**
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-0.9.0-rc2-hotfix3.jar` |
-| Minecraft 1.20.4 | `starcore-tech-fabric-1.20.4-0.9.0-rc2-hotfix3.jar` |
+| Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-1.0.0.jar` |
+| Minecraft 1.20.4 | `starcore-tech-fabric-1.20.4-1.0.0.jar` |
 
 依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
 
@@ -22,7 +22,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 | `fabric-1.20.4/` | 1.20.4 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.4+build.3` |
 
-模组 ID：`starcoretech`　版本：`0.9.0-rc2`（Pre-release 2）
+模组 ID：`starcoretech`　版本：`1.0.0`（正式版）
 
 ## 开发进度
 
@@ -41,7 +41,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 - [x] **Beta 2**（Future-Platform 分支）：跨系统生态总线 + 科技维度 + 升级实装 + 生态核心 + 增幅处理器 + 24 新方块
 - [x] **Beta 3**（Future-Platform 分支）：核电站链式反应 + 公司系列 80 种 + 内置 MixinExtras + 6 成就
 - [x] **Pre-release 1**（v0.9.0-rc1）：全量审计 0 遗漏 + 经济防刷/泄漏/性能修复 + 发布说明
-- [x] **Pre-release 2**（v0.9.0-rc2-hotfix3）：修复 1.20.4 Mixin 未同步漏洞 + 版本一致性审计 + GitHub Release 发布
+- [x] **Pre-release 2**（v0.9.0-rc2）：修复 1.20.4 Mixin 未同步漏洞 + 版本一致性审计 + GitHub Release 发布
 
 ## 内容一览
 
