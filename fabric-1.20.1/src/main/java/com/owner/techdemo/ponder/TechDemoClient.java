@@ -7,13 +7,12 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.hit.BlockHitResult;
-import net.minecraft.util.hit.HitResult;
 import org.lwjgl.glfw.GLFW;
 
 /**
  * 客户端入口 —— 实现 Create 风格的"思索"交互：
- * 准星指向模组方块/手持模组物品时，长按 W 键（可配置）填满进度后弹出教程书。
+ * 仅当手持模组物品（在物品栏/主手拿着）时，长按 W 键填满进度才弹出教程书。
+ * 单纯准星指向方块不再触发——必须手里拿着该模组的物品。
  */
 public class TechDemoClient implements ClientModInitializer {
 
@@ -36,7 +35,7 @@ public class TechDemoClient implements ClientModInitializer {
             MinecraftClient mc = client;
             if (mc.player == null || mc.world == null) { holdTicks = 0; return; }
 
-            // 解析当前"可思索"目标：优先准星方块，其次手持物品
+            // 解析当前"可思索"目标：仅手持模组物品
             String target = resolveTarget(mc);
             if (target == null) { holdTicks = 0; lastTargetKey = ""; return; }
 
@@ -60,25 +59,12 @@ public class TechDemoClient implements ClientModInitializer {
         });
     }
 
-    /** 返回 (注册名, 显示名)，或 null */
+    /** 只解析手持的模组物品；准星指向方块不再触发（按主人要求：只有物品栏里拿着才生效） */
     private static String resolveTarget(MinecraftClient mc) {
-        // 1) 准星方块
-        HitResult hit = mc.crosshairTarget;
-        if (hit != null && hit.getType() == HitResult.Type.BLOCK && mc.world != null) {
-            BlockHitResult bhr = (BlockHitResult) hit;
-            net.minecraft.block.BlockState st = mc.world.getBlockState(bhr.getBlockPos());
-            net.minecraft.util.Identifier id = net.minecraft.registry.Registries.BLOCK.getId(st.getBlock());
-            if (id.getNamespace().equals("starcoretech")) return id.getPath();
-        }
-        // 2) 手持物品
         ItemStack held = mc.player.getMainHandStack();
         if (!held.isEmpty()) {
             net.minecraft.util.Identifier id = net.minecraft.registry.Registries.ITEM.getId(held.getItem());
-            if (id.getNamespace().equals("starcoretech")) {
-                String path = id.getPath();
-                // 方块物品 → 同名教程；纯物品 → 尝试 gear_item 等
-                return path;
-            }
+            if (id.getNamespace().equals("starcoretech")) return id.getPath();
         }
         return null;
     }

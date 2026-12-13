@@ -96,7 +96,11 @@ public final class PonderRegistry {
                 "§b超大型共享箱§0 提供 §6108 格§0存储（6×9）。\n\n还能设置 owner 字段锁定。\n\n§e对比§0: 原版箱子 27 格，这是它的 4 倍！");
         reg("large_chest", STORAGE, "大箱子 · Large Chest",
                 "§b大箱子§0 提供 54 格存储——原版箱子的 2 倍。\n\n数据自动 NBT 持久化。");
+           PonderRegistryExtra.registerAll();
     }
+
+    /** 公开注册入口（供 PonderRegistryExtra 批量补全教程） */
+    public static void regPublic(String name, String category, String title, String pagesText) { reg(name, category, title, pagesText); }
 
     private static void reg(String name, String category, String title, String pagesText) {
         String[] pages = splitPages(pagesText);
