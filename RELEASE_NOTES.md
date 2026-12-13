@@ -2,6 +2,8 @@
 
 > 科技 / 自动化大型 Minecraft Fabric 模组的首个发布候选版
 > 分支：`Future-Platform` · 支持 Minecraft 1.20.1 / 1.20.4
+> ⚠️ **v0.9.0-rc2 有启动崩溃 bug，请使用 v0.9.0-rc2-hotfix1**
+> **Hotfix 1 修复**：`CorpDropMixin` 的 `@WrapOperation` 注入点 `ServerWorld.spawnEntity` 在 `Block.dropStacks` 字节码里不存在，导致 required mixin 注入失败、游戏崩溃。经 javap 反编译验证，改为包装真实存在的 `Block.getDroppedStacks`（两版本均有 method_9609）；mixin 配置改 `required: false` 作为防御——即使注入失败也只会让代币掉落失效，不再崩溃。
 > **Pre-release 2 变更**：修复 1.20.4 版 Mixin 经济漏洞未同步、新增版本一致性审计防漏机制
 
 ## 发布状态
@@ -69,8 +71,8 @@
 ## 安装
 
 将对应版本的 jar 放入 `mods` 文件夹：
-- `starcore-tech-fabric-1.20.1-0.9.0-rc2.jar`
-- `starcore-tech-fabric-1.20.4-0.9.0-rc2.jar`
+- `starcore-tech-fabric-1.20.1-0.9.0-rc2-hotfix1.jar`
+- `starcore-tech-fabric-1.20.4-0.9.0-rc2-hotfix1.jar`
 
 依赖：Fabric Loader 0.15.11+、Fabric API（MixinExtras 已内置，无需单独安装）。
 
