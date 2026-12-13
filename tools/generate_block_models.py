@@ -50,6 +50,32 @@ BLOCKS = [
     "industrial_furnace", "cryo_chamber", "reactor_casing", "quantum_circuit",
     "nanite_assembler", "data_bank", "power_junction", "signal_booster",
     "void_extractor", "star_forge", "gravity_generator",
+    # Beta 2
+    "eco_core", "boosted_processor", "dimension_anchor", "bio_reactor", "crop_tender",
+    "auto_harvester", "irrigation_pump", "fertilizer_synth", "meat_synthesizer",
+    "ore_enricher", "gem_cutter", "alloy_smelter", "part_assembler",
+    "robot_arm_advanced", "conveyor_junction", "item_laser", "energy_laser",
+    "security_terminal", "redstone_computer", "data_server", "holo_display",
+    "climate_controller", "lightning_rod", "radiation_shield", "anti_gravity_platform",
+    "portal_resonator", "dimension_stabilizer",
+    # Beta 3 - nuclear + company (80)
+    "reactor_core", "cooling_tower", "control_rod", "uranium_centrifuge", "steam_turbine",
+    "reactor_casing_b3", "fuel_rod", "radiation_detector", "corp_terminal",
+    "corp_desk", "corp_chair", "corp_cabinet", "corp_bookshelf", "corp_clock", "corp_whiteboard",
+    "corp_printer", "corp_scanner", "corp_shredder", "corp_stapler", "corp_lamp", "corp_carpet",
+    "corp_partition", "corp_plant", "corp_water_cooler", "corp_nameplate",
+    "corp_vault", "corp_atm", "corp_cash_register", "corp_safe", "corp_coin_stacker", "corp_teller_window",
+    "corp_ledger", "corp_calculator", "corp_audit_terminal", "corp_exchange_machine", "corp_tax_office",
+    "corp_payroll_terminal", "corp_invoice_printer", "corp_gold_reserve", "corp_accounting_desk", "corp_financial_server",
+    "corp_shipping_crate", "corp_loading_dock", "corp_forklift_dock", "corp_warehouse_rack", "corp_barcode_scanner",
+    "corp_conveyor_hub", "corp_sorting_machine", "corp_package_wrapper", "corp_delivery_terminal", "corp_cargo_lift",
+    "corp_dock_marker", "corp_freight_elevator", "corp_storage_pod", "corp_logistics_beacon", "corp_manifest_writer", "corp_sealing_machine",
+    "corp_boss_office", "corp_meeting_table", "corp_projector", "corp_hr_terminal", "corp_scheduler",
+    "corp_performance_board", "corp_intercom", "corp_access_control", "corp_keycard_reader", "corp_surveillance_camera",
+    "corp_security_desk", "corp_announcement_system", "corp_conference_room", "corp_executive_chair", "corp_strategy_map", "corp_ceo_terminal",
+    "corp_logo_block", "corp_neon_sign", "corp_floor_tile", "corp_ceiling_light", "corp_glass_wall",
+    "corp_marble_column", "corp_reception_desk", "corp_lounge_sofa", "corp_coffee_machine", "corp_vending_machine",
+    "corp_billboard", "corp_banner", "corp_potted_plant", "corp_fountain", "corp_statue", "corp_roof_beacon",
 ]
 
 
