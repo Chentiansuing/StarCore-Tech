@@ -43,6 +43,13 @@ BLOCKS = [
     # Alpha 4
     "factory_core", "factory_casing", "robotic_arm", "vehicle_chassis",
     "auto_builder", "crusher_mk2", "refinery", "assembler_mk2",
+    # Beta 1 (Future-Platform)
+    "portal_core", "portal_frame", "upgrade_station", "quantum_storage", "auto_miner",
+    "matter_converter", "time_accelerator", "network_relay", "hologram_projector",
+    "redstone_programmer", "fusion_reactor", "energy_core_mk3", "item_teleporter",
+    "industrial_furnace", "cryo_chamber", "reactor_casing", "quantum_circuit",
+    "nanite_assembler", "data_bank", "power_junction", "signal_booster",
+    "void_extractor", "star_forge", "gravity_generator",
 ]
 
 
