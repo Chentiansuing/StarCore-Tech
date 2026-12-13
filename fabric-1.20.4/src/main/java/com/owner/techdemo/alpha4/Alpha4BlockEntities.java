@@ -10,7 +10,7 @@ import net.minecraft.registry.Registry;
 public final class Alpha4BlockEntities {
 
     private static final java.util.Map<String, BlockEntityType<ProcessorBlockEntity>> PROCESSOR_TYPES = new java.util.HashMap<>();
-    private static BlockEntityType<ProcessorBlockEntity> processorType(String k) { return PROCESSOR_TYPES.get(k); }
+    public static BlockEntityType<ProcessorBlockEntity> processorType(String k) { return PROCESSOR_TYPES.get(k); }
 
     public static final BlockEntityType<FactoryCoreBlockEntity> FACTORY_CORE =
             BlockEntityType.Builder.create(FactoryCoreBlockEntity::new, Alpha4Blocks.FACTORY_CORE).build(null);

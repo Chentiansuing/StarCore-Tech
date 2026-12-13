@@ -26,8 +26,8 @@ public final class Alpha1Blocks {
     public static final Block BATTERY_TIER1 = new Tier1Battery();
     public static final Block BATTERY_TIER2 = new Tier2Battery();
     public static final Block CHARGER = new ChargerBlock();
-    public static final Block FACTORY_POWER = new Machine("factory_power", Alpha1BlockEntities.FACTORY_POWER, MapColor.CYAN, 12);
-    public static final Block STEAM_ENGINE = new Machine("steam_engine", Alpha1BlockEntities.STEAM_ENGINE, MapColor.ORANGE, 8);
+    public static final Block FACTORY_POWER = new Machine("factory_power", MapColor.CYAN, 12);
+    public static final Block STEAM_ENGINE = new Machine("steam_engine", MapColor.ORANGE, 8);
 
     // 传动
     public static final Block STEEL_CABLE = simple(3.0F, MapColor.IRON_GRAY);
@@ -35,17 +35,17 @@ public final class Alpha1Blocks {
     public static final Block LARGE_GEAR = new GearBlock();
     public static final Block POWER_AXLE = new GearBlock();
     public static final Block CRUSHER_WHEEL = new GearBlock();
-    public static final Block WATER_WHEEL = new Machine("water_wheel", Alpha1BlockEntities.WATER_WHEEL, MapColor.BLUE, 5);
-    public static final Block WINDMILL_FAN = new Machine("windmill_fan", Alpha1BlockEntities.WINDMILL, MapColor.WHITE, 5);
+    public static final Block WATER_WHEEL = new Machine("water_wheel", MapColor.BLUE, 5);
+    public static final Block WINDMILL_FAN = new Machine("windmill_fan", MapColor.WHITE, 5);
 
     // 工具/载具/特殊
     public static final Block PONDER = new PonderBlock();
-    public static final Block CART = new Machine("cart", Alpha1BlockEntities.CART, MapColor.BROWN, 0);
+    public static final Block CART = new Machine("cart", MapColor.BROWN, 0);
     public static final Block SNOWPLOW = new SnowplowBlock();
-    public static final Block EXCAVATOR = new Machine("excavator", Alpha1BlockEntities.EXCAVATOR, MapColor.STONE_GRAY, 6);
+    public static final Block EXCAVATOR = new Machine("excavator", MapColor.STONE_GRAY, 6);
     public static final Block VACUUM_HOPPER = new VacuumHopperBlock();
     public static final Block FAST_REDSTONE = new FastRedstoneBlock();
-    public static final Block OIL_DRUM = new Machine("oil_drum", Alpha1BlockEntities.OIL_DRUM, MapColor.BLACK, 0);
+    public static final Block OIL_DRUM = new Machine("oil_drum", MapColor.BLACK, 0);
     public static final Block NPC_WORKER = new NpcBlock();
 
     private static Block simple(float hardness, MapColor color) {
@@ -88,15 +88,15 @@ public final class Alpha1Blocks {
         @Nullable @Override protected BlockEntityTicker<ChargerBlockEntity> getServerTicker() { return ChargerBlockEntity::tick; }
     }
     public static final class Machine extends MachineBlock<MachineBlockEntity> {
-        private final BlockEntityType<MachineBlockEntity> type;
         private final String kind;
-        public Machine(String kind, BlockEntityType<MachineBlockEntity> type, MapColor color, int light) {
+        public Machine(String kind, MapColor color, int light) {
             super(FabricBlockSettings.create().hardness(4F).luminance(light).mapColor(color));
-            this.type = type;
             this.kind = kind;
         }
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new MachineBlockEntity(p, s, kind, type); }
-        @Override protected BlockEntityType<MachineBlockEntity> getBlockEntityType() { return type; }
+        // 延迟查表：避免 Blocks <clinit> -> BE <clinit> -> Blocks <clinit> 循环
+        private BlockEntityType<MachineBlockEntity> type() { return Alpha1BlockEntities.machineType(kind); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new MachineBlockEntity(p, s, kind, type()); }
+        @Override protected BlockEntityType<MachineBlockEntity> getBlockEntityType() { return type(); }
         @Nullable @Override protected BlockEntityTicker<MachineBlockEntity> getServerTicker() { return MachineBlockEntity::tick; }
     }
 

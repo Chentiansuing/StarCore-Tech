@@ -4,36 +4,44 @@ import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
+import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.entity.Entity;
-import net.minecraft.entity.ItemEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.math.BlockPos;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
+import java.util.List;
+
 /**
- * Beta 3 MixinExtras 展示 —— 用 @WrapOperation 拦截方块掉落物生成。
- * 挖掘方块时，有 12% 概率额外掉落一枚"公司代币"（Corp Coin）。
- * 这是 MixinExtras 招牌注解 @WrapOperation 的真实例子。
+ * Beta 3 MixinExtras 展示 —— @WrapOperation 招牌注解。
+ *
+ * Pre-release 3 崩溃修复：
+ * 旧版包装 `ServerWorld.spawnEntity`，但 javap 反编译证明 dropStacks 字节码里
+ * 根本没有该调用（实际是 getDroppedStacks + List.forEach + invokedynamic），
+ * required mixin 注入失败 -> 游戏崩溃。
+ * 现在包装真实存在的 `Block.getDroppedStacks`（已验证 1.20.1/1.20.4 均有此 6 参重载），
+ * 拿到掉落列表后追加公司代币。
  */
 @Mixin(Block.class)
-public class CorpDropMixin {
+public abstract class CorpDropMixin {
 
     @WrapOperation(
             method = "dropStacks(Lnet/minecraft/block/BlockState;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/entity/BlockEntity;Lnet/minecraft/entity/Entity;Lnet/minecraft/item/ItemStack;)V",
-            at = @At(value = "INVOKE", target = "Lnet/minecraft/server/world/ServerWorld;spawnEntity(Lnet/minecraft/entity/Entity;)Z")
+            at = @At(value = "INVOKE", target = "Lnet/minecraft/block/Block;getDroppedStacks(Lnet/minecraft/block/BlockState;Lnet/minecraft/server/world/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/entity/BlockEntity;Lnet/minecraft/entity/Entity;Lnet/minecraft/item/ItemStack;)Ljava/util/List;")
     )
-    private boolean starcoretech$corpCoinDrop(ServerWorld world, Entity entity, Operation<Boolean> original) {
-        boolean spawned = original.call(world, entity);
-        if (spawned && entity instanceof ItemEntity itemEntity && world.random.nextInt(100) < 12) {
-            ItemStack coin = new ItemStack(
+    private static List<ItemStack> starcoretech$corpCoinDrop(
+            BlockState state, ServerWorld world, BlockPos pos, BlockEntity blockEntity,
+            Entity miner, ItemStack tool, Operation<List<ItemStack>> original) {
+        List<ItemStack> drops = original.call(state, world, pos, blockEntity, miner, tool);
+        // 只有玩家亲手挖掘、6% 概率才追加代币（防刷石机刷币）
+        if (drops != null && miner instanceof net.minecraft.entity.player.PlayerEntity
+                && world.random.nextInt(100) < 6) {
+            drops.add(new ItemStack(
                     net.minecraft.registry.Registries.ITEM.get(
-                            new net.minecraft.util.Identifier("starcoretech", "corp_coin")));
-            ItemEntity bonus = new ItemEntity(world,
-                    itemEntity.getX(), itemEntity.getY() + 0.2, itemEntity.getZ(), coin);
-            world.spawnEntity(bonus);
+                            new net.minecraft.util.Identifier("starcoretech", "corp_coin"))));
         }
-        return spawned;
+        return drops;
     }
 }

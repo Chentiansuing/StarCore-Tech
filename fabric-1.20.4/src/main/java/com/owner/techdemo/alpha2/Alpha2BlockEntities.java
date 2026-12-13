@@ -14,7 +14,7 @@ import java.util.Map;
 public final class Alpha2BlockEntities {
 
     private static final Map<String, BlockEntityType<NetworkNodeBlockEntity>> NODE_TYPES = new HashMap<>();
-    private static BlockEntityType<NetworkNodeBlockEntity> nodeType(String key) { return NODE_TYPES.get(key); }
+    public static BlockEntityType<NetworkNodeBlockEntity> nodeType(String key) { return NODE_TYPES.get(key); }
 
     public static final BlockEntityType<ComputerBlockEntity> COMPUTER =
             BlockEntityType.Builder.create(ComputerBlockEntity::new, Alpha2Blocks.COMPUTER).build(null);

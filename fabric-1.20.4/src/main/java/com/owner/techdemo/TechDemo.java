@@ -110,7 +110,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.4, Beta 3 / Future-Platform, MixinExtras)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.4, v1.0.0 STABLE / Future-Platform, MixinExtras)");
     }
 
     public static Identifier id(String path) {
