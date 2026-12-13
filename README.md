@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.1.0-alpha1（build 110a）**（`Future-Platform` 分支）：量大管饱 2.0！新增核电站MK2/传动系列/摇杆/红石随机器/红石中转器/滑轮系列/铁箱子/铝系列/一键跳转GitHub（需配置高级→跳转项目地址开启）/打印机/路牌/玩具核弹生产器/生态肥料/快风扇。340 方块/物品 + 383 配方。**Alpha 版本，请勿用于正式游戏。**
+当前处于 **v1.1.0-alpha1（build 157a）**（`Future-Platform` 分支）：太空纪元 Space Age——火箭发射台/空间站核心/深空雷达/氧气发生器/月球提取器 + 火箭/空间站/月球矿/太空载具系列，30 方块 + 5 物品 + `/space` 命令集。370 方块/物品 + 418 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -20,7 +20,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build110a`
+模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build157a`
 
 ## 开发进度
 

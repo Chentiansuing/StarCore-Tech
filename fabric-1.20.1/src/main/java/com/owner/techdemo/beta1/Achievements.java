@@ -41,6 +41,10 @@ public final class Achievements {
         add("redstone_tinkerer", "红石工匠", "使用红石随机器", "starcoretech:redstone_randomizer");
         add("aluminum_baron", "铝业大亨", "开采铝矿", "starcoretech:aluminum_ore");
         add("github_visitor", "访客", "通过配置跳转项目地址", "starcoretech:github_portal");
+        // build 157a 太空纪元
+        add("space_pioneer", "太空先驱", "建造火箭发射台", "starcoretech:rocket_pad");
+        add("station_commander", "空间站指挥官", "空间站核心上线", "starcoretech:space_station_core");
+        add("deep_space_listener", "深空倾听者", "雷达发现第一个信号源", "starcoretech:deep_space_radar");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
