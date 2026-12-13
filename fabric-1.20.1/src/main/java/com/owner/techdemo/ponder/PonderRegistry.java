@@ -130,9 +130,12 @@ public final class PonderRegistry {
     public static ItemStack bookFor(String name) {
         Entry e = BY_NAME.get(name);
         if (e == null) return fallback(name);
-        String[] pages = new String[e.pages().length + 1];
-        pages[0] = "§b§l" + e.title() + "\n\n§7分类: " + e.category() + "\n\n§0" + e.pages()[0];
-        System.arraycopy(e.pages(), 1, pages, 1, e.pages().length - 1);
+        // 把标题+分类并入第一页；修正原实现 new String[N+1] 却只填 N 个、留下一个 null 页导致 quote(null) NPE
+        String[] src = e.pages();
+        if (src == null || src.length == 0) return fallback(name); // 空教程兜底
+        String[] pages = new String[src.length];
+        pages[0] = "§b§l" + e.title() + "\n\n§7分类: " + e.category() + "\n\n§0" + src[0];
+        System.arraycopy(src, 1, pages, 1, src.length - 1);
         return PonderBook.create(e.title(), "StarCore Tech · 思索", pages);
     }
 

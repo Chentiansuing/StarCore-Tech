@@ -20,6 +20,7 @@ public final class PonderBook {
         nbt.putString("title", title);
         nbt.putString("author", author);
         NbtList list = new NbtList();
+        if (pages == null || pages.length == 0) pages = new String[]{"§7暂无内容"};
         for (String page : pages) {
             // 每页 JSON 文本组件，支持 § 颜色码
             String json = "{\"text\":" + quote(page) + "}";
@@ -30,6 +31,7 @@ public final class PonderBook {
     }
 
     private static String quote(String s) {
+        if (s == null) s = "§7（此页暂无内容）"; // 防御：绝不因 null 页崩溃游戏
         StringBuilder sb = new StringBuilder("\"");
         for (char c : s.toCharArray()) {
             switch (c) {

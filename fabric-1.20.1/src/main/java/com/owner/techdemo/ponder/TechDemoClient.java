@@ -44,6 +44,9 @@ public class TechDemoClient implements ClientModInitializer {
 
             if (PONDER_KEY.isPressed()) {
                 holdTicks++;
+                // 思索时锁定移动：长按 W 会和前进冲突，清掉输入避免玩家一边看教程一边掉坑
+                mc.player.input.movementForward = 0;
+                mc.player.input.movementSideways = 0;
                 // 显示进度条（actionbar）
                 int pct = Math.min(100, holdTicks * 100 / REQUIRED_TICKS);
                 mc.player.sendMessage(net.minecraft.text.Text.literal(
