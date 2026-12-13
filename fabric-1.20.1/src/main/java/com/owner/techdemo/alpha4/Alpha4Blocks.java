@@ -72,22 +72,18 @@ public final class Alpha4Blocks {
     }
 
     public static final class Processor extends MachineBlock<ProcessorBlockEntity> {
-        private final BlockEntityType<ProcessorBlockEntity> type;
         private final String kindStr;
         public Processor(String kind) {
             super(FabricBlockSettings.create().hardness(5F).luminance(6).mapColor(
                     kind.equals("crushing") ? MapColor.STONE_GRAY : kind.equals("refining") ? MapColor.RED : MapColor.CYAN));
             this.kindStr = kind;
-            this.type = switch (kind) {
-                case "crushing" -> Alpha4BlockEntities.CRUSHER_MK2;
-                case "refining" -> Alpha4BlockEntities.REFINERY;
-                default -> Alpha4BlockEntities.ASSEMBLER_MK2;
-            };
         }
+        // 延迟查表：构造期不读 BE 静态字段，避免 Blocks <clinit> -> BE <clinit> 循环
+        private BlockEntityType<ProcessorBlockEntity> type() { return Alpha4BlockEntities.processorType(kindStr); }
         @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) {
-            return new ProcessorBlockEntity(p, s, kindStr, type);
+            return new ProcessorBlockEntity(p, s, kindStr, type());
         }
-        @Override protected BlockEntityType<ProcessorBlockEntity> getBlockEntityType() { return type; }
+        @Override protected BlockEntityType<ProcessorBlockEntity> getBlockEntityType() { return type(); }
         @Nullable @Override protected BlockEntityTicker<ProcessorBlockEntity> getServerTicker() { return ProcessorBlockEntity::tick; }
     }
 }

@@ -2,7 +2,9 @@
 
 > 科技 / 自动化大型 Minecraft Fabric 模组的首个发布候选版
 > 分支：`Future-Platform` · 支持 Minecraft 1.20.1 / 1.20.4
-> ⚠️ **请使用最新版本 v0.9.0-rc2-hotfix2**（hotfix1 修复了 Mixin 崩溃，但有第二个启动崩溃）
+> ⚠️ **请使用最新版本 v0.9.0-rc2-hotfix3**
+> **Hotfix 3 修复**：`Alpha4Blocks$Processor` 构造器里的 switch 直接读 `Alpha4BlockEntities.CRUSHER_MK2/REFINERY/ASSEMBLER_MK2`，与 hotfix2 同类的静态初始化循环依赖崩溃。改为延迟查表 `processorType(kind)`；新增 `tools/audit_static_init.py` 字节码审计，扫描所有 Blocks 类及内部类的构造器/<clinit>（235 个方法），确认 0 处危险引用。
+> **Hotfix 2 修复**（hotfix1 修复了 Mixin 崩溃，但有第二个启动崩溃）
 > **Hotfix 2 修复**：`Alpha1Blocks.<clinit>` 在构造方块时直接读取 `Alpha1BlockEntities.FACTORY_POWER`，触发 BE 类初始化；BE 类又读回尚未初始化完的 `Alpha1Blocks.NPC_WORKER`（null）→ `BlockEntityType.Builder.build()` 的 `ImmutableSet.copyOf(null)` 抛 NPE → 启动崩溃。已改为 Blocks 类只存字符串 key、运行时从 BE 类的 map 延迟查表（Alpha1 7 处 + Alpha2 10 处）；javap 验证 `<clinit>` 中 0 个交叉引用。
 > **Hotfix 1 修复**
 > **Hotfix 1 修复**：`CorpDropMixin` 的 `@WrapOperation` 注入点 `ServerWorld.spawnEntity` 在 `Block.dropStacks` 字节码里不存在，导致 required mixin 注入失败、游戏崩溃。经 javap 反编译验证，改为包装真实存在的 `Block.getDroppedStacks`（两版本均有 method_9609）；mixin 配置改 `required: false` 作为防御——即使注入失败也只会让代币掉落失效，不再崩溃。
@@ -73,8 +75,8 @@
 ## 安装
 
 将对应版本的 jar 放入 `mods` 文件夹：
-- `starcore-tech-fabric-1.20.1-0.9.0-rc2-hotfix2.jar`
-- `starcore-tech-fabric-1.20.4-0.9.0-rc2-hotfix2.jar`
+- `starcore-tech-fabric-1.20.1-0.9.0-rc2-hotfix3.jar`
+- `starcore-tech-fabric-1.20.4-0.9.0-rc2-hotfix3.jar`
 
 依赖：Fabric Loader 0.15.11+、Fabric API（MixinExtras 已内置，无需单独安装）。
 
