@@ -50,6 +50,14 @@ BLOCKS = [
     "industrial_furnace", "cryo_chamber", "reactor_casing", "quantum_circuit",
     "nanite_assembler", "data_bank", "power_junction", "signal_booster",
     "void_extractor", "star_forge", "gravity_generator",
+    # Beta 2
+    "eco_core", "boosted_processor", "dimension_anchor", "bio_reactor", "crop_tender",
+    "auto_harvester", "irrigation_pump", "fertilizer_synth", "meat_synthesizer",
+    "ore_enricher", "gem_cutter", "alloy_smelter", "part_assembler",
+    "robot_arm_advanced", "conveyor_junction", "item_laser", "energy_laser",
+    "security_terminal", "redstone_computer", "data_server", "holo_display",
+    "climate_controller", "lightning_rod", "radiation_shield", "anti_gravity_platform",
+    "portal_resonator", "dimension_stabilizer",
 ]
 
 
