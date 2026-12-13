@@ -37,6 +37,10 @@ public final class Achievements {
         add("smart_farmer", "智慧农夫", "部署智能农场自动种植", "starcoretech:smart_farm");
         add("ai_overlord", "AI 主宰", "AI 核心达到 5 级", "starcoretech:ai_core");
         add("drone_pilot", "无人机飞行员", "发射第一架无人机", "starcoretech:drone_pad");
+        // build 110a
+        add("redstone_tinkerer", "红石工匠", "使用红石随机器", "starcoretech:redstone_randomizer");
+        add("aluminum_baron", "铝业大亨", "开采铝矿", "starcoretech:aluminum_ore");
+        add("github_visitor", "访客", "通过配置跳转项目地址", "starcoretech:github_portal");
     }
 
     private static void add(String id, String title, String desc, String iconId) {

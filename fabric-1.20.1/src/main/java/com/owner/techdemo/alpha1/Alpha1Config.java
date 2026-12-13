@@ -13,6 +13,8 @@ public final class Alpha1Config {
     public static int npcWorkInterval = 100;
     public static int vacuumRange = 3;
     public static String defaultLanguage = "zh_cn";
+    /** 高级 -> 跳转项目地址：默认关闭，开启后 GitHub 传送门/卡片/命令才输出可点击链接 */
+    public static boolean advancedJumpProjectUrl = false;
 
     private static final Path CONFIG_PATH = Paths.get("config", "starcoretech.properties");
 
@@ -28,6 +30,7 @@ public final class Alpha1Config {
             npcWorkInterval = Integer.parseInt(p.getProperty("npc.work.interval", "100"));
             vacuumRange = Integer.parseInt(p.getProperty("vacuum.range", "3"));
             defaultLanguage = p.getProperty("language", "zh_cn");
+            advancedJumpProjectUrl = Boolean.parseBoolean(p.getProperty("advanced.jump.project.url", "false"));
             save(); // 写回，确保文件存在且含默认值
         } catch (Exception e) {
             System.err.println("[StarCore] Config load failed: " + e.getMessage());
@@ -42,6 +45,7 @@ public final class Alpha1Config {
             p.setProperty("npc.work.interval", String.valueOf(npcWorkInterval));
             p.setProperty("vacuum.range", String.valueOf(vacuumRange));
             p.setProperty("language", defaultLanguage);
+            p.setProperty("advanced.jump.project.url", String.valueOf(advancedJumpProjectUrl));
             try (Writer w = Files.newBufferedWriter(CONFIG_PATH, StandardCharsets.UTF_8)) {
                 p.store(w, "StarCore Tech config");
             }

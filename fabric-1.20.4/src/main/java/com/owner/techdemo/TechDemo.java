@@ -86,6 +86,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha1x.Alpha1xBlockEntities.register();
         com.owner.techdemo.alpha1x.Alpha1xEvents.register();
 
+        // 1.1 Alpha 1 build 110a: 核电/传动/红石/铝/物流/虚构道具
+        com.owner.techdemo.alpha1xb.Alpha1xbBlocks.register();
+        com.owner.techdemo.alpha1xb.Alpha1xbBlockEntities.register();
+        com.owner.techdemo.alpha1xb.Alpha1xbItems.register();
+        com.owner.techdemo.alpha1xb.Alpha1xbEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -115,7 +121,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.4, v1.1.0-alpha1 build106a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.4, v1.1.0-alpha1 build110a / Future-Platform)");
     }
 
     public static Identifier id(String path) {
