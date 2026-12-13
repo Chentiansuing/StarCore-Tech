@@ -2,14 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "item": "minecraft:gold_ingot"
+      "item": "minecraft:redstone"
     },
     {
-      "item": "minecraft:redstone"
+      "item": "minecraft:repeater"
     }
   ],
   "result": {
-    "item": "starcoretech:circuit_board",
-    "count": 2
+    "item": "starcoretech:circuit_board"
   }
 }

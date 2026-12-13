@@ -45,6 +45,10 @@ public final class Achievements {
         add("space_pioneer", "太空先驱", "建造火箭发射台", "starcoretech:rocket_pad");
         add("station_commander", "空间站指挥官", "空间站核心上线", "starcoretech:space_station_core");
         add("deep_space_listener", "深空倾听者", "雷达发现第一个信号源", "starcoretech:deep_space_radar");
+        // build 193a 红石特大更新
+        add("redstone_architect", "红石架构师", "使用逻辑处理器", "starcoretech:logic_processor");
+        add("wireless_engineer", "无线工程师", "搭建无线红石链路", "starcoretech:wireless_transmitter");
+        add("pulse_master", "脉冲大师", "发射第一个红石脉冲", "starcoretech:pulse_generator");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
