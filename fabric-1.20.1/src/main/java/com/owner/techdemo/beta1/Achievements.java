@@ -49,6 +49,10 @@ public final class Achievements {
         add("redstone_architect", "红石架构师", "使用逻辑处理器", "starcoretech:logic_processor");
         add("wireless_engineer", "无线工程师", "搭建无线红石链路", "starcoretech:wireless_transmitter");
         add("pulse_master", "脉冲大师", "发射第一个红石脉冲", "starcoretech:pulse_generator");
+        // build 203a 精密控制
+        add("control_engineer", "控制工程师", "使用物品阈值开关", "starcoretech:item_threshold_switch");
+        add("sequence_programmer", "时序程序员", "编程红石序列器", "starcoretech:sequencer");
+        add("logistics_architect", "物流架构师", "部署物品请求终端", "starcoretech:item_request_terminal");
     }
 
     private static void add(String id, String title, String desc, String iconId) {

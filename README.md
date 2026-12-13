@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.1.0-alpha1（build 193a）**（`Future-Platform` 分支）：红石和纹理特大更新——脉冲发生器/分频器/计数器/定时器/放大器/逻辑处理器/无线红石收发 + 8 大系列 40 红石方块 + 全模组 450 张纹理统一立体化升级。**8 功能实体 + `/redstone` 命令集。** 410 方块/物品 + 458 配方。**Alpha 版本，请勿用于正式游戏。**
+当前处于 **v1.1.0-alpha1（build 203a）**（`Future-Platform` 分支）：精密控制与物流时序——阈值开关/序列器/物品计数/流量阀/脉冲编码/循环计时/库存监视/请求终端/应力表 9 功能实体 + 17 科技部件，**纯科技**，借鉴 Create 精密控制思路。26 方块 + `/control` 命令集。439 方块/物品 + 487 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -20,7 +20,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build193a`
+模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build203a`
 
 ## 开发进度
 
