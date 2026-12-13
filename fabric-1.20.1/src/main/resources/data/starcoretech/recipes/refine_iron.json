@@ -1,0 +1,12 @@
+{
+  "type": "starcoretech:machine_processing",
+  "machine_kind": "refining",
+  "ingredient": {
+    "item": "minecraft:raw_iron"
+  },
+  "result": {
+    "item": "minecraft:iron_ingot"
+  },
+  "count": 1,
+  "energy": 120
+}

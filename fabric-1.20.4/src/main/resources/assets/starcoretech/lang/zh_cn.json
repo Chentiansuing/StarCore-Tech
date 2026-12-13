@@ -277,5 +277,21 @@
   "block.starcoretech.transformer": "变压器",
   "item.starcoretech.transformer": "变压器",
   "block.starcoretech.breaker": "断路器",
-  "item.starcoretech.breaker": "断路器"
+  "item.starcoretech.breaker": "断路器",
+  "block.starcoretech.factory_core": "组装工厂核心",
+  "item.starcoretech.factory_core": "组装工厂核心",
+  "block.starcoretech.factory_casing": "工厂外壳",
+  "item.starcoretech.factory_casing": "工厂外壳",
+  "block.starcoretech.robotic_arm": "机械臂",
+  "item.starcoretech.robotic_arm": "机械臂",
+  "block.starcoretech.vehicle_chassis": "载具底盘",
+  "item.starcoretech.vehicle_chassis": "载具底盘",
+  "block.starcoretech.auto_builder": "自动建造器",
+  "item.starcoretech.auto_builder": "自动建造器",
+  "block.starcoretech.crusher_mk2": "粉碎机MK2",
+  "item.starcoretech.crusher_mk2": "粉碎机MK2",
+  "block.starcoretech.refinery": "精炼塔",
+  "item.starcoretech.refinery": "精炼塔",
+  "block.starcoretech.assembler_mk2": "组装机MK2",
+  "item.starcoretech.assembler_mk2": "组装机MK2"
 }

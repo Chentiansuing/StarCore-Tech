@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **Alpha 3** 阶段：134 个方块/物品 + BFS 网络系统 + 12 种组合机械（兼容高级漏斗）+ 自动轨道与矿车装卸 + 大量功能部件 + 8 种语言 + 手绘像素纹理。
+当前处于 **Alpha 4** 阶段：142 个方块/物品 + **自定义配方系统**（JEI/REI 兼容）+ 多方块机器与专用 GUI + 机械臂/载具/自动建造器 + 8 种语言。
 
 ## 支持版本
 
@@ -23,9 +23,22 @@
 - [x] **Alpha 1**：25 项新内容（电力/传动/工具/载具 + GUI + 配置 + 命令 + NPC + 8 种语言）
 - [x] **Alpha 2**：能量网络与管道传输（BFS 图搜索）+ 可用电脑 + 可建造机械 + 高速传送带 + 17 个新方块
 - [x] **Alpha 3**：12 组合机械（兼容高级漏斗）+ 自动轨道/矿车装卸 + 34 功能方块（量大管饱）
+- [x] **Alpha 4**：自定义配方系统（12 条，JEI/REI 兼容）+ 多方块工厂 + 专用 GUI + 机械臂/载具/自动建造
 - [ ] 多方块机器 GUI、JEI / REI 兼容
 
 ## 内容一览
+
+### Alpha 4 — 配方系统 + 多方块 + 机械臂/载具
+| 类别 | 内容 | 功能 |
+|---|---|---|
+| **配方系统** | `MachineRecipe` 自定义 RecipeType/Serializer | 12 条配方（组装/粉碎/精炼各4条），**JEI/REI 自动兼容**（1.20.1 标准配方注册表；1.20.4 用等价数据表） |
+| **多方块机器** | 组装工厂核心 + 工厂外壳 | 3×3×3 外壳结构检测，成型后 200 能量/t，按配方自动组装 |
+| **专用 GUI** | `FactoryScreenHandler` | 9 格机器库存 + 玩家库存，PropertyDelegate 同步进度/成型状态/产量 |
+| 配方机器 | 粉碎机MK2 / 精炼塔 / 组装机MK2 | 能量驱动，按自定义配方加工，可查 `/alpha4 recipes` |
+| 机械臂 | `robotic_arm` | 5 格范围抓取掉落物放入下方容器，右击启停 |
+| 载具 | `vehicle_chassis` | 载具底盘，9 格零件库存，右击组装/拆卸 |
+| 自动建造器 | `auto_builder` | 消耗库存方块物品在前方自动放置，每20t一格 |
+| **命令** | `/alpha4 recipes`、`/alpha4 multiblock` | 查看全部配方 / 工厂结构状态 |
 
 ### Alpha 3 — 组合机械 + 自动轨道（量大管饱）
 | 类别 | 内容 | 功能 |
@@ -117,7 +130,7 @@
 - **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 兼容 1.20.1/1.20.4
 - **Demo 3**：高级漏斗/共享箱/传送带/传送器的 BlockEntity + NBT
 
-共 **134 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_textures_a1.py`、`tools/generate_textures_a2.py`、`tools/generate_textures_a3.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
+共 **142 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_textures_a1.py`、`tools/generate_textures_a2.py`、`tools/generate_textures_a3.py`、`tools/generate_textures_a4.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
 
 ## 构建
 
@@ -127,7 +140,7 @@
 gradlew build
 ```
 
-产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 111 个 class + 134 张纹理 + 8 种语言）。
+产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 130+ class + 142 张纹理 + 8 种语言 + 12 条配方）。
 
 ## 许可
 

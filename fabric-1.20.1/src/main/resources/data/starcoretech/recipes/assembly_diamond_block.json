@@ -1,0 +1,12 @@
+{
+  "type": "starcoretech:machine_processing",
+  "machine_kind": "assembling",
+  "ingredient": {
+    "item": "minecraft:diamond"
+  },
+  "result": {
+    "item": "minecraft:diamond_block"
+  },
+  "count": 9,
+  "energy": 300
+}

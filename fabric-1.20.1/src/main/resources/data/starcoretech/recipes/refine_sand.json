@@ -1,0 +1,12 @@
+{
+  "type": "starcoretech:machine_processing",
+  "machine_kind": "refining",
+  "ingredient": {
+    "item": "minecraft:sand"
+  },
+  "result": {
+    "item": "minecraft:glass"
+  },
+  "count": 1,
+  "energy": 100
+}

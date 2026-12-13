@@ -40,6 +40,9 @@ BLOCKS = [
     "crusher_jaw", "heat_exchanger", "cooling_fin", "pressure_gauge", "valve_wheel",
     "filter_mesh", "intake_fan", "exhaust_pipe", "lubricant_tank", "redstone_battery",
     "solenoid", "capacitor", "transformer", "breaker",
+    # Alpha 4
+    "factory_core", "factory_casing", "robotic_arm", "vehicle_chassis",
+    "auto_builder", "crusher_mk2", "refinery", "assembler_mk2",
 ]
 
 

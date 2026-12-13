@@ -1,0 +1,12 @@
+{
+  "type": "starcoretech:machine_processing",
+  "machine_kind": "crushing",
+  "ingredient": {
+    "item": "minecraft:gold_ore"
+  },
+  "result": {
+    "item": "minecraft:raw_gold"
+  },
+  "count": 1,
+  "energy": 150
+}
