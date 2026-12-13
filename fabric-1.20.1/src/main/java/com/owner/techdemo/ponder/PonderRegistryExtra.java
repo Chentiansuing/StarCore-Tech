@@ -44,7 +44,7 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("cart_loader", "存储与能源/Storage & Power", "Cart Loader", "§bCart Loader§0 用于存储或供能。\n\n§n操作§0: 右击打开界面，支持 NBT 数据持久化。电池/充电头组成能量链路。\n\n§e提示§0: 漏斗可自动输入输出。");
         PonderRegistry.regPublic("cart_unloader", "存储与能源/Storage & Power", "Cart Unloader", "§bCart Unloader§0 用于存储或供能。\n\n§n操作§0: 右击打开界面，支持 NBT 数据持久化。电池/充电头组成能量链路。\n\n§e提示§0: 漏斗可自动输入输出。");
         PonderRegistry.regPublic("charger_station", "太空工程/Space Age", "Charger Station", "§bCharger Station§0 是太空纪元的部件。\n\n§n用途§0: 参与火箭发射、空间站构建、月球资源提取与深空探测。\n\n§e提示§0: 手持本物品长按 §nW§0 查看此教程——这是 Ponder 思索系统的标准操作。");
-        PonderRegistry.regPublic("circuit_board", "红石逻辑/Logic", "Circuit Board", "§bCircuit Board§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
+        PonderRegistry.regPublic("redstone_circuit_board", "红石逻辑/Logic", "Circuit Board", "§bCircuit Board§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
         PonderRegistry.regPublic("climate_controller", "其他组件/Misc", "Climate Controller", "§bClimate Controller§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("clock_generator", "红石逻辑/Logic", "Clock Generator", "§bClock Generator§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
         PonderRegistry.regPublic("clutch", "机械传动/Kinetic", "Clutch", "§bClutch§0 是机械传动部件。\n\n§n原理§0: 相邻的动力轴、齿轮、传送带会连成传动网络，把动力传到远端机器。\n\n§e试试§0: 右击大型齿轮查看网络中的部件数量。");
@@ -223,7 +223,7 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("gearbox", "机械传动/Kinetic", "Gearbox", "§bGearbox§0 是机械传动部件。\n\n§n原理§0: 相邻的动力轴、齿轮、传送带会连成传动网络，把动力传到远端机器。\n\n§e试试§0: 右击大型齿轮查看网络中的部件数量。");
         PonderRegistry.regPublic("gem_cutter", "其他组件/Misc", "Gem Cutter", "§bGem Cutter§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("github_portal", "其他组件/Misc", "Github Portal", "§bGithub Portal§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
-        PonderRegistry.regPublic("gravity_generator", "太空工程/Space Age", "Gravity Generator", "§bGravity Generator§0 是太空纪元的部件。\n\n§n用途§0: 参与火箭发射、空间站构建、月球资源提取与深空探测。\n\n§e提示§0: 手持本物品长按 §nW§0 查看此教程——这是 Ponder 思索系统的标准操作。");
+        PonderRegistry.regPublic("gravity_generator_mk2", "太空工程/Space Age", "Gravity Generator", "§bGravity Generator§0 是太空纪元的部件。\n\n§n用途§0: 参与火箭发射、空间站构建、月球资源提取与深空探测。\n\n§e提示§0: 手持本物品长按 §nW§0 查看此教程——这是 Ponder 思索系统的标准操作。");
         PonderRegistry.regPublic("greenhouse_glass", "智慧农业与机器人/Agri & Robotics", "Greenhouse Glass", "§bGreenhouse Glass§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
         PonderRegistry.regPublic("harvester", "智慧农业与机器人/Agri & Robotics", "Harvester", "§bHarvester§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
         PonderRegistry.regPublic("harvester_mk2", "智慧农业与机器人/Agri & Robotics", "Harvester Mk2", "§bHarvester Mk2§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");

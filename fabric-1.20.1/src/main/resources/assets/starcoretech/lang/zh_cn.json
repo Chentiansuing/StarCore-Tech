@@ -899,5 +899,9 @@
   "block.starcoretech.repeater_housing": "中继器外壳",
   "item.starcoretech.repeater_housing": "中继器外壳",
   "block.starcoretech.redstone_junction": "红石节点",
-  "item.starcoretech.redstone_junction": "红石节点"
+  "item.starcoretech.redstone_junction": "红石节点",
+  "block.starcoretech.gravity_generator_mk2": "重力发生器MK2",
+  "item.starcoretech.gravity_generator_mk2": "重力发生器MK2",
+  "block.starcoretech.redstone_circuit_board": "红石电路板",
+  "item.starcoretech.redstone_circuit_board": "红石电路板"
 }

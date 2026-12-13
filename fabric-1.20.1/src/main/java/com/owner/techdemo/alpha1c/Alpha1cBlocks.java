@@ -76,7 +76,7 @@ public final class Alpha1cBlocks {
         reg("rocket_engine", ROCKET_ENGINE); reg("rocket_nose", ROCKET_NOSE);
         reg("launch_tower", LAUNCH_TOWER); reg("fuel_tank", FUEL_TANK); reg("fuel_refinery", FUEL_REFINERY);
         reg("space_station_hull", SPACE_STATION_HULL); reg("space_station_window", SPACE_STATION_WINDOW);
-        reg("solar_panel", SOLAR_PANEL); reg("gravity_generator", GRAVITY_GENERATOR);
+        reg("solar_panel", SOLAR_PANEL); reg("gravity_generator_mk2", GRAVITY_GENERATOR);
         reg("airlock_door", AIRLOCK_DOOR); reg("docking_port", DOCKING_PORT);
         reg("satellite_dish", SATELLITE_DISH); reg("signal_relay", SIGNAL_RELAY);
         reg("quantum_antenna", QUANTUM_ANTENNA); reg("star_map_table", STAR_MAP_TABLE);

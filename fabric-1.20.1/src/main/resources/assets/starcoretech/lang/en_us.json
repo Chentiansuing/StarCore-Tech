@@ -899,5 +899,9 @@
   "block.starcoretech.repeater_housing": "Repeater Housing",
   "item.starcoretech.repeater_housing": "Repeater Housing",
   "block.starcoretech.redstone_junction": "Redstone Junction",
-  "item.starcoretech.redstone_junction": "Redstone Junction"
+  "item.starcoretech.redstone_junction": "Redstone Junction",
+  "block.starcoretech.gravity_generator_mk2": "Gravity Generator MK2",
+  "item.starcoretech.gravity_generator_mk2": "Gravity Generator MK2",
+  "block.starcoretech.redstone_circuit_board": "Redstone Circuit Board",
+  "item.starcoretech.redstone_circuit_board": "Redstone Circuit Board"
 }

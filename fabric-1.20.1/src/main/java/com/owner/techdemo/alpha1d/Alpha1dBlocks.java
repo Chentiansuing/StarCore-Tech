@@ -95,7 +95,7 @@ public final class Alpha1dBlocks {
         reg("signal_light", SIGNAL_LIGHT); reg("redstone_display", REDSTONE_DISPLAY);
         reg("redstone_wire_block", REDSTONE_WIRE_BLOCK); reg("redstone_conduit", REDSTONE_CONDUIT);
         reg("redstone_panel", REDSTONE_PANEL); reg("redstone_tile", REDSTONE_TILE);
-        reg("circuit_board", CIRCUIT_BOARD); reg("copper_wire_block", COPPER_WIRE_BLOCK);
+        reg("redstone_circuit_board", CIRCUIT_BOARD); reg("copper_wire_block", COPPER_WIRE_BLOCK);
         reg("repeater_housing", REPEATER_HOUSING); reg("redstone_junction", REDSTONE_JUNCTION);
     }
 
