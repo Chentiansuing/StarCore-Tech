@@ -53,6 +53,10 @@ public final class Achievements {
         add("control_engineer", "控制工程师", "使用物品阈值开关", "starcoretech:item_threshold_switch");
         add("sequence_programmer", "时序程序员", "编程红石序列器", "starcoretech:sequencer");
         add("logistics_architect", "物流架构师", "部署物品请求终端", "starcoretech:item_request_terminal");
+        // build 302a 化工
+        add("chemical_engineer", "化学工程师", "使用洗矿机", "starcoretech:ore_washer");
+        add("ore_refiner", "矿石精炼师", "产出提纯锭", "starcoretech:purified_ingot");
+        add("distillation_master", "蒸馏大师", "运行蒸馏塔", "starcoretech:distillation_tower");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
