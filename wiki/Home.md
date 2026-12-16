@@ -41,5 +41,5 @@
 ## 链接
 
 - GitHub: https://github.com/Chentiansuing/StarCore-Tech
-- Modrinth: https://modrinth.com/mod/starcore-tech
+- Modrinth: https://modrinth.com/mod/starcore-technology
 - 许可证：Apache 2.0
