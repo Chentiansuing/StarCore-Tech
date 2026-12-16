@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/storage_cell_64k"
+    }
+  }
+}

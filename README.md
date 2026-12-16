@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.1.0-alpha1（build 302a）**（`Future-Platform` 分支）：矿石深加工与化工流水线——洗矿机/筛矿机/富集机MK2/结晶器/溶液槽/化学反应器/蒸馏塔/流体混合器/气体液化器/净化柱 10 功能实体 + 17 化工部件 + 提纯锭/精矿/晶体碎片等物品，**纯科技**，借鉴 Mekanism 化工链。27 方块 + `/chemistry` 命令集。471 方块/物品 + 519 配方。**Alpha 版本，请勿用于正式游戏。**
+当前处于 **v1.1.0-alpha1（build 379a）**（`Future-Platform` 分支）：智能存储网络——网络存储核心/控制器/自动合成核心/合成处理器/物品接口/模式编码器/频道路由器/网络终端/能量单元 10 功能实体 + 存储驱动器 + 4K/16K/64K 存储单元 + 22 网络部件（总线/线缆/无线接入/合成单元等），**AE2 风格纯科技**。32 方块 + 3 物品 + `/network` 命令集。506 方块/物品 + 554 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -20,7 +20,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build302a`
+模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build379a`
 
 ## 开发进度
 

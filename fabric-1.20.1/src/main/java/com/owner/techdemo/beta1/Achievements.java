@@ -57,6 +57,10 @@ public final class Achievements {
         add("chemical_engineer", "化学工程师", "使用洗矿机", "starcoretech:ore_washer");
         add("ore_refiner", "矿石精炼师", "产出提纯锭", "starcoretech:purified_ingot");
         add("distillation_master", "蒸馏大师", "运行蒸馏塔", "starcoretech:distillation_tower");
+        // build 379a 智能存储网络
+        add("network_architect", "网络架构师", "建造网络存储核心", "starcoretech:net_storage_core");
+        add("auto_crafter", "自动合成师", "运行自动合成核心", "starcoretech:net_craft_core");
+        add("storage_engineer", "存储工程师", "使用存储驱动器", "starcoretech:storage_drive");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
