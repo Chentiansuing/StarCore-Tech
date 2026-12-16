@@ -14,48 +14,52 @@ def req(url, method="GET", data=None):
         c = resp.read()
         return json.loads(c) if c else {}
 
-TAG = "v1.1.0-alpha1-build473b"
+TAG = "v1.2.0-alpha2-build15a"
 try:
     existing = req(API + "/releases/tags/" + TAG)
     print("Already exists:", existing["html_url"]); sys.exit(0)
 except urllib.error.HTTPError as e:
     if e.code != 404: raise
 
-body = """## v1.1.0-alpha1 build 473b — 自动物流与铁路
+body = """## v1.2.0-alpha2 build 15a — Alpha 2 先进发电与智能电网
 
-Create 风格的铁路与物流系统（纯科技，零魔法）。这是首个 b 后缀构建。单版本 1.20.1。
+**Alpha 2 新纪元的第一个构建！** 版本系列从 1.1.0-alpha1 跨到 1.2.0-alpha2，build 计数重置为 15a。纯科技，零魔法。
 
 > ⚠️ **Alpha 版本，请勿用于正式游戏。**
 
-### 10 个物流实体（真实逻辑）
-货运站 / 货运调度器 / 智能分拣机 / 高级加速轨道 / 自动装货轨道 / 自动卸货轨道 / 物流枢纽 / 货运控制器 / 称重轨道 / 物流监视器
+### 10 个电网实体（真实逻辑）
+燃气轮机MK2 / 太阳能阵列MK2 / 电网变压器 / 电网分配器 / 智能电表 / 断路器 / 电池组 / 电网控制器 / 能源存储核心 / 电网监视器
 
-### 33 轨道与物流部件
-道岔、制动/信号/转辙/缓冲/动力/探测轨道、货运终端、装载机、卸载机、路由器、高级传送带、合流器、垂直升降机、物流桥、调度终端、路线标牌、装卸平台、高级运输矿车/罐式/漏斗矿车。
+- 燃气轮机燃烧燃料发电；太阳能随日照/天气变化
+- 电网控制器聚合全网卡电，断路器过载自动跳闸
+- 电池组充放电统计，能源核心超大缓存
+
+### 23 电网部件
+聚变发电机MK4、风力/水力涡轮机MK2、地热发电机、高压电塔、变电所、电容组、逆变器/整流器/变流器/稳压器、能量放大器/路由器等。
 
 ### 其他
-- `/logistics` 命令集（status / capacity / priority / power / route）
-- 3 成就（铁路调度员 / 物流大师 / 分拣工程师）
-- 539 方块 / 587 配方 / 579 纹理 / 1157 翻译键
+- `/grid` 命令集（status / ratio / channels / limit / reset）
+- 3 成就（电网架构师 / 电力大亨 / 电网卫士）
+- 572 方块 / 620 配方 / 612 纹理 / 1223 翻译键
 
 ### 质量保证
-- ✅ 重复注册审计 411 ID 零冲突
-- ✅ 静态初始化审计 474 方法零危险引用
-- ✅ 冒烟测试 419 Ponder 条目零空页
-- ✅ clean build 一次通过，324 class（23 alpha1h）
+- ✅ 重复注册审计 444 ID 零冲突
+- ✅ 静态初始化审计 519 方法零危险引用
+- ✅ 冒烟 419 Ponder 条目零空页
+- ✅ clean build 成功，347 class（23 alpha2a）
 
 ---
-*v1.1.0-alpha1 build 473b — Generated with WorkBuddy*
+*v1.2.0-alpha2 build15a — Generated with WorkBuddy*
 """
 rel = req(API + "/releases", "POST", {
     "tag_name": TAG, "target_commitish": "Future-Platform",
-    "name": "StarCore Tech v1.1.0-alpha1 (build 110a) — 自动物流与铁路",
+    "name": "StarCore Tech v1.1.0-alpha1 (build 110a) — Alpha 2 先进发电与智能电网",
     "body": body, "draft": False, "prerelease": True,
 })
 print("CREATED ALPHA:", rel["html_url"], "| prerelease:", rel["prerelease"])
 upload = rel["upload_url"].split("{")[0]
 for v in ("fabric-1.20.1",):
-    found = [f for f in glob.glob(f"{root}/{v}/build/libs/*473b.jar") if "sources" not in f]
+    found = [f for f in glob.glob(f"{root}/{v}/build/libs/*15a.jar") if "sources" not in f]
     assert found, v
     data = open(found[0], "rb").read()
     name = os.path.basename(found[0])
