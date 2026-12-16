@@ -1,7 +1,7 @@
 # StarCore Tech Wiki
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组
-> 当前版本：**1.1.0-alpha1-build473b**（Alpha，仅供测试）
+> 当前版本：**1.2.0-alpha2-build15a**（Alpha 2 新纪元）（Alpha，仅供测试）
 > 稳定版：v1.0.0
 
 ## 快速开始
@@ -10,6 +10,8 @@
 2. 安装 **Fabric API**（必需）
 3. 把 `starcore-tech-fabric-1.20.1-<版本>.jar` 放进 `mods/`
 4. MixinExtras 已内置，无需单独安装
+
+> 🌟 现已进入 **Alpha 2** 时代：先进发电与智能电网。
 
 > ⚠️ Alpha 版本可能有 bug，请勿用于正式存档。
 
