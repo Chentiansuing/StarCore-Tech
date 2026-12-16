@@ -65,6 +65,10 @@ public final class Achievements {
         add("rail_dispatcher", "铁路调度员", "建造货运站", "starcoretech:cargo_station");
         add("logistics_master", "物流大师", "部署物流枢纽", "starcoretech:logistics_hub");
         add("sorting_engineer", "分拣工程师", "使用智能分拣机", "starcoretech:logistics_sorter");
+        // Alpha2 build15a 智能电网
+        add("grid_architect", "电网架构师", "建造电网控制器", "starcoretech:grid_controller");
+        add("power_tycoon", "电力大亨", "使用燃气轮机MK2", "starcoretech:gas_turbine_gen2");
+        add("grid_guardian", "电网卫士", "部署断路器", "starcoretech:grid_breaker");
     }
 
     private static void add(String id, String title, String desc, String iconId) {

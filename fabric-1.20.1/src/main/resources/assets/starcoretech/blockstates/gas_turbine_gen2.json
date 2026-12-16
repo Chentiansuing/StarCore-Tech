@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/gas_turbine_gen2"
+    }
+  }
+}

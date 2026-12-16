@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.1.0-alpha1（build 473b）**（`Future-Platform` 分支）：自动物流与铁路——货运站/调度器/智能分拣机/加速轨道/装卸轨道/物流枢纽/货运控制器/称重轨道/物流监视器 10 功能实体 + 33 轨道与物流部件（道岔/信号机/转辙器/货运终端/传送带/升降机/矿车系列），**Create 风格纯科技** + `/logistics` 命令集。539 方块/物品 + 587 配方。**Alpha 版本，请勿用于正式游戏。**
+当前处于 **v1.2.0-alpha2（build 15a）**——**Alpha 2 新纪元开门红**！先进发电与智能电网——燃气轮机MK2/太阳能阵列MK2/电网变压器/分配器/智能电表/断路器/电池组/电网控制器/能源核心/电网监视器 10 功能实体 + 聚变发电机MK4/高压电塔/变电所/逆变器/整流器/稳压器等 23 电网部件，**纯科技** + `/grid` 命令集。572 方块/物品 + 620 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -20,7 +20,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build473b`
+模组 ID：`starcoretech`　当前版本：`1.2.0-alpha2-build15a`
 
 ## 开发进度
 
