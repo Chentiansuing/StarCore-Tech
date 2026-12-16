@@ -61,6 +61,10 @@ public final class Achievements {
         add("network_architect", "网络架构师", "建造网络存储核心", "starcoretech:net_storage_core");
         add("auto_crafter", "自动合成师", "运行自动合成核心", "starcoretech:net_craft_core");
         add("storage_engineer", "存储工程师", "使用存储驱动器", "starcoretech:storage_drive");
+        // build 473b 自动物流
+        add("rail_dispatcher", "铁路调度员", "建造货运站", "starcoretech:cargo_station");
+        add("logistics_master", "物流大师", "部署物流枢纽", "starcoretech:logistics_hub");
+        add("sorting_engineer", "分拣工程师", "使用智能分拣机", "starcoretech:logistics_sorter");
     }
 
     private static void add(String id, String title, String desc, String iconId) {

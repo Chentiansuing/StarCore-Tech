@@ -120,6 +120,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha1g.Alpha1gItems.register();
         com.owner.techdemo.alpha1g.Alpha1gEvents.register();
 
+        // 1.1 build 473b: 自动物流与铁路
+        com.owner.techdemo.alpha1h.Alpha1hBlocks.register();
+        com.owner.techdemo.alpha1h.Alpha1hBlockEntities.register();
+        com.owner.techdemo.alpha1h.Alpha1hEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -149,7 +154,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.1.0-alpha1 build379a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.1.0-alpha1 build473b / Future-Platform)");
     }
 
     public static Identifier id(String path) {

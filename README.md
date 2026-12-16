@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.1.0-alpha1（build 379a）**（`Future-Platform` 分支）：智能存储网络——网络存储核心/控制器/自动合成核心/合成处理器/物品接口/模式编码器/频道路由器/网络终端/能量单元 10 功能实体 + 存储驱动器 + 4K/16K/64K 存储单元 + 22 网络部件（总线/线缆/无线接入/合成单元等），**AE2 风格纯科技**。32 方块 + 3 物品 + `/network` 命令集。506 方块/物品 + 554 配方。**Alpha 版本，请勿用于正式游戏。**
+当前处于 **v1.1.0-alpha1（build 473b）**（`Future-Platform` 分支）：自动物流与铁路——货运站/调度器/智能分拣机/加速轨道/装卸轨道/物流枢纽/货运控制器/称重轨道/物流监视器 10 功能实体 + 33 轨道与物流部件（道岔/信号机/转辙器/货运终端/传送带/升降机/矿车系列），**Create 风格纯科技** + `/logistics` 命令集。539 方块/物品 + 587 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -20,7 +20,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build379a`
+模组 ID：`starcoretech`　当前版本：`1.1.0-alpha1-build473b`
 
 ## 开发进度
 
