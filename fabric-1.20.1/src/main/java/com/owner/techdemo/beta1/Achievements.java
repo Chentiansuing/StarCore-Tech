@@ -69,6 +69,10 @@ public final class Achievements {
         add("grid_architect", "电网架构师", "建造电网控制器", "starcoretech:grid_controller");
         add("power_tycoon", "电力大亨", "使用燃气轮机MK2", "starcoretech:gas_turbine_gen2");
         add("grid_guardian", "电网卫士", "部署断路器", "starcoretech:grid_breaker");
+        // Alpha2 build51a 计算机
+        add("computer_scientist", "计算机科学家", "建造计算核心", "starcoretech:compute_core");
+        add("quantum_pioneer", "量子先驱", "运行量子处理器", "starcoretech:quantum_processor");
+        add("robot_whisperer", "机器人低语者", "唤醒机器人大脑", "starcoretech:robot_brain");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
