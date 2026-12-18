@@ -135,6 +135,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha2b.Alpha2bBlockEntities.register();
         com.owner.techdemo.alpha2b.Alpha2bEvents.register();
 
+        // Alpha2 build103a: 量子存储与物质压缩
+        com.owner.techdemo.alpha2c.Alpha2cBlocks.register();
+        com.owner.techdemo.alpha2c.Alpha2cBlockEntities.register();
+        com.owner.techdemo.alpha2c.Alpha2cEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -164,7 +169,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-alpha2 build51a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-alpha2 build103a / Future-Platform)");
     }
 
     public static Identifier id(String path) {

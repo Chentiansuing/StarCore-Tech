@@ -73,6 +73,10 @@ public final class Achievements {
         add("computer_scientist", "计算机科学家", "建造计算核心", "starcoretech:compute_core");
         add("quantum_pioneer", "量子先驱", "运行量子处理器", "starcoretech:quantum_processor");
         add("robot_whisperer", "机器人低语者", "唤醒机器人大脑", "starcoretech:robot_brain");
+        // Alpha2 build103a 量子存储
+        add("quantum_architect", "量子架构师", "建造量子存储核心", "starcoretech:quantum_storage_core");
+        add("singularity_tamer", "奇点驯服者", "约束奇点核心", "starcoretech:singularity_core");
+        add("void_compressor", "虚空压缩师", "使用虚空压缩机", "starcoretech:void_compressor");
     }
 
     private static void add(String id, String title, String desc, String iconId) {
