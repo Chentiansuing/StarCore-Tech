@@ -228,5 +228,13 @@
   "block.starcoretech.nano_precision_tip": "Nano Precision Tip",
   "item.starcoretech.nano_precision_tip": "Nano Precision Tip",
   "block.starcoretech.nano_molecular_bond": "Nano Molecular Bond",
-  "item.starcoretech.nano_molecular_bond": "Nano Molecular Bond"
+  "item.starcoretech.nano_molecular_bond": "Nano Molecular Bond",
+  "block.starcoretech.frontier_smelter_core": "Frontier Smelter Core",
+  "item.starcoretech.frontier_smelter_core": "Frontier Smelter Core",
+  "block.starcoretech.frontier_smelter_casing": "Frontier Smelter Casing",
+  "item.starcoretech.frontier_smelter_casing": "Frontier Smelter Casing",
+  "block.starcoretech.frontier_research_table": "Frontier Research Table",
+  "item.starcoretech.frontier_research_table": "Frontier Research Table",
+  "block.starcoretech.frontier_miner": "Frontier Miner",
+  "item.starcoretech.frontier_miner": "Frontier Miner"
 }

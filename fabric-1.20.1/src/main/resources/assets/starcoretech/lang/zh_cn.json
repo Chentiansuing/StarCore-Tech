@@ -1500,5 +1500,13 @@
   "block.starcoretech.nano_precision_tip": "精密探针",
   "item.starcoretech.nano_precision_tip": "精密探针",
   "block.starcoretech.nano_molecular_bond": "分子键",
-  "item.starcoretech.nano_molecular_bond": "分子键"
+  "item.starcoretech.nano_molecular_bond": "分子键",
+  "block.starcoretech.frontier_smelter_core": "工业冶炼厂核心",
+  "item.starcoretech.frontier_smelter_core": "工业冶炼厂核心",
+  "block.starcoretech.frontier_smelter_casing": "冶炼厂外壳",
+  "item.starcoretech.frontier_smelter_casing": "冶炼厂外壳",
+  "block.starcoretech.frontier_research_table": "研究台",
+  "item.starcoretech.frontier_research_table": "研究台",
+  "block.starcoretech.frontier_miner": "深层采矿机",
+  "item.starcoretech.frontier_miner": "深层采矿机"
 }
