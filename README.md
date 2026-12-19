@@ -41,6 +41,18 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 - [x] **Pre-release 1**（v0.9.0-rc1）：全量审计 0 遗漏 + 经济防刷/泄漏/性能修复 + 发布说明
 - [x] **Pre-release 2**（v0.9.0-rc2）：修复 Mixin 注入崩溃 + 静态初始化崩溃 + GitHub Release 发布
 
+## 🖼️ Gallery 展示图库
+
+> 由模组内方块纹理拼成的展示板，同步用于 Modrinth gallery。手拿模组物品长按 **W** 可查看对应 Ponder 教程。
+
+| 聚变能源与粒子物理（build152a） | 量子存储与物质压缩（build103a） |
+|---|---|
+| ![聚变与粒子](assets/gallery/01-fusion-particles-152a.png) | ![量子存储](assets/gallery/02-quantum-storage-103a.png) |
+
+| 计算与存储网络 |
+|---|
+| ![计算网络](assets/gallery/03-computing-network.png) |
+
 ## 内容一览
 
 ### Beta 3 — 核能 + 公司帝国 + MixinExtras（Future-Platform 分支）
