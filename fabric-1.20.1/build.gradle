@@ -41,16 +41,16 @@ java {
     withSourcesJar()
 }
 
-// Dedicated run config for capturing real in-game gallery screenshots.
-// Uses Minecraft's built-in quickPlay to auto-create/enter a test world,
-// skipping the title screen and first-run narrator prompt.
+// Dedicated run config for manual in-game testing / gallery screenshots.
+// NOTE: Loom dev client IGNORES --quickPlay program args, so this config
+// cannot auto-enter a world — launch it, then click Singleplayer -> Create
+// New World yourself. Extra heap helps world generation on low-RAM machines.
 // Does NOT modify the default `runClient` config used for publishing.
 loom {
     runs {
         galleryClient {
             client()
-            name = "Gallery Client (quickPlay)"
-            programArgs "--quickPlay", "singleplayer", "New World"
+            name = "Gallery Client (manual test)"
             vmArgs "-Xmx1G", "-XX:+UseSerialGC"
         }
     }
