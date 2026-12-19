@@ -1,10 +1,15 @@
-# StarCore Tech — v1.2.0-alpha2 (build 221a)
+# StarCore Tech — 发布说明
 
-> 科技 / 自动化大型 Minecraft Fabric 模组的 Alpha 构建
+> 科技 / 自动化大型 Minecraft Fabric 模组
 > 分支：`Future-Platform` · **仅支持 Minecraft 1.20.1**
 
-从最初的 Demo 一路走来，历经 Alpha、Beta、Pre-release、v1.0.0 正式版，
-如今 1.1 Alpha 1 的第一批构建（106a → 110a）。**已移除对 1.20.4 的支持，专注 1.20.1。**
+## 版本线状态
+
+- ✅ **v1.1.0 正式版**（2026-12-19）：完整走过 `beta → rc1 → 正式` 流程，内容基于 1.1 alpha1 系列（106a → 473b）整合。**稳定版请用这个。**
+- 🔧 **v1.2.0-dev1-build221a**：Dev 1.0 开发者工作集（可接入 API + 马达/大型齿轮 + `/dev` 命令）—— 开发版。
+- 🧪 **v1.2.0-alpha2 系列**（15a → 172a）：聚变/量子/3D Ponder 等 —— 开发版。
+
+**已移除对 1.20.4 的支持，专注 1.20.1。**
 
 > ⚠️ **Alpha 版本，请勿用于正式游戏。** 稳定版请使用 v1.0.0。
 

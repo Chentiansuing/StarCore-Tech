@@ -2,15 +2,19 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.2.0-alpha2（build 221a）**：**五连热修复**——① 28 个纯物品专属 32×32 图标（唱片/齿轮/自行车/红石粉不再渲染成方块）；② Ponder 改用 U 键、解决 W 前进冲突；③ Ponder 升级为 Create 风格 3D 场景演示（478 场景/1434 步骤，物品+方块双触发）；④ 独立 StarCore Tech 创造标签页；⑤ 物品纹理精细化。670 方块/物品 + 718 配方。**Alpha 版本，请勿用于正式游戏。**
+**稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-## 📦 下载（v1.0.0 正式版）
+**开发线**：`v1.2.0-alpha2`（聚变/量子/3D Ponder 等）与 `v1.2.0-dev1-build221a`（Dev 1.0 开发者工作集：可接入 API + 马达/大型齿轮 + `/dev` 命令），均为**开发版，请勿用于正式存档**。
 
-GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.0.0**
+当前源码版本：`1.2.0-dev1-build221a`。554 方块/物品 + 730 配方。
+
+## 📦 下载（v1.1.0 正式版）
+
+GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.1.0**
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-1.0.0.jar` |
+| Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-1.1.0-official.jar` |
 
 依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
 
@@ -20,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.2.0-dev1-build221a`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-dev1-build221a`
 
 ## 开发进度
 
