@@ -1,4 +1,4 @@
-# StarCore Tech — v1.2.0-alpha2 (build 172a)
+# StarCore Tech — v1.2.0-alpha2 (build 221a)
 
 > 科技 / 自动化大型 Minecraft Fabric 模组的 Alpha 构建
 > 分支：`Future-Platform` · **仅支持 Minecraft 1.20.1**
@@ -9,7 +9,7 @@
 > ⚠️ **Alpha 版本，请勿用于正式游戏。** 稳定版请使用 v1.0.0。
 
 
-## v1.2.0-alpha2 build 172a — 五连热修复
+## v1.2.0-alpha2 build 221a — 五连热修复
 
 > 聚焦体验问题的针对性修复（纯科技）
 
@@ -27,6 +27,23 @@
 
 ### ⑤ 纹理精细化
 纯物品图标从 16×16 方块贴图升级为 32×32 可辨识形状纹理。
+
+
+## v1.2.0-dev1 build 221a — Dev 1.0 开发者工作集
+
+> 纯科技 · 面向模组作者与高级玩家
+
+### 可接入开发者 API
+新增 `com.owner.techdemo.api` 公开包：`StarCoreApi` 门面 + `IEnergyHandler` 接口 + `EnergyBridge`/`MachineBridge`/`RegistryBridge` 三个桥接器。其他模组只用原版类型即可接入能量、识别机器、注册自己的方块，无需接触内部实现。API_VERSION=1，全部方法 null-safe。详见 wiki/开发者API.md。
+
+### 马达与大型齿轮
+三级马达（转速/扭矩/负载）、大型齿轮（传动枢纽，统计相邻 dev1 设备）、传动轴、齿轮外壳，共 10 个真实 BlockEntity 功能实体 + 2 部件。
+
+### 开发者工具
+调试终端（扫描周围方块/BE）、能量探针（读取周围 IEnergyHandler 总量）、系统监视器、开发控制器、接线器、速度传感器；`/dev help|api|status|power|rpm` 命令集。
+
+### 内容规模
+554 注册 ID（+12）、682 blockstate、722 纹理、730 配方、1444 语言键。审计全过、零冲突。
 
 ## 发布状态
 

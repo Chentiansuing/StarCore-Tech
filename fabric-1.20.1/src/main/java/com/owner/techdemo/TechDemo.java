@@ -148,6 +148,11 @@ public class TechDemo implements ModInitializer {
         // Alpha2 build172a: 独立创造标签页（不再挤在红石组）
         com.owner.techdemo.item.StarCoreItemGroup.register();
 
+        // Dev 1.0 build221a: 开发者工作集 + 马达/大型齿轮
+        com.owner.techdemo.dev1.Dev1Blocks.register();
+        com.owner.techdemo.dev1.Dev1BlockEntities.register();
+        com.owner.techdemo.dev1.Dev1Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -177,7 +182,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-alpha2 build172a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-dev1 build221a / Future-Platform)");
     }
 
     public static Identifier id(String path) {

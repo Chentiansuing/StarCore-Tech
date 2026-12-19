@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **v1.2.0-alpha2（build 172a）**：**五连热修复**——① 28 个纯物品专属 32×32 图标（唱片/齿轮/自行车/红石粉不再渲染成方块）；② Ponder 改用 U 键、解决 W 前进冲突；③ Ponder 升级为 Create 风格 3D 场景演示（478 场景/1434 步骤，物品+方块双触发）；④ 独立 StarCore Tech 创造标签页；⑤ 物品纹理精细化。670 方块/物品 + 718 配方。**Alpha 版本，请勿用于正式游戏。**
+当前处于 **v1.2.0-alpha2（build 221a）**：**五连热修复**——① 28 个纯物品专属 32×32 图标（唱片/齿轮/自行车/红石粉不再渲染成方块）；② Ponder 改用 U 键、解决 W 前进冲突；③ Ponder 升级为 Create 风格 3D 场景演示（478 场景/1434 步骤，物品+方块双触发）；④ 独立 StarCore Tech 创造标签页；⑤ 物品纹理精细化。670 方块/物品 + 718 配方。**Alpha 版本，请勿用于正式游戏。**
 
 ## 📦 下载（v1.0.0 正式版）
 
@@ -20,7 +20,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　当前版本：`1.2.0-alpha2-build172a`
+模组 ID：`starcoretech`　当前版本：`1.2.0-dev1-build221a`
 
 ## 开发进度
 
