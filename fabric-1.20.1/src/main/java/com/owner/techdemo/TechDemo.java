@@ -196,6 +196,7 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.loginet.LogiNetBlockEntities.register();
         com.owner.techdemo.loginet.LogiNetEvents.register();
 
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -225,7 +226,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1.1 build83a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1.1 build191a / Future-Platform)");
     }
 
     public static Identifier id(String path) {

@@ -4,9 +4,9 @@
 
 **稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1.1**（`v1.2.0-beta1.1-build83a`，智能物流仓储：统一物品账本 + 分布式存储单元 + 输入/输出总线 + 请求终端真 GUI 搜索取物 + 分类/过滤/缓冲；beta1.1 已有中央监控台）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1.1**（`v1.2.0-beta1.1-build191a`，命令系统更新：统一命令注册表 + `/starcore help|list|search|stats|version|modules` 数据驱动帮助 + `/sc` 短别名；beta1.1 已有智能物流仓储/中央监控台）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
 
-当前源码版本：`1.2.0-beta1.1-build83a`。629 方块/物品 + 805 配方。
+当前源码版本：`1.2.0-beta1.1-build191a`。629 方块/物品 + 805 配方。
 
 ## 📦 下载（v1.1.0 正式版）
 
@@ -24,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1.1-build83a`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1.1-build191a`
 
 ## 开发进度
 
