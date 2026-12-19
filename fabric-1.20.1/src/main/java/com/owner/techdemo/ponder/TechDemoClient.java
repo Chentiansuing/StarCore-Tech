@@ -57,6 +57,12 @@ public class TechDemoClient implements ClientModInitializer {
                 com.owner.techdemo.control.gui.ConsoleScreen::new);
         com.owner.techdemo.control.ControlParticles.register();
 
+        // 1.2 Beta 1.1 build83a: 请求终端 GUI + 物流粒子
+        net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
+                com.owner.techdemo.loginet.LogiNetIds.TERMINAL_SCREEN_HANDLER,
+                com.owner.techdemo.loginet.gui.TerminalScreen::new);
+        com.owner.techdemo.loginet.LogiNetParticles.register();
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
             if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }
