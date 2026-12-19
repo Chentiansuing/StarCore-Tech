@@ -4,9 +4,9 @@
 
 **稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-**1.2 版本线**（已重建为规范路径 `demo → alpha → beta → rc → 正式`）：当前处于 **🎬 Demo 1**（`v1.2.0-demo1-build01`，智能制造 4.0），历史 alpha 构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：**🎬 Demo 1**（智能制造 4.0）已发布 → 当前处于 **🧪 Alpha 1**（`v1.2.0-alpha1-build13a`，纳米科技与分子制造）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
 
-当前源码版本：`1.2.0-demo1-build01`。569 方块/物品 + 745 配方。
+当前源码版本：`1.2.0-alpha1-build13a`。583 方块/物品 + 759 配方。
 
 ## 📦 下载（v1.1.0 正式版）
 
@@ -24,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-demo1-build01`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-alpha1-build13a`
 
 ## 开发进度
 

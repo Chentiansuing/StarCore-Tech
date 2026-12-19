@@ -158,6 +158,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.demo1.Demo1BlockEntities.register();
         com.owner.techdemo.demo1.Demo1Events.register();
 
+        // 1.2 Alpha 1 build13a: 纳米科技与分子制造
+        com.owner.techdemo.nano1.Nano1Blocks.register();
+        com.owner.techdemo.nano1.Nano1BlockEntities.register();
+        com.owner.techdemo.nano1.Nano1Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -187,7 +192,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-demo1 build01 / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-alpha1 build13a / Future-Platform)");
     }
 
     public static Identifier id(String path) {
