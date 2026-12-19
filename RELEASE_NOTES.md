@@ -1,4 +1,4 @@
-# StarCore Tech — v1.2.0-alpha2 (build 171a)
+# StarCore Tech — v1.2.0-alpha2 (build 172a)
 
 > 科技 / 自动化大型 Minecraft Fabric 模组的 Alpha 构建
 > 分支：`Future-Platform` · **仅支持 Minecraft 1.20.1**
@@ -9,7 +9,7 @@
 > ⚠️ **Alpha 版本，请勿用于正式游戏。** 稳定版请使用 v1.0.0。
 
 
-## v1.2.0-alpha2 build 171a — 五连热修复
+## v1.2.0-alpha2 build 172a — 五连热修复
 
 > 聚焦体验问题的针对性修复（纯科技）
 
