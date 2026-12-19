@@ -423,6 +423,40 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("wheel", "其他组件/Misc", "Wheel", "§bWheel§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("wireless_receiver", "红石逻辑/Logic", "Wireless Receiver", "§bWireless Receiver§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
         PonderRegistry.regPublic("wireless_transmitter", "红石逻辑/Logic", "Wireless Transmitter", "§bWireless Transmitter§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
+        // ===== Alpha2 build152a: 聚变能源与粒子物理（33 条）=====
+        PonderRegistry.regPublic("tokamak_reactor", "聚变与粒子/Fusion & Particles", "托卡马克反应堆", "§b托卡马克反应堆§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("particle_accelerator", "聚变与粒子/Fusion & Particles", "粒子加速器", "§b粒子加速器§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("particle_collider", "聚变与粒子/Fusion & Particles", "粒子对撞机", "§b粒子对撞机§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("fusion_generator", "聚变与粒子/Fusion & Particles", "聚变发电机", "§b聚变发电机§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("plasma_containment", "聚变与粒子/Fusion & Particles", "等离子体约束器", "§b等离子体约束器§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("synchrotron", "聚变与粒子/Fusion & Particles", "同步辐射源", "§b同步辐射源§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("neutron_beam", "聚变与粒子/Fusion & Particles", "中子束发生器", "§b中子束发生器§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("antimatter_containment", "聚变与粒子/Fusion & Particles", "反物质约束器", "§b反物质约束器§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("magnetic_coil", "聚变与粒子/Fusion & Particles", "磁约束线圈", "§b磁约束线圈§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("particle_detector", "聚变与粒子/Fusion & Particles", "粒子探测器", "§b粒子探测器§0 属于 Alpha2 build152a 聚变能源与粒子物理（纯科技）。\n\n§n原理§0: 聚变堆需磁线圈约束高温等离子体；粒子加速→对撞→探测构成完整实验链。\n\n§e命令§0: 站在设备上方执行 §6/fusion status§0 查看状态。");
+        PonderRegistry.regPublic("fusion_fuel_tank", "聚变与粒子/Fusion & Particles", "聚变燃料仓", "§b聚变燃料仓§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("deuterium_tank", "聚变与粒子/Fusion & Particles", "氘储罐", "§b氘储罐§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("tritium_tank", "聚变与粒子/Fusion & Particles", "氚储罐", "§b氚储罐§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("vacuum_chamber", "聚变与粒子/Fusion & Particles", "真空室", "§b真空室§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("superconducting_magnet", "聚变与粒子/Fusion & Particles", "超导磁体", "§b超导磁体§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("energy_extractor", "聚变与粒子/Fusion & Particles", "能量提取器", "§b能量提取器§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("plasma_coolant_loop", "聚变与粒子/Fusion & Particles", "等离子冷却回路", "§b等离子冷却回路§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("fusion_radiation_shield", "聚变与粒子/Fusion & Particles", "聚变辐射屏蔽", "§b聚变辐射屏蔽§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("particle_source", "聚变与粒子/Fusion & Particles", "粒子源", "§b粒子源§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("focusing_lens", "聚变与粒子/Fusion & Particles", "聚焦透镜", "§b聚焦透镜§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("deflector_magnet", "聚变与粒子/Fusion & Particles", "偏转磁铁", "§b偏转磁铁§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("beam_pipe", "聚变与粒子/Fusion & Particles", "束流管道", "§b束流管道§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("detector_array", "聚变与粒子/Fusion & Particles", "探测器阵列", "§b探测器阵列§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("forcefield_generator", "聚变与粒子/Fusion & Particles", "力场发生器", "§b力场发生器§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("resonant_cavity", "聚变与粒子/Fusion & Particles", "谐振腔", "§b谐振腔§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("rf_cavity", "聚变与粒子/Fusion & Particles", "射频腔", "§b射频腔§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("cryo_pump", "聚变与粒子/Fusion & Particles", "低温泵", "§b低温泵§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("fusion_heat_exchanger", "聚变与粒子/Fusion & Particles", "聚变热交换器", "§b聚变热交换器§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("fusion_turbine", "聚变与粒子/Fusion & Particles", "聚变涡轮机", "§b聚变涡轮机§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("voltage_regulator", "聚变与粒子/Fusion & Particles", "稳压器", "§b稳压器§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("particle_filter", "聚变与粒子/Fusion & Particles", "粒子过滤器", "§b粒子过滤器§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("decay_pool", "聚变与粒子/Fusion & Particles", "衰变池", "§b衰变池§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
+        PonderRegistry.regPublic("annihilation_chamber", "聚变与粒子/Fusion & Particles", "湮灭室", "§b湮灭室§0 是聚变与粒子科技的配套部件。\n\n§n用途§0: 参与聚变反应堆、粒子加速器、对撞机与反物质约束的搭建与能量/束流传输。\n\n§e提示§0: 手持此物品长按 §nW§0 查看教程。");
     }
 
     private PonderRegistryExtra() {}
