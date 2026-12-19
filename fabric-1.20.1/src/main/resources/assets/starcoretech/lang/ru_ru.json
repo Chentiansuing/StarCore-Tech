@@ -244,5 +244,13 @@
   "block.starcoretech.frontier_rotary_shaft": "Rotary Shaft",
   "item.starcoretech.frontier_rotary_shaft": "Rotary Shaft",
   "block.starcoretech.frontier_extractor": "Extractor",
-  "item.starcoretech.frontier_extractor": "Extractor"
+  "item.starcoretech.frontier_extractor": "Extractor",
+  "block.starcoretech.sp_boiler": "Sp Boiler",
+  "item.starcoretech.sp_boiler": "Sp Boiler",
+  "block.starcoretech.sp_pipe": "Sp Pipe",
+  "item.starcoretech.sp_pipe": "Sp Pipe",
+  "block.starcoretech.sp_turbine_gen": "Sp Turbine Gen",
+  "item.starcoretech.sp_turbine_gen": "Sp Turbine Gen",
+  "block.starcoretech.sp_condenser": "Sp Condenser",
+  "item.starcoretech.sp_condenser": "Sp Condenser"
 }

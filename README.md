@@ -4,9 +4,9 @@
 
 **稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1**（`v1.2.0-beta1-build20a`，动态机械与机器联动：物流传送带 / 能量管道网络 / 旋转传动轴 / 物品提取器，带看得见的粒子动画；build01 已有多方块冶炼厂 + 真 GUI + 科技树 + 深层采矿）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1**（`v1.2.0-beta1-build64a`，蒸汽动力闭环：锅炉 → 蒸汽管道 → 轮机发电 → 冷凝回收，接进能量网络；build20a 已有多方联动机械、build01 有多方块冶炼厂 + 真 GUI + 科技树）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
 
-当前源码版本：`1.2.0-beta1-build20a`。591 方块/物品 + 767 配方。
+当前源码版本：`1.2.0-beta1-build64a`。595 方块/物品 + 771 配方。
 
 ## 📦 下载（v1.1.0 正式版）
 
@@ -24,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1-build20a`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1-build64a`
 
 ## 开发进度
 

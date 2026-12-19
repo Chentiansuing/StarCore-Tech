@@ -174,6 +174,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.frontier2.Frontier2BlockEntities.register();
         com.owner.techdemo.frontier2.Frontier2Events.register();
 
+        // 1.2 Beta 1 build64a: 蒸汽动力闭环（接 20a 能量网络）
+        com.owner.techdemo.steampower.SteamPowerBlocks.register();
+        com.owner.techdemo.steampower.SteamPowerBlockEntities.register();
+        com.owner.techdemo.steampower.SteamPowerEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -203,7 +208,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1 build20a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1 build64a / Future-Platform)");
     }
 
     public static Identifier id(String path) {

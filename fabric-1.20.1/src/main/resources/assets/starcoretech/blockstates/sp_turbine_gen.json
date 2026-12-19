@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/sp_turbine_gen"
+    }
+  }
+}

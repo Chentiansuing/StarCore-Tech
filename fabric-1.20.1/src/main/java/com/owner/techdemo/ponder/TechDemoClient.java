@@ -45,6 +45,9 @@ public class TechDemoClient implements ClientModInitializer {
         // 1.2 Beta 1 build20a: 动态机械可视化粒子
         com.owner.techdemo.frontier2.Frontier2Particles.register();
 
+        // 1.2 Beta 1 build64a: 蒸汽动力可视化粒子
+        com.owner.techdemo.steampower.SteamPowerParticles.register();
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
             if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }

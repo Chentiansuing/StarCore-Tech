@@ -1516,5 +1516,13 @@
   "block.starcoretech.frontier_rotary_shaft": "旋转传动轴",
   "item.starcoretech.frontier_rotary_shaft": "旋转传动轴",
   "block.starcoretech.frontier_extractor": "物品提取器",
-  "item.starcoretech.frontier_extractor": "物品提取器"
+  "item.starcoretech.frontier_extractor": "物品提取器",
+  "block.starcoretech.sp_boiler": "蒸汽锅炉",
+  "item.starcoretech.sp_boiler": "蒸汽锅炉",
+  "block.starcoretech.sp_pipe": "蒸汽管道",
+  "item.starcoretech.sp_pipe": "蒸汽管道",
+  "block.starcoretech.sp_turbine_gen": "蒸汽轮机发电机",
+  "item.starcoretech.sp_turbine_gen": "蒸汽轮机发电机",
+  "block.starcoretech.sp_condenser": "蒸汽冷凝器",
+  "item.starcoretech.sp_condenser": "蒸汽冷凝器"
 }
