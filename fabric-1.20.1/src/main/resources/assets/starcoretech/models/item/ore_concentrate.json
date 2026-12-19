@@ -1,3 +1,6 @@
 {
-  "parent": "starcoretech:block/ore_concentrate"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/ore_concentrate"
+  }
 }

@@ -76,8 +76,8 @@
   "item.starcoretech.gear_item": "Gear (Item)",
   "block.starcoretech.lock_item": "Lock (Item)",
   "item.starcoretech.lock_item": "Lock (Item)",
-  "key.starcoretech.ponder": "思索（長押し）",
-  "category.starcoretech.ponder": "StarCore Tech",
+  "key.starcoretech.ponder": "Ponder (hold U, on item or block)",
+  "category.starcoretech.ponder": "StarCore Tech · Ponder",
   "block.starcoretech.fusion_generator_mk4": "Fusion Generator Mk4",
   "item.starcoretech.fusion_generator_mk4": "Fusion Generator Mk4",
   "block.starcoretech.tokamak_reactor": "Tokamak Reactor",
@@ -145,5 +145,6 @@
   "item.starcoretech.voltage_regulator": "Voltage Regulator",
   "item.starcoretech.particle_filter": "Particle Filter",
   "item.starcoretech.decay_pool": "Decay Pool",
-  "item.starcoretech.annihilation_chamber": "Annihilation Chamber"
+  "item.starcoretech.annihilation_chamber": "Annihilation Chamber",
+  "itemGroup.starcoretech.starcoretech": "StarCore Tech"
 }

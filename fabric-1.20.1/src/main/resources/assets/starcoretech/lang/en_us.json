@@ -126,8 +126,8 @@
   "item.starcoretech.npc_worker": "NPC Worker",
   "block.starcoretech.cable_item": "Cable",
   "item.starcoretech.cable_item": "Cable",
-  "key.starcoretech.ponder": "Ponder (hold)",
-  "category.starcoretech.ponder": "StarCore Tech",
+  "key.starcoretech.ponder": "Ponder (hold U, on item or block)",
+  "category.starcoretech.ponder": "StarCore Tech · Ponder",
   "block.starcoretech.computer": "Computer",
   "item.starcoretech.computer": "Computer",
   "block.starcoretech.network_core": "Network Core",
@@ -1417,5 +1417,6 @@
   "block.starcoretech.decay_pool": "Decay Pool",
   "item.starcoretech.decay_pool": "Decay Pool",
   "block.starcoretech.annihilation_chamber": "Annihilation Chamber",
-  "item.starcoretech.annihilation_chamber": "Annihilation Chamber"
+  "item.starcoretech.annihilation_chamber": "Annihilation Chamber",
+  "itemGroup.starcoretech.starcoretech": "StarCore Tech"
 }

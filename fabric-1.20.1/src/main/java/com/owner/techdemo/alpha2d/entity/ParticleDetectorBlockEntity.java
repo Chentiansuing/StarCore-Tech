@@ -28,7 +28,7 @@ public class ParticleDetectorBlockEntity extends BlockEntity {
     public static void tick(World world, BlockPos pos, BlockState state, ParticleDetectorBlockEntity be) {
         if (world.isClient) return;
         if (world.getTime() % 20 != 0) return;
-        be.signals++; be.counts += be.efficiency / 10;
+        be.signals = Math.min(1_000_000_000, be.signals + 1); be.counts = Math.min(1_000_000_000, be.counts + be.efficiency / 10);
         be.online = be.efficiency > 0; be.markDirty();
     }
 

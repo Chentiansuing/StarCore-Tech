@@ -33,7 +33,7 @@ public class PlasmaContainmentBlockEntity extends BlockEntity {
         for (int dx=-3;dx<=3;dx++) for (int dy=-3;dy<=3;dy++) for (int dz=-3;dz<=3;dz++) {
             if (world.getBlockState(pos.add(dx,dy,dz)).getBlock() == Alpha2dBlocks.FORCEFIELD_GENERATOR) field++;
         }
-        be.temperature += field * 1000; be.density = field * 20;
+        be.temperature = Math.min(1_000_000_000, be.temperature + field * 1000); be.density = field * 20;
         be.stability = Math.max(0, 100 - field); be.contained = field >= 2;
         be.markDirty();
     }

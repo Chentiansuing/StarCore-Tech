@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "item/generated",
   "textures": {
-    "layer0": "starcoretech:block/portal_key"
+    "layer0": "starcoretech:item/portal_key"
   }
 }

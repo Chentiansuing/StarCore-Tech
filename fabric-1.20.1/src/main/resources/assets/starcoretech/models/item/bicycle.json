@@ -1,3 +1,6 @@
 {
-  "parent": "starcoretech:block/bicycle"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/bicycle"
+  }
 }

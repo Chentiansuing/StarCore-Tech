@@ -33,7 +33,7 @@ public class TokamakReactorBlockEntity extends BlockEntity {
             BlockEntity e = world.getBlockEntity(pos.add(dx,dy,dz));
             if (e instanceof MagneticCoilBlockEntity) mag++;
         }
-        be.plasma = mag * 12; be.temperature = 150000000 + mag * 5000000;
+        be.plasma = mag * 12; be.temperature = (int) Math.min(1_000_000_000L, 150000000L + (long) mag * 5000000L);
         be.confinement = Math.min(100, mag * 10 + 20); be.stable = mag >= 6;
         be.markDirty();
     }

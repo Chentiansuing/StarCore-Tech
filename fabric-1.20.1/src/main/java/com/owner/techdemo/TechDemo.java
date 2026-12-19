@@ -140,10 +140,13 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha2c.Alpha2cBlockEntities.register();
         com.owner.techdemo.alpha2c.Alpha2cEvents.register();
 
-        // Alpha2 build152a: 聚变能源与粒子物理
+        // Alpha2 build171a: 聚变能源与粒子物理
         com.owner.techdemo.alpha2d.Alpha2dBlocks.register();
         com.owner.techdemo.alpha2d.Alpha2dBlockEntities.register();
         com.owner.techdemo.alpha2d.Alpha2dEvents.register();
+
+        // Alpha2 build171a: 独立创造标签页（不再挤在红石组）
+        com.owner.techdemo.item.StarCoreItemGroup.register();
 
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
@@ -174,7 +177,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-alpha2 build152a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-alpha2 build171a / Future-Platform)");
     }
 
     public static Identifier id(String path) {

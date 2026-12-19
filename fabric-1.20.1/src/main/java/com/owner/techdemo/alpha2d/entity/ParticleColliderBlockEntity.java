@@ -29,7 +29,7 @@ public class ParticleColliderBlockEntity extends BlockEntity {
         if (world.isClient) return;
         if (world.getTime() % 20 != 0) return;
         be.luminosity = Math.min(1000, be.luminosity + 5);
-        be.collisions += be.luminosity / 10; be.events += be.luminosity / 50;
+        be.collisions = Math.min(1_000_000_000, be.collisions + be.luminosity / 10); be.events = Math.min(1_000_000_000, be.events + be.luminosity / 50);
         be.running = be.luminosity > 0; be.markDirty();
     }
 

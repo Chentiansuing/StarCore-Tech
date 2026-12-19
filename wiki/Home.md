@@ -1,7 +1,7 @@
 # StarCore Tech Wiki
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组
-> 当前版本：**1.2.0-alpha2-build152a**（Alpha 2）（Alpha，仅供测试）
+> 当前版本：**1.2.0-alpha2-build171a**（Alpha 2）（Alpha，仅供测试）
 > 稳定版：v1.0.0
 
 ## 快速开始

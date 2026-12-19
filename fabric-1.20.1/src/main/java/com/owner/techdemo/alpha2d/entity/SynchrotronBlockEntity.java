@@ -28,7 +28,7 @@ public class SynchrotronBlockEntity extends BlockEntity {
     public static void tick(World world, BlockPos pos, BlockState state, SynchrotronBlockEntity be) {
         if (world.isClient) return;
         if (world.getTime() % 20 != 0) return;
-        be.beam += 10; be.energy = be.beam / 2; be.radiation = be.beam * 3;
+        be.beam = Math.min(1_000_000_000, be.beam + 10); be.energy = be.beam / 2; be.radiation = Math.min(1_000_000_000, be.beam * 3);
         be.active = be.beam > 0; be.markDirty();
     }
 

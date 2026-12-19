@@ -34,7 +34,7 @@ public class ParticleAcceleratorBlockEntity extends BlockEntity {
             if (world.getBlockState(pos.add(dx,dy,dz)).getBlock() == Alpha2dBlocks.RF_CAVITY) cav++;
         }
         be.energy = cav * 50; be.velocity = Math.min(299792458, be.velocity + cav * 1000);
-        be.particles += cav; be.active = cav > 0; be.markDirty();
+        be.particles = Math.min(1_000_000_000, be.particles + cav); be.active = cav > 0; be.markDirty();
     }
 
     @Override protected void writeNbt(NbtCompound nbt) {

@@ -28,8 +28,8 @@ public class NeutronBeamBlockEntity extends BlockEntity {
     public static void tick(World world, BlockPos pos, BlockState state, NeutronBeamBlockEntity be) {
         if (world.isClient) return;
         if (world.getTime() % 20 != 0) return;
-        be.intensity = Math.min(100, be.intensity + 2); be.flux += be.intensity * 10;
-        be.target += be.intensity / 20; be.firing = be.intensity > 0; be.markDirty();
+        be.intensity = Math.min(100, be.intensity + 2); be.flux = Math.min(1_000_000_000, be.flux + be.intensity * 10);
+        be.target = Math.min(1_000_000_000, be.target + be.intensity / 20); be.firing = be.intensity > 0; be.markDirty();
     }
 
     @Override protected void writeNbt(NbtCompound nbt) {

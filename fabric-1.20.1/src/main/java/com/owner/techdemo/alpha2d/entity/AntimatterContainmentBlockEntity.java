@@ -33,7 +33,7 @@ public class AntimatterContainmentBlockEntity extends BlockEntity {
             BlockEntity e = world.getBlockEntity(pos.add(dx,dy,dz));
             if (e instanceof MagneticCoilBlockEntity) mag++;
         }
-        be.mass += 1; be.confinement = Math.max(0, 100 - be.mass/10 + mag*5);
+        be.mass = Math.min(1_000_000_000, be.mass + 1); be.confinement = Math.max(0, Math.min(100, 100 - be.mass/10 + mag*5));
         be.stable = be.confinement > 20;
         if (!be.stable) be.annihilations++;
         be.markDirty();

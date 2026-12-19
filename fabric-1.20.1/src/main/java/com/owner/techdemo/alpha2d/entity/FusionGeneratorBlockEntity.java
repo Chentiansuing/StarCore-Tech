@@ -29,7 +29,7 @@ public class FusionGeneratorBlockEntity extends BlockEntity {
         if (world.isClient) return;
         if (world.getTime() % 20 != 0) return;
         if (be.fuel > 0) {
-            be.output += be.efficiency * 10; be.fuel -= 1; be.online = true;
+            be.output = Math.min(1_000_000_000, be.output + be.efficiency * 10); be.fuel = Math.max(0, be.fuel - 1); be.online = true;
         } else { be.online = false; be.output = 0; }
         be.markDirty();
     }

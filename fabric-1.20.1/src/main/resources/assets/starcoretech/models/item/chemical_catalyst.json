@@ -1,3 +1,6 @@
 {
-  "parent": "starcoretech:block/chemical_catalyst"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/chemical_catalyst"
+  }
 }

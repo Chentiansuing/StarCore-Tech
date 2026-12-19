@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "item/generated",
   "textures": {
-    "layer0": "starcoretech:block/corp_coin"
+    "layer0": "starcoretech:item/corp_coin"
   }
 }

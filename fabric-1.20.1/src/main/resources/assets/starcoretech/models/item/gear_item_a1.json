@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "item/generated",
   "textures": {
-    "layer0": "starcoretech:block/gear_item_a1"
+    "layer0": "starcoretech:item/gear_item_a1"
   }
 }

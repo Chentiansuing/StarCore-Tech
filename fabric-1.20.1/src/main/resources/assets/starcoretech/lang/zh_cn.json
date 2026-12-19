@@ -126,8 +126,8 @@
   "item.starcoretech.npc_worker": "NPC工人",
   "block.starcoretech.cable_item": "钢缆(物品)",
   "item.starcoretech.cable_item": "钢缆(物品)",
-  "key.starcoretech.ponder": "思索（长按）",
-  "category.starcoretech.ponder": "星核科技",
+  "key.starcoretech.ponder": "思索（长按 U，物品/方块均可）",
+  "category.starcoretech.ponder": "星核科技 · 思索",
   "block.starcoretech.computer": "电脑",
   "item.starcoretech.computer": "电脑",
   "block.starcoretech.network_core": "网络核心",
@@ -1417,5 +1417,6 @@
   "block.starcoretech.decay_pool": "衰变池",
   "item.starcoretech.decay_pool": "衰变池",
   "block.starcoretech.annihilation_chamber": "湮灭室",
-  "item.starcoretech.annihilation_chamber": "湮灭室"
+  "item.starcoretech.annihilation_chamber": "湮灭室",
+  "itemGroup.starcoretech.starcoretech": "StarCore Tech"
 }

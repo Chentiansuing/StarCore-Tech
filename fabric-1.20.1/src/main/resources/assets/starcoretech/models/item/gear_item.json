@@ -1,3 +1,6 @@
 {
-  "parent": "starcoretech:block/gear_item"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/gear_item"
+  }
 }

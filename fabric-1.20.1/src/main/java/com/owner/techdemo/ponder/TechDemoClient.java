@@ -3,25 +3,31 @@ package com.owner.techdemo.ponder;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
+import net.minecraft.block.Block;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.util.Identifier;
+import net.minecraft.util.hit.BlockHitResult;
+import net.minecraft.util.hit.HitResult;
 import org.lwjgl.glfw.GLFW;
 
 /**
- * 客户端入口 —— 实现 Create 风格的"思索"交互：
- * 仅当手持模组物品（在物品栏/主手拿着）时，长按 W 键填满进度才弹出教程书。
- * 单纯准星指向方块不再触发——必须手里拿着该模组的物品。
+ * 客户端入口 —— 171a 修复 Ponder 交互：
+ *  1) W 键与前进冲突 → 改用 U 键（Create 同款），不再清零移动输入。
+ *  2) 手持物品 / 看向方块都能触发 → 双目标解析。
+ *  3) 文字书没用 → 打开 Create 风格的 3D 场景演示 PonderScreen。
  */
 public class TechDemoClient implements ClientModInitializer {
 
     private static final KeyBinding PONDER_KEY = KeyBindingHelper.registerKeyBinding(
             new KeyBinding("key.starcoretech.ponder", InputUtil.Type.KEYSYM,
-                    GLFW.GLFW_KEY_W, "category.starcoretech.ponder"));
+                    GLFW.GLFW_KEY_U, "category.starcoretech.ponder"));
 
     private int holdTicks = 0;
-    private static final int REQUIRED_TICKS = 40; // 2 秒长按
+    private static final int REQUIRED_TICKS = 10; // 0.5 秒长按
     private String lastTargetKey = "";
 
     @Override
@@ -33,7 +39,7 @@ public class TechDemoClient implements ClientModInitializer {
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
-            if (mc.player == null || mc.world == null) { holdTicks = 0; return; }
+            if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }
 
             // 解析当前"可思索"目标：仅手持模组物品
             String target = resolveTarget(mc);
@@ -44,17 +50,12 @@ public class TechDemoClient implements ClientModInitializer {
 
             if (PONDER_KEY.isPressed()) {
                 holdTicks++;
-                // 思索时锁定移动：长按 W 会和前进冲突，清掉输入避免玩家一边看教程一边掉坑
-                mc.player.input.movementForward = 0;
-                mc.player.input.movementSideways = 0;
-                // 显示进度条（actionbar）
                 int pct = Math.min(100, holdTicks * 100 / REQUIRED_TICKS);
                 mc.player.sendMessage(net.minecraft.text.Text.literal(
-                        "§b[思索] §f正在思考 " + target + " ... " + pct + "%"), true);
+                        "§b[思索] §f" + target + " ... " + pct + "%"), true);
                 if (holdTicks >= REQUIRED_TICKS) {
                     holdTicks = 0;
-                    ItemStack book = PonderRegistry.bookFor(target);
-                    mc.player.useBook(book, net.minecraft.util.Hand.MAIN_HAND);
+                    PonderScreen.open(target); // 3D 场景演示，替代文字书
                 }
             } else {
                 holdTicks = 0;
@@ -62,12 +63,22 @@ public class TechDemoClient implements ClientModInitializer {
         });
     }
 
-    /** 只解析手持的模组物品；准星指向方块不再触发（按主人要求：只有物品栏里拿着才生效） */
+    /** 优先手持模组物品；否则准星指向模组方块。两种都能触发。 */
     private static String resolveTarget(MinecraftClient mc) {
         ItemStack held = mc.player.getMainHandStack();
         if (!held.isEmpty()) {
-            net.minecraft.util.Identifier id = net.minecraft.registry.Registries.ITEM.getId(held.getItem());
-            if (id.getNamespace().equals("starcoretech")) return id.getPath();
+            Identifier id = Registries.ITEM.getId(held.getItem());
+            if (id.getNamespace().equals("starcoretech") && PonderRegistry.has(id.getPath())) {
+                return id.getPath();
+            }
+        }
+        HitResult hit = mc.crosshairTarget;
+        if (hit instanceof BlockHitResult bhr) {
+            Block b = mc.world.getBlockState(bhr.getBlockPos()).getBlock();
+            Identifier id = Registries.BLOCK.getId(b);
+            if (id.getNamespace().equals("starcoretech") && PonderRegistry.has(id.getPath())) {
+                return id.getPath();
+            }
         }
         return null;
     }

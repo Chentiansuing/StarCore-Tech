@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "item/generated",
   "textures": {
-    "layer0": "starcoretech:block/fuel_rod_item"
+    "layer0": "starcoretech:item/fuel_rod_item"
   }
 }
