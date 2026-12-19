@@ -184,6 +184,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.highspeed.HighSpeedBlockEntities.register();
         com.owner.techdemo.highspeed.HighSpeedEvents.register();
 
+        // 1.2 Beta 1.1 build30a: 中央监控台（汇总能量网/蒸汽网/传动链）
+        com.owner.techdemo.control.ControlIds.register();
+        com.owner.techdemo.control.ControlBlocks.register();
+        com.owner.techdemo.control.ControlBlockEntities.register();
+        com.owner.techdemo.control.ControlEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -213,7 +219,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1 build109a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1.1 build30a / Future-Platform)");
     }
 
     public static Identifier id(String path) {

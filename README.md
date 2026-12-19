@@ -4,9 +4,9 @@
 
 **稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1**（`v1.2.0-beta1-build109a`，高速马达与传动系统：三级高速马达 + 涡轮马达 + 飞轮/齿轮箱/离合器/调速器等 12 部件，接进传动轴链；build64a 蒸汽动力闭环、build20a 动态机械、build01 多方块冶炼厂）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1.1**（`v1.2.0-beta1.1-build30a`，中央监控台：真 GUI 仪表盘汇总能量网/蒸汽网/传动链 + 传感器/显示屏/报警器/各类仪表；beta1 已有高速马达/蒸汽动力/动态机械/多方块冶炼厂）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
 
-当前源码版本：`1.2.0-beta1-build109a`。607 方块/物品 + 783 配方。
+当前源码版本：`1.2.0-beta1.1-build30a`。617 方块/物品 + 793 配方。
 
 ## 📦 下载（v1.1.0 正式版）
 
@@ -24,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1-build109a`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1.1-build30a`
 
 ## 开发进度
 
