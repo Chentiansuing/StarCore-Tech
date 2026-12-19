@@ -43,6 +43,10 @@ public class RotaryShaftBlockEntity extends BlockEntity {
                 if (n instanceof RotaryShaftBlockEntity other && other != be) {
                     target = Math.max(target, other.rpm * 0.82f);
                 }
+                // build109a 功能更新：从高速马达/蒸汽轮机等 IRotarySource 继承转速
+                if (n instanceof com.owner.techdemo.api.IRotarySource src && n != be) {
+                    target = Math.max(target, src.getOutputRpm());
+                }
             }
         }
         // 平滑趋近目标转速

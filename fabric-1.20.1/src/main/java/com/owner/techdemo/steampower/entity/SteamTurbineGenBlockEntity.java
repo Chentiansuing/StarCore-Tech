@@ -14,7 +14,7 @@ import net.minecraft.world.World;
  * 蒸汽轮机发电机：消耗蒸汽 → 输出电能到相邻 IEnergyHandler（20a 能量管道/电池）。
  * 这是蒸汽动力闭环的关键——把蒸汽转成能进电网的电。转子角速度随负荷变化。
  */
-public class SteamTurbineGenBlockEntity extends BlockEntity implements ISteamHandler {
+public class SteamTurbineGenBlockEntity extends BlockEntity implements ISteamHandler, com.owner.techdemo.api.IRotarySource {
 
     public static final int CAPACITY = 1000;
     private int steam = 0;
@@ -32,6 +32,9 @@ public class SteamTurbineGenBlockEntity extends BlockEntity implements ISteamHan
     public float getRotorAngle() { return rotorAngle; }
     public float getRpm() { return rpm; }
     public boolean isRunning() { return rpm > 0.01f; }
+
+    // build109a: 作为旋转动力源，让蒸汽轮机也能驱动相邻传动轴
+    @Override public float getOutputRpm() { return rpm * 2.0f; }
 
     @Override public int receiveSteam(int amount, boolean simulate) {
         int a = Math.min(Math.max(0, amount), CAPACITY - steam);

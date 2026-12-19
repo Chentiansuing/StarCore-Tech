@@ -179,6 +179,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.steampower.SteamPowerBlockEntities.register();
         com.owner.techdemo.steampower.SteamPowerEvents.register();
 
+        // 1.2 Beta 1 build109a: 高速马达与传动系统（IRotarySource 接传动轴链）
+        com.owner.techdemo.highspeed.HighSpeedBlocks.register();
+        com.owner.techdemo.highspeed.HighSpeedBlockEntities.register();
+        com.owner.techdemo.highspeed.HighSpeedEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -208,7 +213,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1 build64a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1 build109a / Future-Platform)");
     }
 
     public static Identifier id(String path) {
