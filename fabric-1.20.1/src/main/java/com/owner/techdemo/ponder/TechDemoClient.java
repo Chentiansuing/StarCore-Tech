@@ -42,6 +42,9 @@ public class TechDemoClient implements ClientModInitializer {
                 com.owner.techdemo.frontier.FrontierIds.SMELTER_SCREEN_HANDLER,
                 com.owner.techdemo.frontier.gui.SmelterScreen::new);
 
+        // 1.2 Beta 1 build20a: 动态机械可视化粒子
+        com.owner.techdemo.frontier2.Frontier2Particles.register();
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
             if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }

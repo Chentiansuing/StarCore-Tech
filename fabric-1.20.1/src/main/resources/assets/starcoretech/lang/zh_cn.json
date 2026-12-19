@@ -1508,5 +1508,13 @@
   "block.starcoretech.frontier_research_table": "研究台",
   "item.starcoretech.frontier_research_table": "研究台",
   "block.starcoretech.frontier_miner": "深层采矿机",
-  "item.starcoretech.frontier_miner": "深层采矿机"
+  "item.starcoretech.frontier_miner": "深层采矿机",
+  "block.starcoretech.frontier_conveyor": "物流传送带",
+  "item.starcoretech.frontier_conveyor": "物流传送带",
+  "block.starcoretech.frontier_energy_pipe": "能量管道",
+  "item.starcoretech.frontier_energy_pipe": "能量管道",
+  "block.starcoretech.frontier_rotary_shaft": "旋转传动轴",
+  "item.starcoretech.frontier_rotary_shaft": "旋转传动轴",
+  "block.starcoretech.frontier_extractor": "物品提取器",
+  "item.starcoretech.frontier_extractor": "物品提取器"
 }

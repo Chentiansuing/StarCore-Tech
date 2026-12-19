@@ -236,5 +236,13 @@
   "block.starcoretech.frontier_research_table": "Frontier Research Table",
   "item.starcoretech.frontier_research_table": "Frontier Research Table",
   "block.starcoretech.frontier_miner": "Frontier Miner",
-  "item.starcoretech.frontier_miner": "Frontier Miner"
+  "item.starcoretech.frontier_miner": "Frontier Miner",
+  "block.starcoretech.frontier_conveyor": "Conveyor",
+  "item.starcoretech.frontier_conveyor": "Conveyor",
+  "block.starcoretech.frontier_energy_pipe": "Energy Pipe",
+  "item.starcoretech.frontier_energy_pipe": "Energy Pipe",
+  "block.starcoretech.frontier_rotary_shaft": "Rotary Shaft",
+  "item.starcoretech.frontier_rotary_shaft": "Rotary Shaft",
+  "block.starcoretech.frontier_extractor": "Extractor",
+  "item.starcoretech.frontier_extractor": "Extractor"
 }
