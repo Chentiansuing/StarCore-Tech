@@ -216,6 +216,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.quantum13.Quantum13BlockEntities.register();
         com.owner.techdemo.quantum13.Quantum13Events.register();
 
+        // 1.3 Pre-Alpha 1 build 11a: 传动杆/记录器/摄像机/机箱/游戏机/组装机床/组装机器/晶体管
+        com.owner.techdemo.prealpha1.PreAlpha1Blocks.register();
+        com.owner.techdemo.prealpha1.PreAlpha1BlockEntities.register();
+        com.owner.techdemo.prealpha1.PreAlpha1Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

@@ -1,7 +1,7 @@
 package com.owner.techdemo;
 
 /**
- * 1.3-prototype2 — 版本信息单一真相源（BuildInfo / 原型版）。
+ * 1.3-prealpha1-build11a — 版本信息单一真相源（BuildInfo / 预Alpha）。
  *
  * 所有运行时显示的版本号（命令、日志、GUI）都从此类读取，
  * 避免散落硬编码导致发布时漏改。发布新版本只需改：
@@ -11,10 +11,10 @@ package com.owner.techdemo;
 public final class BuildInfo {
 
     /** 完整版本字符串（与 fabric.mod.json 的 version 一致） */
-    public static final String VERSION = "1.3-prototype2";
+    public static final String VERSION = "1.3-prealpha1-build11a";
 
-    /** 阶段中文名：Demo / Alpha / Beta / Beta 1.1 / RC / 正式 / 预发布 / 原型 */
-    public static final String PHASE = "Prototype 2";
+    /** 阶段中文名：Demo / Alpha / Beta / Beta 1.1 / RC / 正式 / 预发布 / 原型 / 预Alpha */
+    public static final String PHASE = "Pre-Alpha 1 · Build 11a";
 
     /** 目标 Minecraft 版本 */
     public static final String MC_VERSION = "1.20.1";
