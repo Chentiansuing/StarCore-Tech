@@ -48,6 +48,9 @@ public final class GreenstoneNetwork {
             } else if (be instanceof com.owner.techdemo.greenstone.entity.GreenstoneTorchBlockEntity src && src.isPowered()) {
                 best = Math.max(best, FULL);
             }
+            // 1.3 Prototype 2 联动：原版红石信号也可作为绿石输入源（红石→绿石桥接）
+            int vanilla = world.getEmittedRedstonePower(scratch.toImmutable(), d.getOpposite());
+            if (vanilla > 0) best = Math.max(best, vanilla);
         }
         return best;
     }
@@ -56,6 +59,20 @@ public final class GreenstoneNetwork {
     public static int signalAt(World world, BlockPos pos) {
         BlockEntity be = world.getBlockEntity(pos);
         return be instanceof GreenstoneWireBlockEntity wire ? wire.getSignal() : 0;
+    }
+
+    /**
+     * 1.3 Prototype 2: 读取某坐标指定方向的输入信号（供二极管/逻辑元件定向读取）。
+     * 只看该方向邻格的绿石线强度或激活源，不做全向取最大。
+     */
+    public static int signalFrom(World world, BlockPos pos, Direction dir) {
+        BlockPos n = pos.add(dir.getVector());
+        BlockEntity be = world.getBlockEntity(n);
+        if (be instanceof GreenstoneWireBlockEntity wire) return wire.getSignal();
+        if (be instanceof com.owner.techdemo.greenstone.entity.GreenstoneTorchBlockEntity src && src.isPowered()) return FULL;
+        // 逻辑元件（二极管/锁存器/分配器）的输出也算信号源
+        if (be instanceof IGreenstoneOutput logic) return logic.getOutput();
+        return 0;
     }
 
     private GreenstoneNetwork() {}

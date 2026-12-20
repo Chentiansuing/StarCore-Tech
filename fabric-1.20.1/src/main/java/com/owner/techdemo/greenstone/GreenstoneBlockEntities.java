@@ -23,6 +23,19 @@ public final class GreenstoneBlockEntities {
     public static final BlockEntityType<GreenstonePlateBlockEntity> GREENSTONE_PLATE =
         BlockEntityType.Builder.create(GreenstonePlateBlockEntity::new, GreenstoneBlocks.GREENSTONE_PLATE).build(null);
 
+    public static final BlockEntityType<GreenstoneDiodeBlockEntity> GREENSTONE_DIODE =
+        BlockEntityType.Builder.create(GreenstoneDiodeBlockEntity::new, GreenstoneBlocks.GREENSTONE_DIODE).build(null);
+    public static final BlockEntityType<GreenstoneLatchBlockEntity> GREENSTONE_LATCH =
+        BlockEntityType.Builder.create(GreenstoneLatchBlockEntity::new, GreenstoneBlocks.GREENSTONE_LATCH).build(null);
+    public static final BlockEntityType<GreenstoneSplitterBlockEntity> GREENSTONE_SPLITTER =
+        BlockEntityType.Builder.create(GreenstoneSplitterBlockEntity::new, GreenstoneBlocks.GREENSTONE_SPLITTER).build(null);
+    public static final BlockEntityType<GreenstoneRelayArrayBlockEntity> GREENSTONE_RELAY_ARRAY =
+        BlockEntityType.Builder.create(GreenstoneRelayArrayBlockEntity::new, GreenstoneBlocks.GREENSTONE_RELAY_ARRAY).build(null);
+    public static final BlockEntityType<GreenstoneAndGateBlockEntity> GREENSTONE_AND_GATE =
+        BlockEntityType.Builder.create(GreenstoneAndGateBlockEntity::new, GreenstoneBlocks.GREENSTONE_AND_GATE).build(null);
+    public static final BlockEntityType<GreenstoneOrGateBlockEntity> GREENSTONE_OR_GATE =
+        BlockEntityType.Builder.create(GreenstoneOrGateBlockEntity::new, GreenstoneBlocks.GREENSTONE_OR_GATE).build(null);
+
     public static void register() {
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_torch"), GREENSTONE_TORCH);
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_wire"), GREENSTONE_WIRE);
@@ -31,6 +44,12 @@ public final class GreenstoneBlockEntities {
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_piston"), GREENSTONE_PISTON);
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_lamp"), GREENSTONE_LAMP);
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_plate"), GREENSTONE_PLATE);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_diode"), GREENSTONE_DIODE);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_latch"), GREENSTONE_LATCH);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_splitter"), GREENSTONE_SPLITTER);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_relay_array"), GREENSTONE_RELAY_ARRAY);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_and_gate"), GREENSTONE_AND_GATE);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("greenstone_or_gate"), GREENSTONE_OR_GATE);
     }
     private GreenstoneBlockEntities() {}
 }
