@@ -31,3 +31,11 @@ texture_preview.png
 
 # JVM crash logs
 hs_err_pid*.log
+
+# Windows system file
+desktop.ini
+
+# independent repos (SSAA lives in its own GitHub repo)
+ssaa/
+spaa-work/
+smtp-server-api-addon/
