@@ -25,7 +25,8 @@ for path in glob.glob(f"{src}/**/*.java", recursive=True):
         continue
     prefix = "BLOCK:" if base.endswith("Blocks.java") else "ITEM:"
     text = open(path, encoding="utf-8").read()
-    for m in re.finditer(r'\breg\("([^"]+)"', text):
+    # 1.2.1: 同时匹配 reg("id") 与 register("id") 两种 helper（此前漏掉 register 导致 conveyor 重复注册未被发现）
+    for m in re.finditer(r'\b(?:reg|register)\("([^"]+)"', text):
         id_locations[prefix + m.group(1)].append(os.path.relpath(path, src))
 
 # 1b) 直接 Registry.register(Registries.BLOCK/ITEM, id("xxx"), ...) 的注册（TechDemo.java 等）
@@ -52,7 +53,7 @@ missing_bs = sorted(set(id_locations) - bs - {k for k,v in id_locations.items() 
 # 简化：只看明确是 Blocks 文件注册的
 block_ids = set()
 for path in glob.glob(f"{src}/**/*Blocks.java", recursive=True):
-    for m in re.finditer(r'\breg\("([^"]+)"', open(path, encoding="utf-8").read()):
+    for m in re.finditer(r'\b(?:reg|register)\("([^"]+)"', open(path, encoding="utf-8").read()):
         block_ids.add(m.group(1))
 # 直接注册的 BLOCK（TechDemo.java）
 for path in glob.glob(f"{src}/**/*.java", recursive=True):
@@ -71,7 +72,7 @@ if not no_bs and not no_im:
 # 3) 纯物品（Items 文件注册）需要 item model
 item_ids = set()
 for path in glob.glob(f"{src}/**/*Items.java", recursive=True):
-    for m in re.finditer(r'\breg\("([^"]+)"', open(path, encoding="utf-8").read()):
+    for m in re.finditer(r'\b(?:reg|register)\("([^"]+)"', open(path, encoding="utf-8").read()):
         item_ids.add(m.group(1))
 no_item_im = sorted(item_ids - im)
 if no_item_im:

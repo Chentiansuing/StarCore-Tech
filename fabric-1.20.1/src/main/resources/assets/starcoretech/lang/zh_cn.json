@@ -1689,5 +1689,7 @@
   "block.starcoretech.q13_matter_compressor": "物质压缩器",
   "item.starcoretech.q13_matter_compressor": "物质压缩器",
   "block.starcoretech.q13_quantum_storage": "量子存储阵列",
-  "item.starcoretech.q13_quantum_storage": "量子存储阵列"
+  "item.starcoretech.q13_quantum_storage": "量子存储阵列",
+  "block.starcoretech.p13_conveyor": "传送带",
+  "item.starcoretech.p13_conveyor": "传送带"
 }

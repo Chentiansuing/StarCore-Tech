@@ -10,18 +10,11 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
 
-/**
- * 1.3 Prototype 2: 吸附式机械臂 —— 真抓放。
- * 从面向的容器抓 1 个物品到内部 held，再放到背面的容器。真·物品搬运，
- * 抓取/释放计数基于真实成功的操作（不再是空转计数）。
- */
+/** 1.3 Prototype 2: 吸附式机械臂 —— 真抓放容器物品 */
 public class SuctionArmBlockEntity extends BlockEntity {
-    private int grabs = 0;
-    private int releases = 0;
+    private int grabs = 0, releases = 0, power = 100, facing = 0;
     private boolean holding = false;
-    private int power = 100;
     private ItemStack held = ItemStack.EMPTY;
-    private int facing = 0;
 
     public SuctionArmBlockEntity(BlockPos pos, BlockState state) { super(P13BlockEntities.SUCTION_ARM, pos, state); }
     public int getGrabs() { return grabs; }
@@ -37,45 +30,31 @@ public class SuctionArmBlockEntity extends BlockEntity {
 
     public static void tick(World world, BlockPos pos, BlockState state, SuctionArmBlockEntity be) {
         if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-        if (be.power <= 0) return;
-
+        if (world.getTime() % 10 != 0 || be.power <= 0) return;
         Direction f = be.facing();
-        BlockPos front = pos.offset(f);
-        BlockPos back = pos.offset(f.getOpposite());
-
         if (!be.holding) {
-            // 抓取：从面前容器抽 1 个物品
-            Inventory src = invAt(world, front);
+            Inventory src = invAt(world, pos.offset(f));
             if (src != null) {
                 for (int i = 0; i < src.size(); i++) {
                     ItemStack s = src.getStack(i);
                     if (s.isEmpty()) continue;
-                    be.held = s.copy(); be.held.setCount(1);
-                    s.decrement(1);
-                    be.holding = true; be.grabs++;
-                    be.power = Math.max(0, be.power - 1);
-                    be.markDirty();
-                    break;
+                    be.held = s.copy(); be.held.setCount(1); s.decrement(1);
+                    be.holding = true; be.grabs++; be.power = Math.max(0, be.power - 1);
+                    be.markDirty(); break;
                 }
             }
         } else {
-            // 放置：把 held 塞进背后容器
-            Inventory dst = invAt(world, back);
+            Inventory dst = invAt(world, pos.offset(f.getOpposite()));
             if (dst != null && insertInto(dst, be.held)) {
-                be.held = ItemStack.EMPTY;
-                be.holding = false; be.releases++;
-                be.power = Math.max(0, be.power - 1);
-                be.markDirty();
+                be.held = ItemStack.EMPTY; be.holding = false; be.releases++;
+                be.power = Math.max(0, be.power - 1); be.markDirty();
             }
         }
     }
-
-    private static Inventory invAt(World world, BlockPos pos) {
-        BlockEntity be = world.getBlockEntity(pos);
+    private static Inventory invAt(World w, BlockPos p) {
+        BlockEntity be = w.getBlockEntity(p);
         return be instanceof Inventory inv ? inv : null;
     }
-
     private static boolean insertInto(Inventory inv, ItemStack stack) {
         for (int i = 0; i < inv.size(); i++) {
             ItemStack slot = inv.getStack(i);
@@ -87,19 +66,16 @@ public class SuctionArmBlockEntity extends BlockEntity {
         }
         return false;
     }
-
     @Override protected void writeNbt(NbtCompound nbt) {
         super.writeNbt(nbt);
         nbt.putInt("grabs", grabs); nbt.putInt("releases", releases);
-        nbt.putBoolean("holding", holding); nbt.putInt("power", power);
-        nbt.putInt("facing", facing);
+        nbt.putBoolean("holding", holding); nbt.putInt("power", power); nbt.putInt("facing", facing);
         if (!held.isEmpty()) nbt.put("held", held.writeNbt(new NbtCompound()));
     }
     @Override public void readNbt(NbtCompound nbt) {
         super.readNbt(nbt);
         grabs = nbt.getInt("grabs"); releases = nbt.getInt("releases");
-        holding = nbt.getBoolean("holding"); power = nbt.getInt("power");
-        facing = nbt.getInt("facing");
+        holding = nbt.getBoolean("holding"); power = nbt.getInt("power"); facing = nbt.getInt("facing");
         held = nbt.contains("held", 10) ? ItemStack.fromNbt(nbt.getCompound("held")) : ItemStack.EMPTY;
     }
 }

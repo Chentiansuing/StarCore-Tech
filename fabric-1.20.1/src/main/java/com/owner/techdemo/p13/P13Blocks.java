@@ -38,7 +38,7 @@ public final class P13Blocks {
         reg("robot", ROBOT);
         reg("p13_gearbox", GEARBOX);
         reg("screen", SCREEN);
-        reg("conveyor", CONVEYOR);
+        reg("p13_conveyor", CONVEYOR);
         reg("suction_arm", SUCTION_ARM);
         reg("heat_core", HEAT_CORE);
         reg("p13_sensor_array", SENSOR_ARRAY);
