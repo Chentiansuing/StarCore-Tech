@@ -1689,5 +1689,7 @@
   "block.starcoretech.q13_matter_compressor": "Q13 Matter Compressor",
   "item.starcoretech.q13_matter_compressor": "Q13 Matter Compressor",
   "block.starcoretech.q13_quantum_storage": "Q13 Quantum Storage",
-  "item.starcoretech.q13_quantum_storage": "Q13 Quantum Storage"
+  "item.starcoretech.q13_quantum_storage": "Q13 Quantum Storage",
+  "block.starcoretech.p13_conveyor": "Conveyor",
+  "item.starcoretech.p13_conveyor": "Conveyor"
 }

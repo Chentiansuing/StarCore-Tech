@@ -11,17 +11,12 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
 
-/**
- * 1.3 Prototype 2: 传送带 —— 真物品搬运。
- * 每 8 tick 从背面容器抽 1 个物品进 buffer，再从 buffer 推 1 个到正面容器。
- * 串联多条传送带即形成真实物流线（不再是计数空壳）。
- */
+/** 1.3 Prototype 2: 传送带 —— 真搬运物品（背面抽→buffer→正面推） */
 public class ConveyorBlockEntity extends BlockEntity {
     private int items = 0;
     private int speed = 8;
     private boolean running = false;
     private int direction = 0;
-    /** 真实物品缓冲（9 格，NBT 持久化） */
     public final SimpleInventory buffer = new SimpleInventory(9);
 
     public ConveyorBlockEntity(BlockPos pos, BlockState state) { super(P13BlockEntities.CONVEYOR, pos, state); }
@@ -29,7 +24,6 @@ public class ConveyorBlockEntity extends BlockEntity {
     public void setItems(int v) { this.items = v; markDirty(); }
     public int getSpeed() { return speed; }
     public void setSpeed(int v) { this.speed = v; markDirty(); }
-    public boolean getRunning() { return running; }
     public boolean isRunning() { return running; }
     public void setRunning(boolean v) { this.running = v; markDirty(); }
     public int getDirection() { return direction; }
@@ -38,50 +32,32 @@ public class ConveyorBlockEntity extends BlockEntity {
 
     public static void tick(World world, BlockPos pos, BlockState state, ConveyorBlockEntity be) {
         if (world.isClient) return;
-        int interval = Math.max(1, 16 - be.speed); // speed 越高越快
+        int interval = Math.max(1, 16 - be.speed);
         if (world.getTime() % interval != 0) return;
-
         Direction f = be.facing();
-        BlockPos front = pos.offset(f);
-        BlockPos back = pos.offset(f.getOpposite());
-
-        // 1) 从 buffer 推 1 个物品到正面容器
-        Inventory target = invAt(world, front);
+        Inventory target = invAt(world, pos.offset(f));
+        Inventory source = invAt(world, pos.offset(f.getOpposite()));
         if (target != null) {
             for (int i = 0; i < be.buffer.size(); i++) {
                 ItemStack stack = be.buffer.getStack(i);
                 if (stack.isEmpty()) continue;
-                if (insertInto(target, stack)) {
-                    be.items++;
-                    be.setRunning(true);
-                    be.markDirty();
-                    break;
-                }
+                if (insertInto(target, stack)) { be.items++; be.setRunning(true); be.markDirty(); break; }
             }
         }
-
-        // 2) 从背面容器抽 1 个物品进 buffer
-        Inventory source = invAt(world, back);
         if (source != null && !isFull(be.buffer)) {
             for (int i = 0; i < source.size(); i++) {
                 ItemStack stack = source.getStack(i);
                 if (stack.isEmpty()) continue;
                 ItemStack one = stack.copy(); one.setCount(1);
-                if (insertInto(be.buffer, one)) {
-                    stack.decrement(1);
-                    be.markDirty();
-                    break;
-                }
+                if (insertInto(be.buffer, one)) { stack.decrement(1); be.markDirty(); break; }
             }
         }
         if (target == null && source == null) be.setRunning(false);
     }
-
-    private static Inventory invAt(World world, BlockPos pos) {
-        BlockEntity be = world.getBlockEntity(pos);
+    private static Inventory invAt(World w, BlockPos p) {
+        BlockEntity be = w.getBlockEntity(p);
         return be instanceof Inventory inv ? inv : null;
     }
-
     private static boolean insertInto(Inventory inv, ItemStack stack) {
         for (int i = 0; i < inv.size(); i++) {
             ItemStack slot = inv.getStack(i);
@@ -93,7 +69,6 @@ public class ConveyorBlockEntity extends BlockEntity {
         }
         return false;
     }
-
     private static boolean isFull(Inventory inv) {
         for (int i = 0; i < inv.size(); i++) {
             ItemStack s = inv.getStack(i);
@@ -101,7 +76,6 @@ public class ConveyorBlockEntity extends BlockEntity {
         }
         return true;
     }
-
     @Override protected void writeNbt(NbtCompound nbt) {
         super.writeNbt(nbt);
         nbt.putInt("items", items); nbt.putInt("speed", speed);

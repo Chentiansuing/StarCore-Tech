@@ -82,7 +82,7 @@ P13_MACHINES = [
      "屏幕 - 显示联网设备总数与系统状态的可编程终端",
      [("lines","int","0"),("page","int","0"),("refresh","int","0"),("online","boolean","true")],
      "        int n=0;\n        for (int dx=-6;dx<=6;dx+=2) for (int dz=-6;dz<=6;dz+=2) {\n            if (world.getBlockEntity(pos.add(dx,0,dz))!=null) n++; }\n        be.setLines(n); be.setRefresh(be.getRefresh()+1);\n        be.setOnline(n>0); be.markDirty();"),
-    ("conveyor", "Conveyor", "CONVEYOR", 4.0, 3, "GRAY",
+    ("p13_conveyor", "Conveyor", "CONVEYOR", 4.0, 3, "GRAY",
      "传送带 - 定向输送物品，记录吞吐与速度，串联成产线",
      [("items","int","0"),("speed","int","8"),("running","boolean","false"),("direction","int","0")],
      "        be.setItems(be.getItems()+be.getSpeed()/8);\n        be.setRunning(be.getSpeed()>0); be.markDirty();"),
@@ -140,6 +140,9 @@ def gen_package(pkg, base, machines, parts, title):
     # entities
     for ident,cls,be,hard,lum,color,desc,fields,tick in machines:
         p=f"{base}/entity/{cls}BlockEntity.java"
+        # P2 加固: 若文件已存在且被后续版本改造过（含真功能），不覆盖
+        if os.path.exists(p) and os.path.getsize(p) > 1200:
+            print('  skip (already patched):',os.path.basename(p)); continue
         code = gen_entity(pkg,U,cls,be,desc,fields,tick)
         if ident == "greenstone_wire":
             code = code.replace("if (world.getTime() % 20 != 0) return;", "// 绿石线每 tick 传播（比红石中继快一倍）")

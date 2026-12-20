@@ -35,7 +35,7 @@ public final class P13BlockEntities {
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("robot"), ROBOT);
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("p13_gearbox"), GEARBOX);
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("screen"), SCREEN);
-        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("conveyor"), CONVEYOR);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("p13_conveyor"), CONVEYOR);
         Registry.register(Registries.BLOCK_ENTITY_TYPE, TechDemo.id("suction_arm"), SUCTION_ARM);
     }
     private P13BlockEntities() {}

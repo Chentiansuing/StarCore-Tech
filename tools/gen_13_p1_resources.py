@@ -104,7 +104,7 @@ BLOCKS = [
     ("robot","机器人",GRAY,'frame'),
     ("p13_gearbox","传动盒",STEEL,'gear'),
     ("screen","屏幕",BLUE,'screen'),
-    ("conveyor","传送带",GRAY,'belt'),
+    ("p13_conveyor","传送带",GRAY,'belt'),
     ("suction_arm","吸附式机械臂",CYAN,'arm'),
     ("heat_core","热能核心",ORANGE,'chip'),
     ("p13_sensor_array","传感器阵列",CYAN,'probe'),
@@ -128,7 +128,7 @@ EN = {
  'greenstone_comparator':'Greenstone Comparator','greenstone_piston':'Greenstone Piston','greenstone_lamp':'Greenstone Lamp',
  'greenstone_plate':'Greenstone Pressure Plate','greenstone_dust':'Greenstone Dust','greenstone_ingot':'Greenstone Ingot',
  'greenstone_block':'Greenstone Block','heat_torch':'Heat Torch','altimeter':'Altimeter','thermometer':'Thermometer',
- 'drone':'Drone','robot':'Robot','p13_gearbox':'Gearbox','screen':'Screen','conveyor':'Conveyor',
+ 'drone':'Drone','robot':'Robot','p13_gearbox':'Gearbox','screen':'Screen','p13_conveyor':'Conveyor',
  'suction_arm':'Suction Arm','heat_core':'Heat Core','p13_sensor_array':'Sensor Array','p13_servo_motor':'Servo Motor',
 }
 CN = {n:cn for n,cn,_,_ in BLOCKS}
