@@ -11,10 +11,10 @@ package com.owner.techdemo;
 public final class BuildInfo {
 
     /** 完整版本字符串（与 fabric.mod.json 的 version 一致） */
-    public static final String VERSION = "1.2.0-rc2";
+    public static final String VERSION = "1.2.0";
 
     /** 阶段中文名：Demo / Alpha / Beta / Beta 1.1 / RC / 正式 */
-    public static final String PHASE = "Release Candidate 2";
+    public static final String PHASE = "Stable Release";
 
     /** 目标 Minecraft 版本 */
     public static final String MC_VERSION = "1.20.1";

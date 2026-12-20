@@ -1,8 +1,8 @@
 # StarCore Tech Wiki
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组
-> 稳定版：**v1.1.0**（正式发布，含 beta → rc1 → 正式完整流程）
-> 开发版：**1.2.0-rc2**（Release Candidate 2，发布候选，仅供测试）
+> 稳定版：**v1.2.0**（2026-12-20 正式发布，完整走过 demo → alpha → beta → rc1 → rc2 → 正式）
+> 开发版：无（当前为正式版）
 
 ## 快速开始
 
