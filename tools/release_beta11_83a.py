@@ -60,8 +60,6 @@ BODY = """## 1.2 Beta 1.1 build83a — 智能物流仓储
 - ✅ 静态初始化 1039 方法零危险、发布审计 0 issues
 - ✅ 编译通过、jar 2.3MB、版本号正确
 
----
-*1.2 Beta 1.1 build83a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

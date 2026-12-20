@@ -61,8 +61,6 @@ BODY = """## 1.2 Beta 1 build20a — 动态机械与机器联动
 - ✅ 静态初始化审计 871 方法零危险引用、发布审计 0 issues
 - ✅ 编译通过、jar 打包成功、版本号正确
 
----
-*1.2 Beta 1 build20a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

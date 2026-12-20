@@ -45,8 +45,6 @@ body = """## v1.2.0-alpha2 build 171a — 五连热修复
 - ✅ 478 Ponder 场景、部件 ID 100% 真实存在
 - ✅ 编译通过、jar 打包成功、runClient 实机加载零崩溃
 
----
-*v1.2.0-alpha2 build171a — Generated with WorkBuddy*
 """
 rel = req(API + "/releases", "POST", {
     "tag_name": TAG, "target_commitish": "Future-Platform",

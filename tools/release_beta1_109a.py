@@ -61,8 +61,6 @@ BODY = """## 1.2 Beta 1 build109a — 高速马达与传动系统
 - ✅ 静态初始化 943 方法零危险、发布审计 0 issues
 - ✅ 编译通过、jar 2.1MB、版本号正确
 
----
-*1.2 Beta 1 build109a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

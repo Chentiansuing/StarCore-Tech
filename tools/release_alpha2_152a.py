@@ -48,8 +48,6 @@ Alpha 2 第四弹：聚变能源与粒子物理（纯科技，零魔法）。
 - ✅ 33 条新 Ponder 教程零空页
 - ✅ 8 种语言翻译键全补齐
 
----
-*v1.2.0-alpha2 build152a — Generated with WorkBuddy*
 """
 rel = req(API + "/releases", "POST", {
     "tag_name": TAG, "target_commitish": "Future-Platform",

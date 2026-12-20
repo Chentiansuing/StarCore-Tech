@@ -56,8 +56,6 @@ help / status（一眼看全厂）/ radius。<br>右击控制台开 GUI，右击
 - ✅ 静态初始化 987 方法零危险、发布审计 0 issues
 - ✅ 编译通过、jar 2.2MB、版本号正确
 
----
-*1.2 Beta 1.1 build30a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

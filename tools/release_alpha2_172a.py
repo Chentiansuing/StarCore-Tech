@@ -40,8 +40,6 @@ build171a 的场景演示其实只是在 2D 屏幕上摆物品图标，并非真
 - ✅ 542 ID 零冲突、699 方法零危险、发布审计 0 issues
 - ✅ 478 Ponder 场景 / 1434 步骤，部件 ID 100% 真实存在
 
----
-*v1.2.0-alpha2 build172a — Generated with WorkBuddy*
 """
 rel = req(API + "/releases", "POST", {
     "tag_name": TAG, "target_commitish": "Future-Platform",

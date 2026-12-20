@@ -61,8 +61,6 @@ BODY = """## 1.2 Beta 1 build01 — 前沿工业系统
 - ✅ 编译通过、jar 打包成功、发布审计 0 issues
 - ✅ 版本线文档已更新（wiki/版本历史.md：Beta 1 阶段）
 
----
-*1.2 Beta 1 build01 — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

@@ -63,8 +63,6 @@ notes = """# StarCore Tech — v1.1.0-alpha1 (build 110a)
 将 `starcore-tech-fabric-1.20.1-<版本>.jar` 放入 `mods` 文件夹。
 依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
 
----
-*Single-version build · Generated with WorkBuddy*
 """
 open(root + "/RELEASE_NOTES.md", "w", encoding="utf-8").write(notes)
 print("RELEASE_NOTES.md -> single-version 1.20.1 build110a")

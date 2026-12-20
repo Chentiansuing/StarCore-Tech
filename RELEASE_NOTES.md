@@ -120,5 +120,3 @@
 将 `starcore-tech-fabric-1.20.1-<版本>.jar` 放入 `mods` 文件夹。
 依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
 
----
-*Single-version build · Generated with WorkBuddy*

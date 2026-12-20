@@ -39,8 +39,6 @@ body = """## v1.2.0-dev1 build 221a — Dev 1.0 开发者工作集
 - ✅ 722 纹理 / 730 配方 / 1444 语言键
 - ✅ 编译通过、jar 打包成功、发布审计 0 issues
 
----
-*v1.2.0-dev1 build221a — Generated with WorkBuddy*
 """
 rel = req(API + "/releases", "POST", {
     "tag_name": TAG, "target_commitish": "Future-Platform",

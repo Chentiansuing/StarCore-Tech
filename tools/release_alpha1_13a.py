@@ -60,8 +60,6 @@ Demo 1（智能制造 4.0）已发布 → 当前 **Alpha 1**（纳米科技）�
 - ✅ 编译通过、jar 打包成功、发布审计 0 issues
 - ✅ 版本线文档已更新（wiki/版本历史.md）
 
----
-*1.2 Alpha 1 build13a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

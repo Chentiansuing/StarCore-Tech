@@ -63,8 +63,6 @@ Beta / RC / 正式版尚未发布，不会跳阶段虚发。
 - ✅ 编译通过、jar 打包成功、发布审计 0 issues
 - ✅ 版本线文档已重建（wiki/版本历史.md）
 
----
-*1.2 Demo 1 build01 — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

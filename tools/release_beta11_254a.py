@@ -59,8 +59,6 @@ BODY = """## 1.2 Beta 1.1 build254a — 无线能量传输网络
 - ✅ 静态初始化 1091 方法零危险、发布审计 0 issues
 - ✅ 编译通过、jar 2.3MB、版本号正确
 
----
-*1.2 Beta 1.1 build254a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

@@ -49,8 +49,6 @@ Alpha 2 第三弹：量子存储与物质压缩（纯科技，零魔法）。
 - ✅ clean build 一次过，393 class（23 alpha2c）
 - ✅ 审计发现的 33 条缺失翻译已补全
 
----
-*v1.2.0-alpha2 build103a — Generated with WorkBuddy*
 """
 rel = req(API + "/releases", "POST", {
     "tag_name": TAG, "target_commitish": "Future-Platform",

@@ -64,8 +64,6 @@ BODY = """## 1.2 Beta 1 build64a — 蒸汽动力闭环
 - ✅ 静态初始化 891 方法零危险、发布审计 0 issues
 - ✅ 编译通过、jar 2.1MB、版本号正确
 
----
-*1.2 Beta 1 build64a — Generated with WorkBuddy*
 """
 
 rel = req(API, "POST", {

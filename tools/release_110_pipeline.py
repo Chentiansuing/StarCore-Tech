@@ -50,8 +50,6 @@ COMMON = """## StarCore Tech v1.1.0
 ### 依赖
 Fabric API（必需）· MixinExtras 已内置 · 仅 1.20.1（1.20.4 支持已移除）。
 
----
-*StarCore Tech v1.1.0 — Generated with WorkBuddy*
 """
 
 STAGES = [
