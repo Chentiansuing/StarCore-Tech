@@ -3,26 +3,36 @@ package com.owner.techdemo.ponder;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
+import net.minecraft.block.Block;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.util.Identifier;
 import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.hit.HitResult;
 import org.lwjgl.glfw.GLFW;
 
 /**
- * 客户端入口 —— 实现 Create 风格的"思索"交互：
- * 准星指向模组方块/手持模组物品时，长按 W 键（可配置）填满进度后弹出教程书。
+ * 客户端入口 —— 171a 修复 Ponder 交互：
+ *  1) W 键与前进冲突 → 改用 U 键（Create 同款），不再清零移动输入。
+ *  2) 手持物品 / 看向方块都能触发 → 双目标解析。
+ *  3) 文字书没用 → 打开 Create 风格的 3D 场景演示 PonderScreen。
  */
 public class TechDemoClient implements ClientModInitializer {
 
     private static final KeyBinding PONDER_KEY = KeyBindingHelper.registerKeyBinding(
             new KeyBinding("key.starcoretech.ponder", InputUtil.Type.KEYSYM,
-                    GLFW.GLFW_KEY_W, "category.starcoretech.ponder"));
+                    GLFW.GLFW_KEY_U, "category.starcoretech.ponder"));
+
+    /** 1.2.1 prerelease 2: O 键打开配置菜单（含联系作者入口） */
+    private static final KeyBinding CONFIG_KEY = KeyBindingHelper.registerKeyBinding(
+            new KeyBinding("key.starcoretech.config", InputUtil.Type.KEYSYM,
+                    GLFW.GLFW_KEY_O, "category.starcoretech.ponder"));
 
     private int holdTicks = 0;
-    private static final int REQUIRED_TICKS = 40; // 2 秒长按
+    private static final int REQUIRED_TICKS = 10; // 0.5 秒长按
     private String lastTargetKey = "";
 
     @Override
@@ -32,11 +42,35 @@ public class TechDemoClient implements ClientModInitializer {
                 com.owner.techdemo.alpha4.TechDemoIds.FACTORY_SCREEN_HANDLER,
                 com.owner.techdemo.alpha4.gui.FactoryScreen::new);
 
+        // 1.2 Beta 1: 工业冶炼厂 GUI
+        net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
+                com.owner.techdemo.frontier.FrontierIds.SMELTER_SCREEN_HANDLER,
+                com.owner.techdemo.frontier.gui.SmelterScreen::new);
+
+        // 1.2 Beta 1 build20a: 中央控制台 GUI（粒子见下方统一引擎）
+        net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
+                com.owner.techdemo.control.ControlIds.CONSOLE_SCREEN_HANDLER,
+                com.owner.techdemo.control.gui.ConsoleScreen::new);
+
+        // 1.2 Beta 1.1 build83a: 请求终端 GUI
+        net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
+                com.owner.techdemo.loginet.LogiNetIds.TERMINAL_SCREEN_HANDLER,
+                com.owner.techdemo.loginet.gui.TerminalScreen::new);
+
+        // 1.2.1 prerelease 1: 统一可视化粒子引擎 —— 把原先 6 个各自盲扫
+        // 玩家周围立方体的粒子类（动态机械/蒸汽/高速马达/监控/物流/无线能量）
+        // 合并为单次扫描，坐标 Mutable 复用，消除每秒数十万次临时对象分配。
+        com.owner.techdemo.particle.UnifiedParticleEngine.register();
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
-            if (mc.player == null || mc.world == null) { holdTicks = 0; return; }
+            // 1.2.1 prerelease 2: O 键打开配置菜单（按下沿触发，界面打开时不处理 Ponder）
+            if (CONFIG_KEY.wasPressed()) {
+                mc.setScreen(new com.owner.techdemo.config.gui.ConfigScreen());
+            }
+            if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }
 
-            // 解析当前"可思索"目标：优先准星方块，其次手持物品
+            // 解析当前"可思索"目标：仅手持模组物品
             String target = resolveTarget(mc);
             if (target == null) { holdTicks = 0; lastTargetKey = ""; return; }
 
@@ -45,14 +79,12 @@ public class TechDemoClient implements ClientModInitializer {
 
             if (PONDER_KEY.isPressed()) {
                 holdTicks++;
-                // 显示进度条（actionbar）
                 int pct = Math.min(100, holdTicks * 100 / REQUIRED_TICKS);
                 mc.player.sendMessage(net.minecraft.text.Text.literal(
-                        "§b[思索] §f正在思考 " + target + " ... " + pct + "%"), true);
+                        "§b[思索] §f" + target + " ... " + pct + "%"), true);
                 if (holdTicks >= REQUIRED_TICKS) {
                     holdTicks = 0;
-                    ItemStack book = PonderRegistry.bookFor(target);
-                    mc.player.useBook(book, net.minecraft.util.Hand.MAIN_HAND);
+                    PonderScreen.open(target); // 3D 场景演示，替代文字书
                 }
             } else {
                 holdTicks = 0;
@@ -60,24 +92,21 @@ public class TechDemoClient implements ClientModInitializer {
         });
     }
 
-    /** 返回 (注册名, 显示名)，或 null */
+    /** 优先手持模组物品；否则准星指向模组方块。两种都能触发。 */
     private static String resolveTarget(MinecraftClient mc) {
-        // 1) 准星方块
-        HitResult hit = mc.crosshairTarget;
-        if (hit != null && hit.getType() == HitResult.Type.BLOCK && mc.world != null) {
-            BlockHitResult bhr = (BlockHitResult) hit;
-            net.minecraft.block.BlockState st = mc.world.getBlockState(bhr.getBlockPos());
-            net.minecraft.util.Identifier id = net.minecraft.registry.Registries.BLOCK.getId(st.getBlock());
-            if (id.getNamespace().equals("starcoretech")) return id.getPath();
-        }
-        // 2) 手持物品
         ItemStack held = mc.player.getMainHandStack();
         if (!held.isEmpty()) {
-            net.minecraft.util.Identifier id = net.minecraft.registry.Registries.ITEM.getId(held.getItem());
-            if (id.getNamespace().equals("starcoretech")) {
-                String path = id.getPath();
-                // 方块物品 → 同名教程；纯物品 → 尝试 gear_item 等
-                return path;
+            Identifier id = Registries.ITEM.getId(held.getItem());
+            if (id.getNamespace().equals("starcoretech") && PonderRegistry.has(id.getPath())) {
+                return id.getPath();
+            }
+        }
+        HitResult hit = mc.crosshairTarget;
+        if (hit instanceof BlockHitResult bhr) {
+            Block b = mc.world.getBlockState(bhr.getBlockPos()).getBlock();
+            Identifier id = Registries.BLOCK.getId(b);
+            if (id.getNamespace().equals("starcoretech") && PonderRegistry.has(id.getPath())) {
+                return id.getPath();
             }
         }
         return null;

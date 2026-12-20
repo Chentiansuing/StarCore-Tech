@@ -1,3 +1,6 @@
 {
-  "parent": "starcoretech:block/portable_teleporter"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/portable_teleporter"
+  }
 }

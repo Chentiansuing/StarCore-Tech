@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "starcoretech:block/anti_gravity_platform"
-  }
-}

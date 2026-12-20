@@ -3,7 +3,7 @@
   "id": "starcoretech",
   "version": "${version}",
   "name": "StarCore Tech",
-  "description": "科技与自动化大型模组 - 最小可运行 Demo (Fabric 1.20.1)",
+  "description": "StarCore Tech - 纯科技与自动化大型模组 | ${version} | 多方块冶炼厂 / 蒸汽动力 / 无线能量 / 智能物流 / 中央监控 / 640+ 方块 + 800+ 配方",
   "authors": [
     "Owner"
   ],
@@ -26,5 +26,8 @@
     "minecraft": "~1.20.1",
     "java": ">=17",
     "fabric-api": "*"
+  },
+  "suggests": {
+    "smtpserverapiaddon": "*"
   }
 }

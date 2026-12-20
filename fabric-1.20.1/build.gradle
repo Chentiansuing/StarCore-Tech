@@ -40,3 +40,18 @@ java {
     targetCompatibility = JavaVersion.VERSION_17
     withSourcesJar()
 }
+
+// Dedicated run config for manual in-game testing / gallery screenshots.
+// NOTE: Loom dev client IGNORES --quickPlay program args, so this config
+// cannot auto-enter a world — launch it, then click Singleplayer -> Create
+// New World yourself. Extra heap helps world generation on low-RAM machines.
+// Does NOT modify the default `runClient` config used for publishing.
+loom {
+    runs {
+        galleryClient {
+            client()
+            name = "Gallery Client (manual test)"
+            vmArgs "-Xmx1G", "-XX:+UseSerialGC"
+        }
+    }
+}

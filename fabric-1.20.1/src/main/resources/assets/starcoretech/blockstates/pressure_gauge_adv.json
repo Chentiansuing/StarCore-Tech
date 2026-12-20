@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/pressure_gauge_adv"
+    }
+  }
+}

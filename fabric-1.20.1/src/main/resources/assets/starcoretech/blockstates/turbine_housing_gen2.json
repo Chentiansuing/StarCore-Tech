@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/turbine_housing_gen2"
+    }
+  }
+}

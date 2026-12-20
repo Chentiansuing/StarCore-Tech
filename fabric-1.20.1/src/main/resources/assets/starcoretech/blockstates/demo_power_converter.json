@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/demo_power_converter"
+    }
+  }
+}

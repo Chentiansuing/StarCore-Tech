@@ -2,14 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "item": "minecraft:stone"
+      "item": "minecraft:iron_ingot"
     },
     {
-      "item": "minecraft:iron_ingot"
+      "item": "minecraft:redstone"
     }
   ],
   "result": {
-    "item": "starcoretech:gravity_generator",
-    "count": 4
+    "item": "starcoretech:gravity_generator"
   }
 }

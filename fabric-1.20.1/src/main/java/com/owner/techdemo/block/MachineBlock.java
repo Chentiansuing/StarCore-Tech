@@ -12,7 +12,7 @@ import org.jetbrains.annotations.Nullable;
 
 /**
  * 机器方块基类 - Demo 4 新增。
- * 直接实现 BlockEntityProvider（兼容 1.20.1 / 1.20.4，避免 BlockWithEntity 的 getCodec 差异），
+ * 直接实现 BlockEntityProvider（避免 BlockWithEntity 的 getCodec 差异），
  * 统一处理 ticker 类型校验。
  *
  * @param <E> 方块实体类型

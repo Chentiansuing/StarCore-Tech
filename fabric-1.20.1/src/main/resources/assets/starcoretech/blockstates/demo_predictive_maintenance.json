@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/demo_predictive_maintenance"
+    }
+  }
+}

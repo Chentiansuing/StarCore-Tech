@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/wind_turbine_gen2"
+    }
+  }
+}

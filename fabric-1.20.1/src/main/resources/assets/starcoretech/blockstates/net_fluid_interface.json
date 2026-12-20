@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/net_fluid_interface"
+    }
+  }
+}

@@ -49,7 +49,7 @@ public class BoostedProcessorBlockEntity extends BlockEntity {
 
     public static void tick(World world, BlockPos pos, BlockState state, BoostedProcessorBlockEntity be) {
         if (world.isClient) return;
-        if (world.getTime() % 20 == 0) be.scanUpgrades(world, pos);
+        if (world.getTime() % 100 == 0) be.scanUpgrades(world, pos);
         int regen = 100 + be.appliedEnergy * 50;
         be.energy.insert(regen, false);
 

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/mechanical_and_gate"
+    }
+  }
+}

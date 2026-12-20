@@ -2,16 +2,37 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-当前处于 **Beta 3**（`Future-Platform` 分支）：282 个方块/物品 + 320 条配方 + 核电站 + 公司系列 80 种 + 内置 MixinExtras + 6 个新成就 + 8 种语言。
+**最新预发布：v1.2.1-prerelease2**（2026-12-20，第二轮提速 + O 键配置菜单 + 联系作者真发邮件）。新增可选前置 **SMTP Server API Addon**（独立 Release `smtp-api-addon-v1.0.0`），装上它"联系作者"就能异步真发邮件到作者邮箱；不装则降级为打开邮件客户端。预发布版请勿用于正式游戏。
+
+**稳定版：v1.2.0**（2026-12-20 正式发布，完整走过 `demo → alpha → beta → beta1.1 → rc1 → rc2 → 正式` 流程）。
+
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
+
+当前源码版本：`1.2.1-prerelease2`。641 方块/物品 + 817 配方。
+
+## 📦 下载
+
+最新预发布 **v1.2.1-prerelease2**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1-prerelease2
+
+可选前置 **SMTP Server API Addon v1.0.0**（想真发邮件请装）：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/smtp-api-addon-v1.0.0
+
+稳定版 **v1.2.0**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.0
+
+| 版本 | jar |
+|---|---|
+| Minecraft 1.20.1（预发布） | `starcore-tech-fabric-1.20.1-1.2.1-prerelease2.jar` |
+| Minecraft 1.20.1（前置库，可选） | `smtp-server-api-addon-fabric-1.20.1-1.0.0.jar` |
+| Minecraft 1.20.1（稳定） | `starcore-tech-fabric-1.20.1-1.2.0.jar` |
+
+依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。O 键打开配置菜单。
 
 ## 支持版本
 
 | 目录 | Minecraft | 加载器 | Java | 构建栈 |
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
-| `fabric-1.20.4/` | 1.20.4 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.4+build.3` |
 
-模组 ID：`starcoretech`　版本：`0.1.0`
+模组 ID：`starcoretech`　最新预发布：`1.2.1-prerelease2`　前置库：`smtpserverapiaddon 1.0.0`　稳定版：`1.2.0`
 
 ## 开发进度
 
@@ -29,6 +50,20 @@
 - [x] **Beta 1**（Future-Platform 分支）：成就系统 + 传送门 + 升级站 + 量子存储(108格) + 自动采矿 + 19 新方块 + 5 升级卡
 - [x] **Beta 2**（Future-Platform 分支）：跨系统生态总线 + 科技维度 + 升级实装 + 生态核心 + 增幅处理器 + 24 新方块
 - [x] **Beta 3**（Future-Platform 分支）：核电站链式反应 + 公司系列 80 种 + 内置 MixinExtras + 6 成就
+- [x] **Pre-release 1**（v0.9.0-rc1）：全量审计 0 遗漏 + 经济防刷/泄漏/性能修复 + 发布说明
+- [x] **Pre-release 2**（v0.9.0-rc2）：修复 Mixin 注入崩溃 + 静态初始化崩溃 + GitHub Release 发布
+
+## 🖼️ Gallery 展示图库
+
+> 由模组内方块纹理拼成的展示板，同步用于 Modrinth gallery。手拿模组物品长按 **W** 可查看对应 Ponder 教程。
+
+| 聚变能源与粒子物理（build172a） | 量子存储与物质压缩（build103a） |
+|---|---|
+| ![聚变与粒子](assets/gallery/01-fusion-particles-152a.png) | ![量子存储](assets/gallery/02-quantum-storage-103a.png) |
+
+| 计算与存储网络 |
+|---|
+| ![计算网络](assets/gallery/03-computing-network.png) |
 
 ## 内容一览
 
@@ -70,12 +105,12 @@
 | **客户端 GUI** | `FactoryScreen` + `ScreenRegistry` | 修复多方块工厂 GUI 无客户端渲染的崩溃；绘制进度条、成型指示灯、产量显示 |
 | **创造标签自动补全** | Registry 遍历 | 全部 142 个模组物品自动进创造标签，新增方块永不再漏 |
 | **系统集成** | Alpha3 × Alpha4 | 12 台组合机械接入自定义配方系统：粉碎类→CRUSHING、熔炉类→REFINING、其余→ASSEMBLING，找不到配方回退硬编码 |
-| **构建** | 双版本 | 1.20.1: 134 class / 1.20.4: 132 class，各 155 配方 + 142 纹理 + 8 语言 |
+| **构建** | 单版本 1.20.1 | 198 class + 383 配方 + 375 纹理 + 8 语言 |
 
 ### Alpha 4 — 配方系统 + 多方块 + 机械臂/载具
 | 类别 | 内容 | 功能 |
 |---|---|---|
-| **配方系统** | `MachineRecipe` 自定义 RecipeType/Serializer | 12 条配方（组装/粉碎/精炼各4条），**JEI/REI 自动兼容**（1.20.1 标准配方注册表；1.20.4 用等价数据表） |
+| **配方系统** | `MachineRecipe` 自定义 RecipeType/Serializer | 12 条配方（组装/粉碎/精炼各4条），**JEI/REI 自动兼容**（标准配方注册表） |
 | **多方块机器** | 组装工厂核心 + 工厂外壳 | 3×3×3 外壳结构检测，成型后 200 能量/t，按配方自动组装 |
 | **专用 GUI** | `FactoryScreenHandler` | 9 格机器库存 + 玩家库存，PropertyDelegate 同步进度/成型状态/产量 |
 | 配方机器 | 粉碎机MK2 / 精炼塔 / 组装机MK2 | 能量驱动，按自定义配方加工，可查 `/alpha4 recipes` |
@@ -130,7 +165,7 @@
 | 系统 | **命令** | `/starcore info`、`/starcore config <倍率>`、`/starcore gui`、`/starcore ponder [方块名]` |
 
 ### 思索（Ponder）教程系统 — 对标机械动力 Create
-- **核心交互**：准星指向模组方块 / 手持模组物品时，**长按 W 键 2 秒**，弹出该方块的多页教程书（成书 GUI，天然支持翻页）
+- **核心交互**：准星指向模组方块 / 手持模组物品时，**长按 U 键约 0.5 秒**，弹出 Create 风格的 3D 场景演示（真实方块渲染 + 分步搭建 + 可旋转视角）
 - **右击思索方块**：打开《思索手册》索引，按 Create 风格分为 8 大类：机械动力源 / 机械传动 / 机械器具 / 流体系统 / 物品运输 / 红石逻辑 / 电力系统 / 物品存储
 - **命令**：`/starcore ponder` 打开索引；`/starcore ponder <方块ID>` 直接查看指定教程
 - **30+ 教程条目**：水车/风车/蒸汽机/齿轮/粉碎轮/传送带/电池/漏斗……每个都有多页说明
@@ -171,7 +206,7 @@
 
 ### 功能逻辑
 - **Pre-Alpha 1**：`PA1Events`（UseItemCallback 物品右击 + UseBlockCallback 查看器 + JOIN 更新通知）、`PA1Logic`（爆炸/加热/抑制/拉绳）
-- **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 兼容 1.20.1/1.20.4
+- **Demo 4**：`MachineLogic`（漏斗吸吐 / 传送带推进 / 传送器实体传送）、`MachineBlock<E>` 泛型实体基类
 - **Demo 3**：高级漏斗/共享箱/传送带/传送器的 BlockEntity + NBT
 
 共 **142 个方块/物品**，全部带 16×16 手绘纹理。纹理与模型可通过 `tools/generate_textures.py`、`tools/generate_textures_pa1.py`、`tools/generate_textures_a1.py`、`tools/generate_textures_a2.py`、`tools/generate_textures_a3.py`、`tools/generate_textures_a4.py`、`tools/generate_block_models.py` 重新生成（纯 Python 标准库）。
@@ -184,7 +219,7 @@
 gradlew build
 ```
 
-产物位于 `build/libs/`。两个版本均已通过 `gradle build` 验证（jar 各含 130+ class + 142 张纹理 + 8 种语言 + 12 条配方）。
+产物位于 `build/libs/`，已通过 `gradle build` 验证（jar 含 198 class + 375 张纹理 + 8 种语言 + 383 条配方）。
 
 ## 许可
 

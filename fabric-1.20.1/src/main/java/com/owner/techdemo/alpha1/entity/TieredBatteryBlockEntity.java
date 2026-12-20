@@ -1,6 +1,7 @@
 package com.owner.techdemo.alpha1.entity;
 
 import com.owner.techdemo.alpha1.Alpha1BlockEntities;
+import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.energy.EnergyStorage;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntity;
@@ -9,7 +10,7 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
 /** 一级/二级电池 - 分级容量，自发充电，NBT 持久化 */
-public class TieredBatteryBlockEntity extends BlockEntity {
+public class TieredBatteryBlockEntity extends BlockEntity implements IEnergyHandler {
     private final int tier;
     private final EnergyStorage energy;
 
@@ -23,6 +24,12 @@ public class TieredBatteryBlockEntity extends BlockEntity {
 
     public EnergyStorage getEnergyStorage() { return energy; }
     public int getTier() { return tier; }
+
+    // ---- StarCore Developer API (IEnergyHandler, since build221a) ----
+    @Override public int getEnergy() { return energy.getEnergy(); }
+    @Override public int getCapacity() { return energy.getCapacity(); }
+    @Override public int receiveEnergy(int amount, boolean simulate) { return energy.insert(amount, simulate); }
+    @Override public int extractEnergy(int amount, boolean simulate) { return energy.extract(amount, simulate); }
 
     public static void tick(World world, BlockPos pos, BlockState state, TieredBatteryBlockEntity be) {
         if (world.isClient) return;

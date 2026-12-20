@@ -24,23 +24,23 @@ public final class Alpha2Blocks {
 
     // 网络与电脑
     public static final Block COMPUTER = new Computer();
-    public static final Block NETWORK_CORE = new NodeBlock("network_core", Alpha2BlockEntities.NETWORK_CORE, NetworkType.DATA, true);
-    public static final Block NETWORK_CABLE = new NodeBlock("network_cable", Alpha2BlockEntities.NETWORK_CABLE, NetworkType.DATA, false);
-    public static final Block NETWORK_TERMINAL = new NodeBlock("network_terminal", Alpha2BlockEntities.NETWORK_TERMINAL, NetworkType.DATA, false);
+    public static final Block NETWORK_CORE = new NodeBlock("network_core", NetworkType.DATA, true);
+    public static final Block NETWORK_CABLE = new NodeBlock("network_cable", NetworkType.DATA, false);
+    public static final Block NETWORK_TERMINAL = new NodeBlock("network_terminal", NetworkType.DATA, false);
 
     // 能量网络
-    public static final Block ENERGY_WIRE = new NodeBlock("energy_wire", Alpha2BlockEntities.ENERGY_WIRE, NetworkType.ENERGY, false);
-    public static final Block ENERGY_DISTRIBUTOR = new NodeBlock("energy_distributor", Alpha2BlockEntities.ENERGY_DISTRIBUTOR, NetworkType.ENERGY, true);
-    public static final Block CHARGER_STATION = new NodeBlock("charger_station", Alpha2BlockEntities.CHARGER_STATION, NetworkType.ENERGY, false);
+    public static final Block ENERGY_WIRE = new NodeBlock("energy_wire", NetworkType.ENERGY, false);
+    public static final Block ENERGY_DISTRIBUTOR = new NodeBlock("energy_distributor", NetworkType.ENERGY, true);
+    public static final Block CHARGER_STATION = new NodeBlock("charger_station", NetworkType.ENERGY, false);
 
     // 流体网络
-    public static final Block FLUID_PIPE = new NodeBlock("fluid_pipe", Alpha2BlockEntities.FLUID_PIPE, NetworkType.FLUID, false);
-    public static final Block FLUID_PUMP = new NodeBlock("fluid_pump", Alpha2BlockEntities.FLUID_PUMP, NetworkType.FLUID, true);
-    public static final Block FLUID_VALVE = new NodeBlock("fluid_valve", Alpha2BlockEntities.FLUID_VALVE, NetworkType.FLUID, false);
+    public static final Block FLUID_PIPE = new NodeBlock("fluid_pipe", NetworkType.FLUID, false);
+    public static final Block FLUID_PUMP = new NodeBlock("fluid_pump", NetworkType.FLUID, true);
+    public static final Block FLUID_VALVE = new NodeBlock("fluid_valve", NetworkType.FLUID, false);
 
     // 可建造机械
     public static final Block MACHINE_FRAME = new MachineFrame();
-    public static final Block MACHINE_CORE = new NodeBlock("machine_core", Alpha2BlockEntities.MACHINE_CORE, NetworkType.MECHANICAL, true);
+    public static final Block MACHINE_CORE = new NodeBlock("machine_core", NetworkType.MECHANICAL, true);
 
     // 物流
     public static final Block CONVEYOR_V2 = new ConveyorV2();
@@ -80,22 +80,26 @@ public final class Alpha2Blocks {
 
     /** 通用网络节点方块 - 用 type/source 参数化 */
     public static final class NodeBlock extends MachineBlock<NetworkNodeBlockEntity> {
-        private final BlockEntityType<NetworkNodeBlockEntity> type;
-        public NodeBlock(String key, BlockEntityType<NetworkNodeBlockEntity> type, NetworkType netType, boolean source) {
+        private final String key;
+        public NodeBlock(String key, NetworkType netType, boolean source) {
             super(FabricBlockSettings.create().hardness(netType == NetworkType.ENERGY ? 1.5F : 2.0F)
                     .luminance(source ? 6 : 0)
                     .mapColor(netType == NetworkType.ENERGY ? MapColor.GOLD
                             : netType == NetworkType.FLUID ? MapColor.BLUE
                             : netType == NetworkType.MECHANICAL ? MapColor.IRON_GRAY : MapColor.CYAN));
-            this.type = type;
+            this.key = key;
         }
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new NetworkNodeBlockEntity(p,s,
-                type == Alpha2BlockEntities.ENERGY_WIRE || type == Alpha2BlockEntities.ENERGY_DISTRIBUTOR || type == Alpha2BlockEntities.CHARGER_STATION ? NetworkType.ENERGY
-                : type == Alpha2BlockEntities.FLUID_PIPE || type == Alpha2BlockEntities.FLUID_PUMP || type == Alpha2BlockEntities.FLUID_VALVE ? NetworkType.FLUID
-                : type == Alpha2BlockEntities.MACHINE_CORE ? NetworkType.MECHANICAL : NetworkType.DATA,
-                type == Alpha2BlockEntities.NETWORK_CORE || type == Alpha2BlockEntities.ENERGY_DISTRIBUTOR || type == Alpha2BlockEntities.FLUID_PUMP || type == Alpha2BlockEntities.MACHINE_CORE,
-                type); }
-        @Override protected BlockEntityType<NetworkNodeBlockEntity> getBlockEntityType() { return type; }
+        // 延迟查表，断开 Blocks -> BE 静态循环
+        private BlockEntityType<NetworkNodeBlockEntity> type() { return Alpha2BlockEntities.nodeType(key); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) {
+            BlockEntityType<NetworkNodeBlockEntity> t = type();
+            return new NetworkNodeBlockEntity(p, s,
+                key.contains("energy") ? NetworkType.ENERGY
+                : key.contains("fluid") ? NetworkType.FLUID
+                : key.contains("machine") ? NetworkType.MECHANICAL : NetworkType.DATA,
+                key.equals("network_core") || key.equals("energy_distributor") || key.equals("fluid_pump") || key.equals("machine_core"),
+                t); }
+        @Override protected BlockEntityType<NetworkNodeBlockEntity> getBlockEntityType() { return type(); }
         @Nullable @Override protected BlockEntityTicker<NetworkNodeBlockEntity> getServerTicker() { return NetworkNodeBlockEntity::tick; }
     }
 

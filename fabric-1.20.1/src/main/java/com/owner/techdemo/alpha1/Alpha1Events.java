@@ -28,13 +28,18 @@ public final class Alpha1Events {
 
     public static void register() {
         Alpha1Config.load();
+        com.owner.techdemo.command.UnifiedCommands.bootstrap(); // build191a: 命令注册表初始化
 
         // === 命令 /starcore ===
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
             dispatcher.register(literal("starcore")
                     .then(literal("info").executes(ctx -> {
                         ServerCommandSource src = ctx.getSource();
-                        src.sendMessage(Text.literal("§b[StarCore Tech] §fAlpha 1 — 59 方块/物品, 7 种语言"));
+                        src.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.display()));
+                        src.sendMessage(Text.literal("§7内容: " + com.owner.techdemo.BuildInfo.BLOCKS + " 方块/物品 | "
+                                + com.owner.techdemo.BuildInfo.RECIPES + " 配方 | "
+                                + com.owner.techdemo.BuildInfo.LANGUAGES + " 语言 | Minecraft "
+                                + com.owner.techdemo.BuildInfo.MC_VERSION));
                         src.sendMessage(Text.literal("§7发电倍率: " + Alpha1Config.globalPowerMultiplier
                                 + " | NPC间隔: " + Alpha1Config.npcWorkInterval + "t | 吸附范围: " + Alpha1Config.vacuumRange));
                         return 1;
@@ -56,7 +61,7 @@ public final class Alpha1Events {
                     .then(literal("ponder").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.useBook(com.owner.techdemo.ponder.PonderIndex.create(), net.minecraft.util.Hand.MAIN_HAND);
-                        ctx.getSource().sendMessage(Text.literal("§b[思索] 已打开 Ponder 索引 — 准星指向方块长按 W 查看教程"));
+                        ctx.getSource().sendMessage(Text.literal("§b[思索] 已打开 Ponder 索引 — 手持模组物品或看向方块长按 U 查看 3D 教程"));
                         return 1;
                     })
                     .then(argument("target", com.mojang.brigadier.arguments.StringArgumentType.string()).executes(ctx -> {
@@ -65,13 +70,23 @@ public final class Alpha1Events {
                         p.useBook(com.owner.techdemo.ponder.PonderRegistry.bookFor(target), net.minecraft.util.Hand.MAIN_HAND);
                         return 1;
                     })))
+                    // build191a: 统一命令系统（数据驱动帮助/搜索/统计）
+                    .then(com.owner.techdemo.command.UnifiedCommands.helpNode())
+                    .then(com.owner.techdemo.command.UnifiedCommands.listNode())
+                    .then(com.owner.techdemo.command.UnifiedCommands.searchNode())
+                    .then(com.owner.techdemo.command.UnifiedCommands.statsNode())
+                    .then(com.owner.techdemo.command.UnifiedCommands.versionNode())
+                    .then(com.owner.techdemo.command.UnifiedCommands.modulesNode())
             );
+            // build191a: 短别名 /sc
+            com.owner.techdemo.command.UnifiedCommands.registerAlias();
         });
 
         // === 更新通知 ===
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             if (Alpha1Config.enableUpdateNotification) {
-                handler.player.sendMessage(Text.literal("§b[StarCore Tech] §fAlpha 1 已加载 — 输入 /starcore info 查看状态"), false);
+                handler.player.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.VERSION
+                        + " 已加载 — 输入 /starcore help 查看命令"), false);
             }
         });
 

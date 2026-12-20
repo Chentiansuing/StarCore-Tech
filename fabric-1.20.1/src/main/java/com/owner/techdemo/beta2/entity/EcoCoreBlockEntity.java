@@ -9,15 +9,16 @@ import net.minecraft.nbt.NbtCompound;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
+import java.util.Collections;
 import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
+import java.util.WeakHashMap;
 
 /**
  * 生态核心 - SystemBus 中央节点。
  * 吸收全系统事件转化为能量；静态订阅一次，用弱注册表管理活跃核心（避免泄漏）。
  */
 public class EcoCoreBlockEntity extends BlockEntity {
-    private static final Map<BlockPos, EcoCoreBlockEntity> ACTIVE = new ConcurrentHashMap<>();
+    private static final java.util.Set<EcoCoreBlockEntity> ACTIVE = Collections.newSetFromMap(new WeakHashMap<>());
     private static boolean subscribed = false;
 
     private final EnergyStorage energy = new EnergyStorage(1_000_000, 100_000);
@@ -27,7 +28,7 @@ public class EcoCoreBlockEntity extends BlockEntity {
         super(Beta2BlockEntities.ECO_CORE, pos, state);
         if (!subscribed) {
             SystemBus.subscribe(payload -> {
-                for (EcoCoreBlockEntity core : ACTIVE.values()) {
+                for (EcoCoreBlockEntity core : ACTIVE) {
                     core.energy.insert(1000, false);
                     core.resonance++;
                     core.markDirty();
@@ -43,8 +44,7 @@ public class EcoCoreBlockEntity extends BlockEntity {
     public static void tick(World world, BlockPos pos, BlockState state, EcoCoreBlockEntity be) {
         if (world.isClient) return;
         be.energy.insert(10, false);
-        ACTIVE.put(pos, be); // 注册为活跃（破坏后 tick 不再调用，但位置残留——用容量上限保护）
-        if (ACTIVE.size() > 64) ACTIVE.clear(); // 简单容量保护
+        ACTIVE.add(be); // 弱引用注册，方块卸载后自动回收（无泄漏）
     }
 
     @Override protected void writeNbt(NbtCompound nbt) {

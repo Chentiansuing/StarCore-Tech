@@ -96,7 +96,11 @@ public final class PonderRegistry {
                 "§b超大型共享箱§0 提供 §6108 格§0存储（6×9）。\n\n还能设置 owner 字段锁定。\n\n§e对比§0: 原版箱子 27 格，这是它的 4 倍！");
         reg("large_chest", STORAGE, "大箱子 · Large Chest",
                 "§b大箱子§0 提供 54 格存储——原版箱子的 2 倍。\n\n数据自动 NBT 持久化。");
+           PonderRegistryExtra.registerAll();
     }
+
+    /** 公开注册入口（供 PonderRegistryExtra 批量补全教程） */
+    public static void regPublic(String name, String category, String title, String pagesText) { reg(name, category, title, pagesText); }
 
     private static void reg(String name, String category, String title, String pagesText) {
         String[] pages = splitPages(pagesText);
@@ -126,9 +130,12 @@ public final class PonderRegistry {
     public static ItemStack bookFor(String name) {
         Entry e = BY_NAME.get(name);
         if (e == null) return fallback(name);
-        String[] pages = new String[e.pages().length + 1];
-        pages[0] = "§b§l" + e.title() + "\n\n§7分类: " + e.category() + "\n\n§0" + e.pages()[0];
-        System.arraycopy(e.pages(), 1, pages, 1, e.pages().length - 1);
+        // 把标题+分类并入第一页；修正原实现 new String[N+1] 却只填 N 个、留下一个 null 页导致 quote(null) NPE
+        String[] src = e.pages();
+        if (src == null || src.length == 0) return fallback(name); // 空教程兜底
+        String[] pages = new String[src.length];
+        pages[0] = "§b§l" + e.title() + "\n\n§7分类: " + e.category() + "\n\n§0" + src[0];
+        System.arraycopy(src, 1, pages, 1, src.length - 1);
         return PonderBook.create(e.title(), "StarCore Tech · 思索", pages);
     }
 

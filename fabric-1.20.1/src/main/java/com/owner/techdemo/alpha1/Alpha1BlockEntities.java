@@ -14,7 +14,7 @@ public final class Alpha1BlockEntities {
 
     // 延迟查表：解决静态初始化自引用（factory 在方块实体真正创建时才调用）
     private static final Map<String, BlockEntityType<MachineBlockEntity>> MACHINE_TYPES = new HashMap<>();
-    private static BlockEntityType<MachineBlockEntity> machineType(String kind) {
+    public static BlockEntityType<MachineBlockEntity> machineType(String kind) {
         return MACHINE_TYPES.get(kind);
     }
     private static final Map<Integer, BlockEntityType<TieredBatteryBlockEntity>> BATTERY_TYPES = new HashMap<>();

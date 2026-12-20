@@ -81,6 +81,127 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.beta3.Beta3Items.register();
         com.owner.techdemo.beta3.Beta3Events.register();
 
+        // 1.1 Alpha 1 (Future-Platform): 智慧农业 + 机器人
+        com.owner.techdemo.alpha1x.Alpha1xBlocks.register();
+        com.owner.techdemo.alpha1x.Alpha1xBlockEntities.register();
+        com.owner.techdemo.alpha1x.Alpha1xEvents.register();
+
+        // 1.1 Alpha 1 build 110a: 核电/传动/红石/铝/物流/虚构道具
+        com.owner.techdemo.alpha1xb.Alpha1xbBlocks.register();
+        com.owner.techdemo.alpha1xb.Alpha1xbBlockEntities.register();
+        com.owner.techdemo.alpha1xb.Alpha1xbItems.register();
+        com.owner.techdemo.alpha1xb.Alpha1xbEvents.register();
+
+        // 1.1 build 157a: 太空纪元
+        com.owner.techdemo.alpha1c.Alpha1cBlocks.register();
+        com.owner.techdemo.alpha1c.Alpha1cBlockEntities.register();
+        com.owner.techdemo.alpha1c.Alpha1cItems.register();
+        com.owner.techdemo.alpha1c.Alpha1cEvents.register();
+
+        // 1.1 build 193a: 红石特大更新
+        com.owner.techdemo.alpha1d.Alpha1dBlocks.register();
+        com.owner.techdemo.alpha1d.Alpha1dBlockEntities.register();
+        com.owner.techdemo.alpha1d.Alpha1dEvents.register();
+
+        // 1.1 build 203a: 精密控制与物流时序
+        com.owner.techdemo.alpha1e.Alpha1eBlocks.register();
+        com.owner.techdemo.alpha1e.Alpha1eBlockEntities.register();
+        com.owner.techdemo.alpha1e.Alpha1eEvents.register();
+
+        // 1.1 build 302a: 矿石深加工与化工流水线
+        com.owner.techdemo.alpha1f.Alpha1fBlocks.register();
+        com.owner.techdemo.alpha1f.Alpha1fBlockEntities.register();
+        com.owner.techdemo.alpha1f.Alpha1fItems.register();
+        com.owner.techdemo.alpha1f.Alpha1fEvents.register();
+
+        // 1.1 build 379a: 智能存储网络
+        com.owner.techdemo.alpha1g.Alpha1gBlocks.register();
+        com.owner.techdemo.alpha1g.Alpha1gBlockEntities.register();
+        com.owner.techdemo.alpha1g.Alpha1gItems.register();
+        com.owner.techdemo.alpha1g.Alpha1gEvents.register();
+
+        // 1.1 build 473b: 自动物流与铁路
+        com.owner.techdemo.alpha1h.Alpha1hBlocks.register();
+        com.owner.techdemo.alpha1h.Alpha1hBlockEntities.register();
+        com.owner.techdemo.alpha1h.Alpha1hEvents.register();
+
+        // Alpha2 build15a: 先进发电与智能电网
+        com.owner.techdemo.alpha2a.Alpha2aBlocks.register();
+        com.owner.techdemo.alpha2a.Alpha2aBlockEntities.register();
+        com.owner.techdemo.alpha2a.Alpha2aEvents.register();
+
+        // Alpha2 build51a: 计算机与数据处理
+        com.owner.techdemo.alpha2b.Alpha2bBlocks.register();
+        com.owner.techdemo.alpha2b.Alpha2bBlockEntities.register();
+        com.owner.techdemo.alpha2b.Alpha2bEvents.register();
+
+        // Alpha2 build103a: 量子存储与物质压缩
+        com.owner.techdemo.alpha2c.Alpha2cBlocks.register();
+        com.owner.techdemo.alpha2c.Alpha2cBlockEntities.register();
+        com.owner.techdemo.alpha2c.Alpha2cEvents.register();
+
+        // Alpha2 build172a: 聚变能源与粒子物理
+        com.owner.techdemo.alpha2d.Alpha2dBlocks.register();
+        com.owner.techdemo.alpha2d.Alpha2dBlockEntities.register();
+        com.owner.techdemo.alpha2d.Alpha2dEvents.register();
+
+        // Alpha2 build172a: 独立创造标签页（不再挤在红石组）
+        com.owner.techdemo.item.StarCoreItemGroup.register();
+
+        // Dev 1.0 build221a: 开发者工作集 + 马达/大型齿轮
+        com.owner.techdemo.dev1.Dev1Blocks.register();
+        com.owner.techdemo.dev1.Dev1BlockEntities.register();
+        com.owner.techdemo.dev1.Dev1Events.register();
+
+        // 1.2 Demo 1: 智能制造 4.0
+        com.owner.techdemo.demo1.Demo1Blocks.register();
+        com.owner.techdemo.demo1.Demo1BlockEntities.register();
+        com.owner.techdemo.demo1.Demo1Events.register();
+
+        // 1.2 Alpha 1 build13a: 纳米科技与分子制造
+        com.owner.techdemo.nano1.Nano1Blocks.register();
+        com.owner.techdemo.nano1.Nano1BlockEntities.register();
+        com.owner.techdemo.nano1.Nano1Events.register();
+
+        // 1.2 Beta 1: 前沿工业系统（多方块冶炼厂 + 科技树 + 深层采矿）
+        com.owner.techdemo.frontier.FrontierIds.register();
+        com.owner.techdemo.frontier.FrontierBlocks.register();
+        com.owner.techdemo.frontier.FrontierBlockEntities.register();
+        com.owner.techdemo.frontier.FrontierEvents.register();
+
+        // 1.2 Beta 1 build20a: 动态机械与机器联动
+        com.owner.techdemo.frontier2.Frontier2Blocks.register();
+        com.owner.techdemo.frontier2.Frontier2BlockEntities.register();
+        com.owner.techdemo.frontier2.Frontier2Events.register();
+
+        // 1.2 Beta 1 build64a: 蒸汽动力闭环（接 20a 能量网络）
+        com.owner.techdemo.steampower.SteamPowerBlocks.register();
+        com.owner.techdemo.steampower.SteamPowerBlockEntities.register();
+        com.owner.techdemo.steampower.SteamPowerEvents.register();
+
+        // 1.2 Beta 1 build109a: 高速马达与传动系统（IRotarySource 接传动轴链）
+        com.owner.techdemo.highspeed.HighSpeedBlocks.register();
+        com.owner.techdemo.highspeed.HighSpeedBlockEntities.register();
+        com.owner.techdemo.highspeed.HighSpeedEvents.register();
+
+        // 1.2 Beta 1.1 build30a: 中央监控台（汇总能量网/蒸汽网/传动链）
+        com.owner.techdemo.control.ControlIds.register();
+        com.owner.techdemo.control.ControlBlocks.register();
+        com.owner.techdemo.control.ControlBlockEntities.register();
+        com.owner.techdemo.control.ControlEvents.register();
+
+        // 1.2 Beta 1.1 build83a: 智能物流仓储（统一账本 + 自动存取 + 请求终端）
+        com.owner.techdemo.loginet.LogiNetIds.register();
+        com.owner.techdemo.loginet.LogiNetBlocks.register();
+        com.owner.techdemo.loginet.LogiNetBlockEntities.register();
+        com.owner.techdemo.loginet.LogiNetEvents.register();
+
+        // 1.2 Beta 1.1 build254a: 无线能量传输网络（频率配对+距离衰减+视线遮挡）
+        com.owner.techdemo.wep.WepBlocks.register();
+        com.owner.techdemo.wep.WepBlockEntities.register();
+        com.owner.techdemo.wep.WepEvents.register();
+
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -110,7 +231,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, Beta 3 / Future-Platform, MixinExtras)");
+        System.out.println("[StarCore Tech] Core online. (Fabric " + BuildInfo.MC_VERSION + ", " + BuildInfo.display() + " / " + BuildInfo.BRANCH + ")");
     }
 
     public static Identifier id(String path) {
