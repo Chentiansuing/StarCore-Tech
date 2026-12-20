@@ -4,9 +4,9 @@
 
 **稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → 当前处于 **🔶 Release Candidate 1**（`v1.2.0-rc1`，发布候选：BuildInfo 单一真相源 + 修正全项目版本硬编码 + 清理过期 W 键提示 + LICENSE 版权占位符）。含无线能量传输/智能物流/中央监控/统一命令系统/多方块冶炼厂等全部 1.2 内容。**rc 阶段不再加新功能，只做稳定化**。
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → 当前处于 **🔶 Release Candidate 2**（`v1.2.0-rc2`，发布候选：全项目版本/提示/描述/版权信息一致性清理，`/starcore info` 显示真实统计，Ponder 索引书修正）。含无线能量传输/智能物流/中央监控/统一命令系统/多方块冶炼厂等全部 1.2 内容。**rc 阶段不再加新功能，只做稳定化**。
 
-当前源码版本：`1.2.0-rc1`。641 方块/物品 + 817 配方。
+当前源码版本：`1.2.0-rc2`。641 方块/物品 + 817 配方。
 
 ## 📦 下载（v1.1.0 正式版）
 
@@ -24,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.1.0`　RC：`1.2.0-rc1`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　RC：`1.2.0-rc2`
 
 ## 开发进度
 

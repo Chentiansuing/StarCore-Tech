@@ -3,7 +3,7 @@
   "id": "starcoretech",
   "version": "${version}",
   "name": "StarCore Tech",
-  "description": "StarCore Tech - 科技与自动化大型模组 | v1.0.0 正式版 | 282 方块/物品 + 320 配方 + 核电站 + 公司帝国 + 生态总线 + MixinExtras",
+  "description": "StarCore Tech - 纯科技与自动化大型模组 | ${version} | 多方块冶炼厂 / 蒸汽动力 / 无线能量 / 智能物流 / 中央监控 / 640+ 方块 + 800+ 配方",
   "authors": [
     "Owner"
   ],

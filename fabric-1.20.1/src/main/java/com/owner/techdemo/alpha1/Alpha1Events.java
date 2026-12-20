@@ -35,7 +35,11 @@ public final class Alpha1Events {
             dispatcher.register(literal("starcore")
                     .then(literal("info").executes(ctx -> {
                         ServerCommandSource src = ctx.getSource();
-                        src.sendMessage(Text.literal("§b[StarCore Tech] §fAlpha 1 — 59 方块/物品, 7 种语言"));
+                        src.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.display()));
+                        src.sendMessage(Text.literal("§7内容: " + com.owner.techdemo.BuildInfo.BLOCKS + " 方块/物品 | "
+                                + com.owner.techdemo.BuildInfo.RECIPES + " 配方 | "
+                                + com.owner.techdemo.BuildInfo.LANGUAGES + " 语言 | Minecraft "
+                                + com.owner.techdemo.BuildInfo.MC_VERSION));
                         src.sendMessage(Text.literal("§7发电倍率: " + Alpha1Config.globalPowerMultiplier
                                 + " | NPC间隔: " + Alpha1Config.npcWorkInterval + "t | 吸附范围: " + Alpha1Config.vacuumRange));
                         return 1;
@@ -81,7 +85,8 @@ public final class Alpha1Events {
         // === 更新通知 ===
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             if (Alpha1Config.enableUpdateNotification) {
-                handler.player.sendMessage(Text.literal("§b[StarCore Tech] §fAlpha 1 已加载 — 输入 /starcore info 查看状态"), false);
+                handler.player.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.VERSION
+                        + " 已加载 — 输入 /starcore help 查看命令"), false);
             }
         });
 
