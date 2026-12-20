@@ -62,7 +62,7 @@
 - **没装前置** → 降级为打开系统邮件客户端预填内容（mailto）。
 - 两种情况都把内容写入 `config/starcoretech-contact-log.txt` 兜底，反馈绝不丢。
 
-前置模组独立发布：GitHub Release `smtp-api-addon-v1.0.0`，jar `smtp-server-api-addon-fabric-1.20.1-1.0.0.jar`。**想真发邮件请同时安装它**（作为可选前置，不装主模组也能正常运行）。
+前置模组独立仓库发布：[Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon) 的 Release `v1.0.0`，jar `smtp-server-api-addon-fabric-1.20.1-1.0.0.jar`。**想真发邮件请同时安装它**（作为可选前置，不装主模组也能正常运行）。
 
 ### ④ 仓库维护
 
