@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新预发布：v1.2.1-prerelease2**（2026-12-20，第二轮提速 + O 键配置菜单 + 联系作者真发邮件）。新增可选前置 **SMTP Server API Addon**（独立 Release `smtp-api-addon-v1.0.0`），装上它"联系作者"就能异步真发邮件到作者邮箱；不装则降级为打开邮件客户端。预发布版请勿用于正式游戏。
+**最新预发布：v1.2.1-prerelease2**（2026-12-20，第二轮提速 + O 键配置菜单 + 联系作者真发邮件）。新增可选前置 **SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)），装上它"联系作者"就能异步真发邮件到作者邮箱；不装则降级为打开邮件客户端。预发布版请勿用于正式游戏。
 
 **稳定版：v1.2.0**（2026-12-20 正式发布，完整走过 `demo → alpha → beta → beta1.1 → rc1 → rc2 → 正式` 流程）。
 
@@ -14,7 +14,7 @@
 
 最新预发布 **v1.2.1-prerelease2**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1-prerelease2
 
-可选前置 **SMTP Server API Addon v1.0.0**（想真发邮件请装）：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/smtp-api-addon-v1.0.0
+可选前置 **SMTP Server API Addon v1.0.0**（想真发邮件请装）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.0.0
 
 稳定版 **v1.2.0**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.0
 
@@ -32,7 +32,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新预发布：`1.2.1-prerelease2`　前置库：`smtpserverapiaddon 1.0.0`　稳定版：`1.2.0`
+模组 ID：`starcoretech`　最新预发布：`1.2.1-prerelease2`　前置库（独立仓库）：`smtpserverapiaddon 1.0.0`　稳定版：`1.2.0`
 
 ## 开发进度
 
