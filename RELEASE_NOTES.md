@@ -5,6 +5,7 @@
 
 ## 版本线状态
 
+- 🧪 **v1.2.1-prerelease2**（2026-12-20）：第二轮预发布——**再度提速 + 游戏内配置菜单 + 联系作者（前置模组真发邮件）**。性能优化：网络 BFS 消除每节点重复邻居查找、`BlockPos.Mutable` 复用，中央监控台扫描改用 Mutable。新增 **O 键配置菜单**（进服通知/跳转项目地址/功率倍率/真空范围/NPC 间隔，即时保存），菜单内含 **"联系作者"** 按钮：装了前置模组 **SMTP Server API Addon** 就异步真发邮件到 `abcdefgabcdefg2026@yeah.net`（FormSubmit 免密中继 / 标准 SMTP 双通道可切换），没装则降级 mailto，两种情况都本地日志兜底。仓库维护：归档旧 main（Beta3）为 `archive/main-beta3` 分支 + tag，main 本体保留不删。
 - 🧪 **v1.2.1-prerelease1**（2026-12-20）：1.2.0 之后的补丁预发布——**性能与体验优化**，不加新方块。核心改动：把 6 个各自盲扫玩家周围立方体的可视化粒子系统合并为**单次扫描**的统一粒子引擎，坐标改用 `BlockPos.Mutable` 复用（零临时对象分配），消除每秒约 30 万次方块实体查找 + 30 万个临时对象分配造成的 GC 抖动；顺带修复无线能量束因步长 2 扫描漏检奇数坐标接收器的问题。稳定版仍推荐 v1.2.0。
 - ✅ **v1.2.0 正式版**（2026-12-20）：1.2 版本线正式发布，完整走过 `demo → alpha → beta → beta1.1 → rc1 → rc2 → 正式`。641 方块/物品 + 817 配方 + 8 语言。**推荐使用此版本。**
 
@@ -26,6 +27,53 @@
 **已移除对 1.20.4 的支持，专注 1.20.1。**
 
 > ⚠️ **预发布版本，请勿用于正式游戏。** 稳定版请使用 v1.2.0。
+
+
+## v1.2.1-prerelease2 — 第二轮提速 + 配置菜单 + 联系作者
+
+> 1.2.1 第二轮预发布。在 pre1 的粒子引擎优化基础上继续压榨服务端热点，并加入配置菜单与真发邮件功能。
+
+### ① 服务端性能再优化
+
+- **网络 BFS 去重**：`NetworkManager.findNetwork` 原实现每个节点的每个方向都调用两次 `getNode()`（一次取邻居、一次取当前节点），且用 `cur.add(d.getVector())` 每次新建 BlockPos。改为每节点只查一次当前节点、邻格坐标用 `BlockPos.Mutable` 复用。BFS 每 20 tick 全网络跑，网络越大省得越多。
+- **中央监控台**：`MasterConsoleBlockEntity` 每秒扫描半径内设备，原用 `pos.add(dx,dy,dz)` 每秒 new 出上千个 BlockPos，改用单个 Mutable 复用。
+
+### ② 游戏内配置菜单（O 键）
+
+新增 `ConfigScreen`，按 **O** 键打开，直接调整并即时保存：
+
+| 配置项 | 可调值 |
+|---|---|
+| 进服更新通知 | 开 / 关 |
+| 跳转项目地址（高级） | 开 / 关 |
+| 全局功率倍率 | 0.5x / 1.0x / 1.5x / 2.0x |
+| 真空范围 | 1-8 格 |
+| NPC 工作间隔 | 20-200 tick |
+
+全部写入 `config/starcoretech.properties`，无需手动改文件。
+
+### ③ 联系作者（真发邮件）
+
+配置菜单底部"联系作者"按钮，输入内容后：
+
+- **装了前置模组 SMTP Server API Addon** → 通过它**异步真发邮件**到 `abcdefgabcdefg2026@yeah.net`。前置提供双通道（`config/smtp-api.properties` 的 `mode`）：
+  - `formsubmit`（默认）：免密中继，无需发件账号，收件人需先在 formsubmit.co 验证一次；
+  - `smtp`：标准 SMTP（SSL 465 / STARTTLS 587），填服务器/端口/账号/授权码。
+- **没装前置** → 降级为打开系统邮件客户端预填内容（mailto）。
+- 两种情况都把内容写入 `config/starcoretech-contact-log.txt` 兜底，反馈绝不丢。
+
+前置模组独立发布：GitHub Release `smtp-api-addon-v1.0.0`，jar `smtp-server-api-addon-fabric-1.20.1-1.0.0.jar`。**想真发邮件请同时安装它**（作为可选前置，不装主模组也能正常运行）。
+
+### ④ 仓库维护
+
+归档旧 main（停在 Beta 3 的 f841d5d）为 `archive/main-beta3` 分支 + `archive-main-beta3` tag，**main 本体保留不删除**。
+
+### 质量保证
+
+- ✅ 641 注册 ID 零冲突、769 blockstate、817 配方、1619 语言键
+- ✅ 静态初始化审计零危险、发布审计 0 issues、深度代码审计通过
+- ✅ 前置模组与主模组均编译通过（Java 17），jar 版本号正确
+- ✅ 内容规模与 v1.2.0 一致，不新增方块
 
 
 ## v1.2.1-prerelease1 — 性能与体验优化（纯技术）

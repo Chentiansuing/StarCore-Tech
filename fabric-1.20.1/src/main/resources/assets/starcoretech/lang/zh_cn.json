@@ -1616,5 +1616,6 @@
   "block.starcoretech.wep_controller": "网络控制器",
   "item.starcoretech.wep_controller": "网络控制器",
   "block.starcoretech.wep_antenna": "信号天线",
-  "item.starcoretech.wep_antenna": "信号天线"
+  "item.starcoretech.wep_antenna": "信号天线",
+  "key.starcoretech.config": "配置菜单（O）"
 }

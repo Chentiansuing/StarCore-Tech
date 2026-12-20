@@ -49,10 +49,13 @@ public class MasterConsoleBlockEntity extends BlockEntity {
         int eT = 0, eC = 0, eN = 0, sT = 0, sC = 0, sN = 0, rN = 0;
         float pR = 0f;
         int R = be.scanRadius;
+        // 1.2.1-prerelease2 性能: 原 pos.add() 每秒 new 出上千个 BlockPos，改用 Mutable 复用。
+        net.minecraft.util.math.BlockPos.Mutable scanPos = new net.minecraft.util.math.BlockPos.Mutable();
         for (int dx = -R; dx <= R; dx += 2) {
             for (int dy = -4; dy <= 4; dy += 2) {
                 for (int dz = -R; dz <= R; dz += 2) {
-                    BlockEntity other = world.getBlockEntity(pos.add(dx, dy, dz));
+                    scanPos.set(pos.getX() + dx, pos.getY() + dy, pos.getZ() + dz);
+                    BlockEntity other = world.getBlockEntity(scanPos);
                     if (other == null || other == be) continue;
                     if (other instanceof IEnergyHandler e) {
                         eT += e.getEnergy(); eC += e.getCapacity(); eN++;

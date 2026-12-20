@@ -26,6 +26,11 @@ public class TechDemoClient implements ClientModInitializer {
             new KeyBinding("key.starcoretech.ponder", InputUtil.Type.KEYSYM,
                     GLFW.GLFW_KEY_U, "category.starcoretech.ponder"));
 
+    /** 1.2.1 prerelease 2: O 键打开配置菜单（含联系作者入口） */
+    private static final KeyBinding CONFIG_KEY = KeyBindingHelper.registerKeyBinding(
+            new KeyBinding("key.starcoretech.config", InputUtil.Type.KEYSYM,
+                    GLFW.GLFW_KEY_O, "category.starcoretech.ponder"));
+
     private int holdTicks = 0;
     private static final int REQUIRED_TICKS = 10; // 0.5 秒长按
     private String lastTargetKey = "";
@@ -59,6 +64,10 @@ public class TechDemoClient implements ClientModInitializer {
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
+            // 1.2.1 prerelease 2: O 键打开配置菜单（按下沿触发，界面打开时不处理 Ponder）
+            if (CONFIG_KEY.wasPressed()) {
+                mc.setScreen(new com.owner.techdemo.config.gui.ConfigScreen());
+            }
             if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }
 
             // 解析当前"可思索"目标：仅手持模组物品

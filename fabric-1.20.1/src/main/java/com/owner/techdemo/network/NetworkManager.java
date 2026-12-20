@@ -24,16 +24,21 @@ public final class NetworkManager {
         queue.add(start);
         visited.add(start);
 
+        // 1.2.1-prerelease2 性能: curNode 每个节点只查一次（原实现每个方向重复 getNode），
+        // 邻格坐标用 Mutable 复用，BFS 每 20 tick 全网络跑，网络大时省下大量哈希查找与对象分配。
+        BlockPos.Mutable scratch = new BlockPos.Mutable();
         while (!queue.isEmpty()) {
             BlockPos cur = queue.poll();
+            NetworkNode curNode = getNode(world, cur);
+            if (curNode == null) continue;
             for (Direction d : DIRS) {
-                BlockPos next = cur.add(d.getVector());
+                scratch.set(cur.getX() + d.getOffsetX(), cur.getY() + d.getOffsetY(), cur.getZ() + d.getOffsetZ());
+                BlockPos next = scratch.toImmutable();
                 if (visited.contains(next)) continue;
                 NetworkNode node = getNode(world, next);
                 if (node == null || node.getNetworkType() != type) continue;
                 // 双向连接判定
-                NetworkNode curNode = getNode(world, cur);
-                if (curNode != null && !curNode.canConnectTo(world, next)) continue;
+                if (!curNode.canConnectTo(world, next)) continue;
                 if (!node.canConnectTo(world, cur)) continue;
                 visited.add(next);
                 queue.add(next);

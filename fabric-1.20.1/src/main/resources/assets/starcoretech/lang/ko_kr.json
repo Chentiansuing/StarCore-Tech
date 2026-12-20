@@ -344,5 +344,6 @@
   "block.starcoretech.wep_controller": "Wep Controller",
   "item.starcoretech.wep_controller": "Wep Controller",
   "block.starcoretech.wep_antenna": "Wep Antenna",
-  "item.starcoretech.wep_antenna": "Wep Antenna"
+  "item.starcoretech.wep_antenna": "Wep Antenna",
+  "key.starcoretech.config": "설정 메뉴 (O)"
 }
