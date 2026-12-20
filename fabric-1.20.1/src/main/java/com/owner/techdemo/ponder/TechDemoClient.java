@@ -42,29 +42,20 @@ public class TechDemoClient implements ClientModInitializer {
                 com.owner.techdemo.frontier.FrontierIds.SMELTER_SCREEN_HANDLER,
                 com.owner.techdemo.frontier.gui.SmelterScreen::new);
 
-        // 1.2 Beta 1 build20a: 动态机械可视化粒子
-        com.owner.techdemo.frontier2.Frontier2Particles.register();
-
-        // 1.2 Beta 1 build64a: 蒸汽动力可视化粒子
-        com.owner.techdemo.steampower.SteamPowerParticles.register();
-
-        // 1.2 Beta 1 build109a: 高速马达可视化粒子
-        com.owner.techdemo.highspeed.HighSpeedParticles.register();
-
-        // 1.2 Beta 1.1 build30a: 中央控制台 GUI + 监控粒子
+        // 1.2 Beta 1 build20a: 中央控制台 GUI（粒子见下方统一引擎）
         net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
                 com.owner.techdemo.control.ControlIds.CONSOLE_SCREEN_HANDLER,
                 com.owner.techdemo.control.gui.ConsoleScreen::new);
-        com.owner.techdemo.control.ControlParticles.register();
 
-        // 1.2 Beta 1.1 build83a: 请求终端 GUI + 物流粒子
+        // 1.2 Beta 1.1 build83a: 请求终端 GUI
         net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
                 com.owner.techdemo.loginet.LogiNetIds.TERMINAL_SCREEN_HANDLER,
                 com.owner.techdemo.loginet.gui.TerminalScreen::new);
-        com.owner.techdemo.loginet.LogiNetParticles.register();
 
-        // 1.2 Beta 1.1 build254a: 无线能量束可视化粒子
-        com.owner.techdemo.wep.WepParticles.register();
+        // 1.2.1 prerelease 1: 统一可视化粒子引擎 —— 把原先 6 个各自盲扫
+        // 玩家周围立方体的粒子类（动态机械/蒸汽/高速马达/监控/物流/无线能量）
+        // 合并为单次扫描，坐标 Mutable 复用，消除每秒数十万次临时对象分配。
+        com.owner.techdemo.particle.UnifiedParticleEngine.register();
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;

@@ -2,19 +2,24 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
+**最新预发布：v1.2.1-prerelease1**（2026-12-20，性能与体验优化：6 个粒子系统合并为单次扫描的统一引擎 + 坐标 Mutable 零分配 + 无线能量束漏检修复，不加新方块）。预发布版请勿用于正式游戏。
+
 **稳定版：v1.2.0**（2026-12-20 正式发布，完整走过 `demo → alpha → beta → beta1.1 → rc1 → rc2 → 正式` 流程）。
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.2.0`。641 方块/物品 + 817 配方。
+当前源码版本：`1.2.1-prerelease1`。641 方块/物品 + 817 配方。
 
-## 📦 下载（v1.2.0 正式版）
+## 📦 下载
 
-GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.0**
+最新预发布 **v1.2.1-prerelease1**（性能补丁）：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1-prerelease1
+
+稳定版 **v1.2.0**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.0
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1 | `starcore-tech-fabric-1.20.1-1.2.0.jar` |
+| Minecraft 1.20.1（预发布） | `starcore-tech-fabric-1.20.1-1.2.1-prerelease1.jar` |
+| Minecraft 1.20.1（稳定） | `starcore-tech-fabric-1.20.1-1.2.0.jar` |
 
 依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。
 
@@ -24,7 +29,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.2.0`
+模组 ID：`starcoretech`　最新预发布：`1.2.1-prerelease1`　稳定版：`1.2.0`
 
 ## 开发进度
 
