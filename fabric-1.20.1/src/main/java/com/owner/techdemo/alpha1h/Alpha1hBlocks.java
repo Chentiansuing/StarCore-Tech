@@ -76,7 +76,6 @@ public final class Alpha1hBlocks {
         reg("cargo_unloader", CARGO_UNLOADER); reg("cargo_router", CARGO_ROUTER);
         reg("logistics_conveyor_adv", LOGISTICS_CONVEYOR_ADV); reg("logistics_merger", LOGISTICS_MERGER);
         reg("logistics_elevator", LOGISTICS_ELEVATOR); reg("logistics_bridge", LOGISTICS_BRIDGE);
-        reg("dispatch_terminal", DISPATCH_TERMINAL); reg("route_sign", ROUTE_SIGN);
         reg("loading_dock", LOADING_DOCK); reg("unloading_dock", UNLOADING_DOCK);
         reg("minecart_chest_adv", MINECART_CHEST_ADV); reg("minecart_tank", MINECART_TANK);
         reg("minecart_hopper", MINECART_HOPPER);

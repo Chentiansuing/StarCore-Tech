@@ -16,13 +16,11 @@ public final class PA1Items {
     public static final Item PORTABLE_TELEPORTER = new Item(new Item.Settings().maxCount(1));
 
     public static void register() {
-        Registry.register(Registries.ITEM, TechDemo.id("bicycle"), BICYCLE);
         Registry.register(Registries.ITEM, TechDemo.id("gear_item"), GEAR_ITEM);
         Registry.register(Registries.ITEM, TechDemo.id("lock_item"), LOCK_ITEM);
         Registry.register(Registries.ITEM, TechDemo.id("portable_teleporter"), PORTABLE_TELEPORTER);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
-            entries.add(BICYCLE);
             entries.add(GEAR_ITEM);
             entries.add(LOCK_ITEM);
             entries.add(PORTABLE_TELEPORTER);

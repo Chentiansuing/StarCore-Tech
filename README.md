@@ -2,29 +2,31 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新正式版：v1.2.1**（2026-12-20 正式发布）。在 1.2.0 基础上做性能深化（统一粒子引擎/网络 BFS 去重/监控台 Mutable）+ O 键配置菜单 + 联系作者真发邮件。可选前置 **SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)，当前 `1.1-alpha1`：带 P 键配置 GUI + 多邮箱预设 + 测试发送），装上它"联系作者"就能异步真发邮件；不装则降级为打开邮件客户端。
+**最新原型：v1.3-prototype1**（2026-12-20）——**绿石系统 + 9 类新科技机械**。绿石：比红石更快（1 格/tick）、更稳（每格保底 12 不衰减到 0）、支持面更广（六向全连接）、单段更远（32 格）。新机械：热度火把 / 海拔计 / 温度计 / 无人机 / 机器人 / 传动盒 / 屏幕 / 传送带 / 吸附式机械臂。同时清理了唱片/自行车/玩具核弹/路牌等不符纯科技主题的方块。**⚠️ 本版本起 SMTP Server API Addon 是硬前置，缺少它游戏会直接崩溃拒绝启动。**
 
-**历史稳定版：v1.2.0**（2026-12-20 正式发布，完整走过 `demo → alpha → beta → beta1.1 → rc1 → rc2 → 正式` 流程）。
+**前置库（必需）：SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)，当前 `1.1-alpha1`：P 键配置 GUI + 多邮箱预设 + 测试发送）。**必须先装它才能启动 1.3。**
+
+**历史稳定版：v1.2.1**（2026-12-20 正式发布，性能深化 + 配置菜单 + 联系作者）。v1.2.0 完整走过 `demo → alpha → beta → rc → 正式`。
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.2.1`。641 方块/物品 + 817 配方。
+当前源码版本：`1.3-prototype1`。656 方块/物品 + 836 配方。
 
 ## 📦 下载
 
-最新正式版 **v1.2.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1
+最新原型 **v1.3-prototype1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-prototype1
 
-可选前置 **SMTP Server API Addon 1.1-alpha1**（想真发邮件请装）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha1
+**必需前置 SMTP Server API Addon 1.1-alpha1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha1
 
-历史稳定版 **v1.2.0**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.0
+历史正式版 **v1.2.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新正式版） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
-| Minecraft 1.20.1（前置库，可选） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha1.jar` |
-| Minecraft 1.20.1（历史稳定） | `starcore-tech-fabric-1.20.1-1.2.0.jar` |
+| Minecraft 1.20.1（最新原型） | `starcore-tech-fabric-1.20.1-1.3-prototype1.jar` |
+| Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha1.jar` |
+| Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
-依赖：Fabric Loader 0.15.11+ / Fabric API（MixinExtras 已内置）。O 键打开配置菜单。
+依赖：Fabric Loader 0.15.11+ / Fabric API / **SMTP Server API Addon ≥1.0.0（硬前置）**。O 键打开配置菜单。绿石命令 `/greenstone`、1.3 机械命令 `/p13`。
 
 ## 支持版本
 
@@ -32,7 +34,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新正式版：`1.2.1`　前置库（独立仓库）：`smtpserverapiaddon 1.1-alpha1`　历史稳定：`1.2.0`
+模组 ID：`starcoretech`　最新原型：`1.3-prototype1`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 

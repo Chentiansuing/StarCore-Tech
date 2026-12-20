@@ -14,7 +14,6 @@ public final class Alpha1xbItems {
     public static final Item GITHUB_CARD = new Item(new Item.Settings().maxCount(1));         // GitHub 跳转卡
 
     public static void register() {
-        reg("toy_nuke", TOY_NUKE);
         reg("printed_document", PRINTED_DOCUMENT);
         reg("aluminum_ingot", ALUMINUM_INGOT);
         reg("eco_fertilizer_item", ECO_FERTILIZER_ITEM);

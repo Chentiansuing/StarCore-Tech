@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "starcoretech:block/p13_servo_motor"
+  }
+}
