@@ -63,6 +63,9 @@ public class TechDemoClient implements ClientModInitializer {
                 com.owner.techdemo.loginet.gui.TerminalScreen::new);
         com.owner.techdemo.loginet.LogiNetParticles.register();
 
+        // 1.2 Beta 1.1 build254a: 无线能量束可视化粒子
+        com.owner.techdemo.wep.WepParticles.register();
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             MinecraftClient mc = client;
             if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }

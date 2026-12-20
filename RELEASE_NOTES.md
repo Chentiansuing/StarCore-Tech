@@ -8,7 +8,8 @@
 - ✅ **v1.1.0 正式版**（2026-12-19）：完整走过 `beta → rc1 → 正式` 流程，内容基于 1.1 alpha1 系列（106a → 473b）整合。**稳定版请用这个。**
 - 🎬 **v1.2.0-demo1-build01**：规范 Demo 里程碑——智能制造 4.0（10 功能实体 + 5 部件 + `/demo` 命令集）。
 - 🧪 **v1.2.0-alpha1-build13a**：规范 Alpha 1——纳米科技与分子制造（10 功能实体 + 4 部件 + `/nano` 命令集）。
-- 🧪 **v1.2.0-beta1.1-build191a**：命令系统更新（统一命令注册表 CommandRegistry + `/starcore help|list|search|stats|version|modules` 数据驱动帮助 + `/sc` 短别名 + 修 Ponder 旧 W 提示）。
+- 🧪 **v1.2.0-beta1.1-build254a**：无线能量传输网络（发射塔/接收器/中继/聚焦/放大/转换/储能，频率配对 + 距离衰减 + 视线遮挡 + 可见能量束，`/wep` 命令集）。
+- 🧪 **v1.2.0-beta1.1-build191a**：命令系统更新（统一命令注册表 CommandRegistry + `/starcore help|list|search|stats|version|modules` 数据驱动帮助 + `/sc` 短别名）。
 - 🧪 **v1.2.0-beta1.1-build83a**：智能物流仓储（统一物品账本 + 分布式存储单元 + 输入/输出总线 + 请求终端真 GUI 取物，`/logi` 命令集）。
 - 🧪 **v1.2.0-beta1.1-build30a**：中央监控台（真 GUI 仪表盘汇总能量网/蒸汽网/传动链，传感器/报警器/各类仪表 10 设备，`/ctl` 命令集）。
 - 🧪 **v1.2.0-beta1-build109a**：高速马达与传动系统（三级高速马达 + 涡轮马达 + 8 传动部件，`IRotarySource` 接传动轴链，`/spd` 命令集）。
