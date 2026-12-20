@@ -83,8 +83,6 @@ public final class Alpha1xbBlocks {
         reg("aluminum_ore", ALUMINUM_ORE); reg("aluminum_block", ALUMINUM_BLOCK);
         reg("aluminum_ingot_block", ALUMINUM_INGOT_BLOCK); reg("aluminum_plate", ALUMINUM_PLATE);
         reg("aluminum_foil", ALUMINUM_FOIL);
-        reg("roadsign", ROADSIGN); reg("eco_fertilizer", ECO_FERTILIZER);
-        reg("github_portal", GITHUB_PORTAL); reg("toy_nuke_display", TOY_NUKE_DISPLAY);
     }
 
     private static void reg(String id, Block b) {

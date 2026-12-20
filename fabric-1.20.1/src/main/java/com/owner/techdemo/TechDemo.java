@@ -201,6 +201,15 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.wep.WepBlockEntities.register();
         com.owner.techdemo.wep.WepEvents.register();
 
+        // 1.3 Prototype 1: 绿石系统（真正的红石升级）
+        com.owner.techdemo.greenstone.GreenstoneBlocks.register();
+        com.owner.techdemo.greenstone.GreenstoneBlockEntities.register();
+        com.owner.techdemo.greenstone.GreenstoneEvents.register();
+
+        // 1.3 Prototype 1: 新型科技机械（热度火把/海拔计/温度计/无人机/机器人/传动盒/屏幕/传送带/吸附臂）
+        com.owner.techdemo.p13.P13Blocks.register();
+        com.owner.techdemo.p13.P13BlockEntities.register();
+        com.owner.techdemo.p13.P13Events.register();
 
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {

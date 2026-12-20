@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": "III",
+  "key": {
+    "I": {
+      "item": "starcoretech:greenstone_dust"
+    }
+  },
+  "result": {
+    "item": "starcoretech:greenstone_ingot"
+  }
+}

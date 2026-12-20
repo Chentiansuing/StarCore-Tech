@@ -29,7 +29,6 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("battery_basic", "存储与能源/Storage & Power", "Battery Basic", "§bBattery Basic§0 用于存储或供能。\n\n§n操作§0: 右击打开界面，支持 NBT 数据持久化。电池/充电头组成能量链路。\n\n§e提示§0: 漏斗可自动输入输出。");
         PonderRegistry.regPublic("battery_ultimate", "存储与能源/Storage & Power", "Battery Ultimate", "§bBattery Ultimate§0 用于存储或供能。\n\n§n操作§0: 右击打开界面，支持 NBT 数据持久化。电池/充电头组成能量链路。\n\n§e提示§0: 漏斗可自动输入输出。");
         PonderRegistry.regPublic("bearing", "机械传动/Kinetic", "Bearing", "§bBearing§0 是机械传动部件。\n\n§n原理§0: 相邻的动力轴、齿轮、传送带会连成传动网络，把动力传到远端机器。\n\n§e试试§0: 右击大型齿轮查看网络中的部件数量。");
-        PonderRegistry.regPublic("bicycle", "其他组件/Misc", "Bicycle", "§bBicycle§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("bio_reactor", "核电系统/Nuclear", "Bio Reactor", "§bBio Reactor§0 属于核电站系统。\n\n§n原理§0: 燃料→热量→冷却→发电的链式反应。控制棒调节反应速率，过热会触发警告。\n\n§e安全§0: 与冷却泵、涡轮机配合，别让它过热！");
         PonderRegistry.regPublic("biogas_generator", "智慧农业与机器人/Agri & Robotics", "Biogas Generator", "§bBiogas Generator§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
         PonderRegistry.regPublic("block_heater", "其他组件/Misc", "Block Heater", "§bBlock Heater§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
@@ -120,7 +119,6 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("corp_marble_column", "公司帝国/Corporation", "Corp Marble Column", "§bCorp Marble Column§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
         PonderRegistry.regPublic("corp_meeting_table", "公司帝国/Corporation", "Corp Meeting Table", "§bCorp Meeting Table§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
         PonderRegistry.regPublic("corp_nameplate", "公司帝国/Corporation", "Corp Nameplate", "§bCorp Nameplate§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
-        PonderRegistry.regPublic("corp_neon_sign", "公司帝国/Corporation", "Corp Neon Sign", "§bCorp Neon Sign§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
         PonderRegistry.regPublic("corp_notebook", "公司帝国/Corporation", "Corp Notebook", "§bCorp Notebook§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
         PonderRegistry.regPublic("corp_package_wrapper", "公司帝国/Corporation", "Corp Package Wrapper", "§bCorp Package Wrapper§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
         PonderRegistry.regPublic("corp_partition", "公司帝国/Corporation", "Corp Partition", "§bCorp Partition§0 是公司帝国系列。\n\n§n玩法§0: 公司方块与物品构成资金/等级/员工系统，挖掘时有概率掉落公司代币（内置 MixinExtras）。\n\n§e提示§0: 积累资金升级公司等级。");
@@ -173,9 +171,6 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("detector_rail", "机械传动/Kinetic", "Detector Rail", "§bDetector Rail§0 是机械传动部件。\n\n§n原理§0: 相邻的动力轴、齿轮、传送带会连成传动网络，把动力传到远端机器。\n\n§e试试§0: 右击大型齿轮查看网络中的部件数量。");
         PonderRegistry.regPublic("dimension_anchor", "其他组件/Misc", "Dimension Anchor", "§bDimension Anchor§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("dimension_stabilizer", "其他组件/Misc", "Dimension Stabilizer", "§bDimension Stabilizer§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
-        PonderRegistry.regPublic("disc_note", "其他组件/Misc", "Disc Note", "§bDisc Note§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
-        PonderRegistry.regPublic("disc_star", "其他组件/Misc", "Disc Star", "§bDisc Star§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
-        PonderRegistry.regPublic("disc_sun", "其他组件/Misc", "Disc Sun", "§bDisc Sun§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("docking_port", "太空工程/Space Age", "Docking Port", "§bDocking Port§0 是太空纪元的部件。\n\n§n用途§0: 参与火箭发射、空间站构建、月球资源提取与深空探测。\n\n§e提示§0: 手持本物品长按 §nW§0 查看此教程——这是 Ponder 思索系统的标准操作。");
         PonderRegistry.regPublic("drill_bit", "其他组件/Misc", "Drill Bit", "§bDrill Bit§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("drone_launcher", "智慧农业与机器人/Agri & Robotics", "Drone Launcher", "§bDrone Launcher§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
@@ -350,7 +345,6 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("refinery", "其他组件/Misc", "Refinery", "§bRefinery§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("reinforced_glass", "其他组件/Misc", "Reinforced Glass", "§bReinforced Glass§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("repeater_housing", "红石逻辑/Logic", "Repeater Housing", "§bRepeater Housing§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
-        PonderRegistry.regPublic("roadsign", "功能道具/Utility", "Roadsign", "§bRoadsign§0 是功能方块或道具。\n\n§n用途§0: 参与加工、升级、传送或作为机器零件。\n\n§e提示§0: 手持长按 §nW§0 是 Ponder 查看教程的标准操作。");
         PonderRegistry.regPublic("robot_arm_advanced", "智慧农业与机器人/Agri & Robotics", "Robot Arm Advanced", "§bRobot Arm Advanced§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
         PonderRegistry.regPublic("robot_arm_mk3", "智慧农业与机器人/Agri & Robotics", "Robot Arm Mk3", "§bRobot Arm Mk3§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
         PonderRegistry.regPublic("robot_charger", "智慧农业与机器人/Agri & Robotics", "Robot Charger", "§bRobot Charger§0 属于智慧农业/机器人系列。\n\n§n功能§0: 自动种植收割、AI 任务调度、无人机物流、机械传动。\n\n§e命令§0: §6/alpha1x§0（农业机器人）或 §6/b110§0（机械）查看状态。");
@@ -404,7 +398,6 @@ public final class PonderRegistryExtra {
         PonderRegistry.regPublic("teleporter", "太空工程/Space Age", "Teleporter", "§bTeleporter§0 是太空纪元的部件。\n\n§n用途§0: 参与火箭发射、空间站构建、月球资源提取与深空探测。\n\n§e提示§0: 手持本物品长按 §nW§0 查看此教程——这是 Ponder 思索系统的标准操作。");
         PonderRegistry.regPublic("time_accelerator", "其他组件/Misc", "Time Accelerator", "§bTime Accelerator§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("timer", "红石逻辑/Logic", "Timer", "§bTimer§0 是红石逻辑部件。\n\n§n用法§0: 接收红石信号并处理后输出。逻辑处理器支持 AND/OR/XOR/NAND 四模式。\n\n§e命令§0: 手持本站上方执行 §6/redstone status§0 查看状态。");
-        PonderRegistry.regPublic("toy_nuke_display", "功能道具/Utility", "Toy Nuke Display", "§bToy Nuke Display§0 是功能方块或道具。\n\n§n用途§0: 参与加工、升级、传送或作为机器零件。\n\n§e提示§0: 手持长按 §nW§0 是 Ponder 查看教程的标准操作。");
         PonderRegistry.regPublic("transformer", "其他组件/Misc", "Transformer", "§bTransformer§0 是 StarCore Tech 的组成部分。\n\n§n探索§0: 试着把它接入你的自动化产线，或与其他模组方块组合。\n\n§e提示§0: 手持此物品长按 §nW§0 即可查看本教程。");
         PonderRegistry.regPublic("transmission_bearing", "机械传动/Kinetic", "Transmission Bearing", "§bTransmission Bearing§0 是机械传动部件。\n\n§n原理§0: 相邻的动力轴、齿轮、传送带会连成传动网络，把动力传到远端机器。\n\n§e试试§0: 右击大型齿轮查看网络中的部件数量。");
         PonderRegistry.regPublic("transmission_clutch", "机械传动/Kinetic", "Transmission Clutch", "§bTransmission Clutch§0 是机械传动部件。\n\n§n原理§0: 相邻的动力轴、齿轮、传送带会连成传动网络，把动力传到远端机器。\n\n§e试试§0: 右击大型齿轮查看网络中的部件数量。");

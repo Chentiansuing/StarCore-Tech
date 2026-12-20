@@ -18,14 +18,10 @@ public final class Alpha1Items {
     public static final Item CABLE_ITEM = new Item(new Item.Settings().maxCount(64));
 
     public static void register() {
-        Registry.register(Registries.ITEM, TechDemo.id("disc_star"), DISC_STAR);
-        Registry.register(Registries.ITEM, TechDemo.id("disc_note"), DISC_NOTE);
-        Registry.register(Registries.ITEM, TechDemo.id("disc_sun"), DISC_SUN);
         Registry.register(Registries.ITEM, TechDemo.id("gear_item_a1"), GEAR_ITEM);
         Registry.register(Registries.ITEM, TechDemo.id("cable_item"), CABLE_ITEM);
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
-            entries.add(DISC_STAR); entries.add(DISC_NOTE); entries.add(DISC_SUN);
             entries.add(GEAR_ITEM); entries.add(CABLE_ITEM);
         });
     }
