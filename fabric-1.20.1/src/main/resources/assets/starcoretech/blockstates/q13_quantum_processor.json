@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "starcoretech:block/q13_quantum_processor"
+    }
+  }
+}

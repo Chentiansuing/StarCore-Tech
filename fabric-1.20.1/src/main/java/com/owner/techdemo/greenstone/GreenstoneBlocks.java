@@ -27,6 +27,13 @@ public final class GreenstoneBlocks {
     public static final Block GREENSTONE_DUST = simple(6.0F, MapColor.LIME);
     public static final Block GREENSTONE_INGOT = simple(7.0F, MapColor.GREEN);
     public static final Block GREENSTONE_BLOCK = simple(8.0F, MapColor.GREEN);
+    public static final Block GREENSTONE_DIODE = new GreenstoneDiodeBlock();
+    public static final Block GREENSTONE_LATCH = new GreenstoneLatchBlock();
+    public static final Block GREENSTONE_SPLITTER = new GreenstoneSplitterBlock();
+    public static final Block GREENSTONE_RELAY_ARRAY = new GreenstoneRelayArrayBlock();
+    public static final Block GREENSTONE_AND_GATE = new GreenstoneAndGateBlock();
+    public static final Block GREENSTONE_OR_GATE = new GreenstoneOrGateBlock();
+
     private static Block simple(float h, MapColor c) { return new Block(FabricBlockSettings.create().hardness(h).resistance(h*2).mapColor(c)); }
     public static void register() {
         reg("greenstone_torch", GREENSTONE_TORCH);
@@ -39,6 +46,12 @@ public final class GreenstoneBlocks {
         reg("greenstone_dust", GREENSTONE_DUST);
         reg("greenstone_ingot", GREENSTONE_INGOT);
         reg("greenstone_block", GREENSTONE_BLOCK);
+        reg("greenstone_diode", GREENSTONE_DIODE);
+        reg("greenstone_latch", GREENSTONE_LATCH);
+        reg("greenstone_splitter", GREENSTONE_SPLITTER);
+        reg("greenstone_relay_array", GREENSTONE_RELAY_ARRAY);
+        reg("greenstone_and_gate", GREENSTONE_AND_GATE);
+        reg("greenstone_or_gate", GREENSTONE_OR_GATE);
     }
     private static void reg(String id, Block block) {
         Registry.register(Registries.BLOCK, TechDemo.id(id), block);
@@ -92,6 +105,48 @@ public final class GreenstoneBlocks {
         @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new GreenstonePlateBlockEntity(p,s); }
         @Override protected BlockEntityType<GreenstonePlateBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_PLATE; }
         @Nullable @Override protected BlockEntityTicker<GreenstonePlateBlockEntity> getServerTicker() { return GreenstonePlateBlockEntity::tick; }
+    }
+
+    public static final class GreenstoneDiodeBlock extends MachineBlock<GreenstoneDiodeBlockEntity> {
+        public GreenstoneDiodeBlock() { super(FabricBlockSettings.create().hardness(3.0F).luminance(7).mapColor(MapColor.GREEN)); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState st) { return new GreenstoneDiodeBlockEntity(p,st); }
+        @Override protected BlockEntityType<GreenstoneDiodeBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_DIODE; }
+        @Nullable @Override protected BlockEntityTicker<GreenstoneDiodeBlockEntity> getServerTicker() { return GreenstoneDiodeBlockEntity::tick; }
+    }
+
+    public static final class GreenstoneLatchBlock extends MachineBlock<GreenstoneLatchBlockEntity> {
+        public GreenstoneLatchBlock() { super(FabricBlockSettings.create().hardness(3.0F).luminance(7).mapColor(MapColor.DARK_GREEN)); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState st) { return new GreenstoneLatchBlockEntity(p,st); }
+        @Override protected BlockEntityType<GreenstoneLatchBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_LATCH; }
+        @Nullable @Override protected BlockEntityTicker<GreenstoneLatchBlockEntity> getServerTicker() { return GreenstoneLatchBlockEntity::tick; }
+    }
+
+    public static final class GreenstoneSplitterBlock extends MachineBlock<GreenstoneSplitterBlockEntity> {
+        public GreenstoneSplitterBlock() { super(FabricBlockSettings.create().hardness(3.0F).luminance(7).mapColor(MapColor.LIME)); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState st) { return new GreenstoneSplitterBlockEntity(p,st); }
+        @Override protected BlockEntityType<GreenstoneSplitterBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_SPLITTER; }
+        @Nullable @Override protected BlockEntityTicker<GreenstoneSplitterBlockEntity> getServerTicker() { return GreenstoneSplitterBlockEntity::tick; }
+    }
+
+    public static final class GreenstoneRelayArrayBlock extends MachineBlock<GreenstoneRelayArrayBlockEntity> {
+        public GreenstoneRelayArrayBlock() { super(FabricBlockSettings.create().hardness(4.0F).luminance(8).mapColor(MapColor.GREEN)); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState st) { return new GreenstoneRelayArrayBlockEntity(p,st); }
+        @Override protected BlockEntityType<GreenstoneRelayArrayBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_RELAY_ARRAY; }
+        @Nullable @Override protected BlockEntityTicker<GreenstoneRelayArrayBlockEntity> getServerTicker() { return GreenstoneRelayArrayBlockEntity::tick; }
+    }
+
+    public static final class GreenstoneAndGateBlock extends MachineBlock<GreenstoneAndGateBlockEntity> {
+        public GreenstoneAndGateBlock() { super(FabricBlockSettings.create().hardness(3.0F).luminance(7).mapColor(MapColor.GREEN)); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState st) { return new GreenstoneAndGateBlockEntity(p,st); }
+        @Override protected BlockEntityType<GreenstoneAndGateBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_AND_GATE; }
+        @Nullable @Override protected BlockEntityTicker<GreenstoneAndGateBlockEntity> getServerTicker() { return GreenstoneAndGateBlockEntity::tick; }
+    }
+
+    public static final class GreenstoneOrGateBlock extends MachineBlock<GreenstoneOrGateBlockEntity> {
+        public GreenstoneOrGateBlock() { super(FabricBlockSettings.create().hardness(3.0F).luminance(7).mapColor(MapColor.LIME)); }
+        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState st) { return new GreenstoneOrGateBlockEntity(p,st); }
+        @Override protected BlockEntityType<GreenstoneOrGateBlockEntity> getBlockEntityType() { return GreenstoneBlockEntities.GREENSTONE_OR_GATE; }
+        @Nullable @Override protected BlockEntityTicker<GreenstoneOrGateBlockEntity> getServerTicker() { return GreenstoneOrGateBlockEntity::tick; }
     }
     private GreenstoneBlocks() {}
 }

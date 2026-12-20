@@ -211,6 +211,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.p13.P13BlockEntities.register();
         com.owner.techdemo.p13.P13Events.register();
 
+        // 1.3 Prototype 2: 量子计算（真实量子门模拟）
+        com.owner.techdemo.quantum13.Quantum13Blocks.register();
+        com.owner.techdemo.quantum13.Quantum13BlockEntities.register();
+        com.owner.techdemo.quantum13.Quantum13Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
