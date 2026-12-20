@@ -1,6 +1,6 @@
 package com.owner.techdemo.ponder;
 
-/** build193a: Ponder 教程补全 —— 为所有新方块生成思索条目。仅手持物品长按 W 触发。 */
+/** build193a: Ponder 教程补全 —— 为所有新方块生成思索条目。手持物品或看向方块长按 U 触发。 */
 public final class PonderRegistryExtra {
 
     public static void registerAll() {

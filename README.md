@@ -4,9 +4,9 @@
 
 **稳定版：v1.1.0**（2026-12-19 正式发布，含 beta → rc1 → 正式完整流程）。
 
-**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → 当前处于 **🧪 Beta 1.1**（`v1.2.0-beta1.1-build254a`，无线能量传输网络：发射塔/接收器/中继/聚焦/放大/转换/储能，频率配对 + 距离衰减 + 视线遮挡 + 可见能量束；beta1.1 已有智能物流/中央监控/统一命令系统）。历史构建含聚变/量子/3D Ponder/开发者 API。**均为开发里程碑，请勿用于正式存档**。
+**1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → 当前处于 **🔶 Release Candidate 1**（`v1.2.0-rc1`，发布候选：BuildInfo 单一真相源 + 修正全项目版本硬编码 + 清理过期 W 键提示 + LICENSE 版权占位符）。含无线能量传输/智能物流/中央监控/统一命令系统/多方块冶炼厂等全部 1.2 内容。**rc 阶段不再加新功能，只做稳定化**。
 
-当前源码版本：`1.2.0-beta1.1-build254a`。641 方块/物品 + 817 配方。
+当前源码版本：`1.2.0-rc1`。641 方块/物品 + 817 配方。
 
 ## 📦 下载（v1.1.0 正式版）
 
@@ -24,7 +24,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　稳定版：`1.1.0`　开发版：`1.2.0-beta1.1-build254a`
+模组 ID：`starcoretech`　稳定版：`1.1.0`　RC：`1.2.0-rc1`
 
 ## 开发进度
 
@@ -157,7 +157,7 @@ GitHub Release：**https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v
 | 系统 | **命令** | `/starcore info`、`/starcore config <倍率>`、`/starcore gui`、`/starcore ponder [方块名]` |
 
 ### 思索（Ponder）教程系统 — 对标机械动力 Create
-- **核心交互**：准星指向模组方块 / 手持模组物品时，**长按 W 键 2 秒**，弹出该方块的多页教程书（成书 GUI，天然支持翻页）
+- **核心交互**：准星指向模组方块 / 手持模组物品时，**长按 U 键约 0.5 秒**，弹出 Create 风格的 3D 场景演示（真实方块渲染 + 分步搭建 + 可旋转视角）
 - **右击思索方块**：打开《思索手册》索引，按 Create 风格分为 8 大类：机械动力源 / 机械传动 / 机械器具 / 流体系统 / 物品运输 / 红石逻辑 / 电力系统 / 物品存储
 - **命令**：`/starcore ponder` 打开索引；`/starcore ponder <方块ID>` 直接查看指定教程
 - **30+ 教程条目**：水车/风车/蒸汽机/齿轮/粉碎轮/传送带/电池/漏斗……每个都有多页说明

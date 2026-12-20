@@ -98,8 +98,8 @@ public final class UnifiedCommands {
     /** /starcore version */
     public static LiteralArgumentBuilder<ServerCommandSource> versionNode() {
         return literal("version").executes(c -> {
-            c.getSource().sendMessage(Text.literal("§b[StarCore Tech] §fv1.2.0-beta1.1-build191a"
-                    + " §7| Command update | Minecraft 1.20.1 Fabric"));
+            c.getSource().sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.VERSION
+                    + " §7| " + com.owner.techdemo.BuildInfo.PHASE + " | Minecraft " + com.owner.techdemo.BuildInfo.MC_VERSION + " Fabric"));
             return 1;
         });
     }
@@ -130,7 +130,7 @@ public final class UnifiedCommands {
                         return 1;
                     }))
                     .then(literal("version").executes(c -> {
-                        c.getSource().sendMessage(Text.literal("§bv1.2.0-beta1.1-build191a"));
+                        c.getSource().sendMessage(Text.literal("§b" + com.owner.techdemo.BuildInfo.VERSION));
                         return 1;
                     }))
                     .executes(c -> {

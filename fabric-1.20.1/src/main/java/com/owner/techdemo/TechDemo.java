@@ -231,7 +231,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
-        System.out.println("[StarCore Tech] Core online. (Fabric 1.20.1, v1.2.0-beta1.1 build254a / Future-Platform)");
+        System.out.println("[StarCore Tech] Core online. (Fabric " + BuildInfo.MC_VERSION + ", " + BuildInfo.display() + " / " + BuildInfo.BRANCH + ")");
     }
 
     public static Identifier id(String path) {
