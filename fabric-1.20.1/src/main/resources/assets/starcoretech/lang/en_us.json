@@ -1743,5 +1743,22 @@
   "block.starcoretech.p58z_heater": "Electric Heater",
   "item.starcoretech.p58z_coil": "Copper Coil",
   "item.starcoretech.p58z_fuse": "Fuse",
-  "item.starcoretech.p58z_bulb": "Light Bulb"
+  "item.starcoretech.p58z_bulb": "Light Bulb",
+  "block.starcoretech.m113a_hv_cable": "High Voltage Cable",
+  "block.starcoretech.m113a_busbar": "Busbar Trunking",
+  "block.starcoretech.m113a_contactor": "AC Contactor",
+  "block.starcoretech.m113a_fuse_box": "Fuse Box",
+  "block.starcoretech.m113a_variac": "Variac",
+  "block.starcoretech.m113a_electric_furnace": "Electric Furnace",
+  "block.starcoretech.m113a_fan": "Electric Fan",
+  "block.starcoretech.m113a_fridge": "Electric Fridge",
+  "block.starcoretech.m113a_pump": "Electric Pump",
+  "block.starcoretech.m113a_welder": "Electric Welder",
+  "block.starcoretech.m113a_crusher": "Crusher",
+  "block.starcoretech.m113a_alarm": "Sound-Light Alarm",
+  "item.starcoretech.m113a_insulator": "HV Insulator",
+  "item.starcoretech.m113a_copper_bus": "Copper Busbar",
+  "item.starcoretech.m113a_motor": "Electric Motor",
+  "item.starcoretech.m113a_heating_wire": "Heating Wire",
+  "item.starcoretech.m113a_fuse_link": "Fuse Link"
 }

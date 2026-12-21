@@ -483,5 +483,22 @@
   "block.starcoretech.p58z_heater": "Calentador eléctrico",
   "item.starcoretech.p58z_coil": "Bobina de cobre",
   "item.starcoretech.p58z_fuse": "Fusible",
-  "item.starcoretech.p58z_bulb": "Bombilla"
+  "item.starcoretech.p58z_bulb": "Bombilla",
+  "block.starcoretech.m113a_hv_cable": "Cable de alta tensión",
+  "block.starcoretech.m113a_busbar": "Embarrado",
+  "block.starcoretech.m113a_contactor": "Contactor de CA",
+  "block.starcoretech.m113a_fuse_box": "Caja de fusibles",
+  "block.starcoretech.m113a_variac": "Variac",
+  "block.starcoretech.m113a_electric_furnace": "Horno eléctrico",
+  "block.starcoretech.m113a_fan": "Ventilador eléctrico",
+  "block.starcoretech.m113a_fridge": "Frigorífico eléctrico",
+  "block.starcoretech.m113a_pump": "Bomba eléctrica",
+  "block.starcoretech.m113a_welder": "Soldadora eléctrica",
+  "block.starcoretech.m113a_crusher": "Trituradora",
+  "block.starcoretech.m113a_alarm": "Alarma sonora",
+  "item.starcoretech.m113a_insulator": "Aislador de AT",
+  "item.starcoretech.m113a_copper_bus": "Barra de cobre",
+  "item.starcoretech.m113a_motor": "Motor eléctrico",
+  "item.starcoretech.m113a_heating_wire": "Hilo calefactor",
+  "item.starcoretech.m113a_fuse_link": "Fusible"
 }

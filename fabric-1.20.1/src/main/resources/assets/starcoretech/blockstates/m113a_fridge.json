@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "cooling=false": {
+      "model": "starcoretech:block/m113a_fridge"
+    },
+    "cooling=true": {
+      "model": "starcoretech:block/m113a_fridge"
+    }
+  }
+}

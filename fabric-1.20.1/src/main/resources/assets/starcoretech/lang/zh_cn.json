@@ -1743,5 +1743,22 @@
   "block.starcoretech.p58z_heater": "电暖器",
   "item.starcoretech.p58z_coil": "铜线圈",
   "item.starcoretech.p58z_fuse": "保险丝",
-  "item.starcoretech.p58z_bulb": "灯泡"
+  "item.starcoretech.p58z_bulb": "灯泡",
+  "block.starcoretech.m113a_hv_cable": "高压输电线",
+  "block.starcoretech.m113a_busbar": "母线槽",
+  "block.starcoretech.m113a_contactor": "交流接触器",
+  "block.starcoretech.m113a_fuse_box": "熔断器盒",
+  "block.starcoretech.m113a_variac": "自耦调压器",
+  "block.starcoretech.m113a_electric_furnace": "电炉",
+  "block.starcoretech.m113a_fan": "电风扇",
+  "block.starcoretech.m113a_fridge": "电冰箱",
+  "block.starcoretech.m113a_pump": "电水泵",
+  "block.starcoretech.m113a_welder": "电焊机",
+  "block.starcoretech.m113a_crusher": "粉碎机",
+  "block.starcoretech.m113a_alarm": "声光报警器",
+  "item.starcoretech.m113a_insulator": "高压绝缘子",
+  "item.starcoretech.m113a_copper_bus": "铜排",
+  "item.starcoretech.m113a_motor": "电动机",
+  "item.starcoretech.m113a_heating_wire": "电热丝",
+  "item.starcoretech.m113a_fuse_link": "熔断片"
 }

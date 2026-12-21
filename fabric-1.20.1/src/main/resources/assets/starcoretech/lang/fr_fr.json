@@ -483,5 +483,22 @@
   "block.starcoretech.p58z_heater": "Radiateur électrique",
   "item.starcoretech.p58z_coil": "Bobine de cuivre",
   "item.starcoretech.p58z_fuse": "Fusible",
-  "item.starcoretech.p58z_bulb": "Ampoule"
+  "item.starcoretech.p58z_bulb": "Ampoule",
+  "block.starcoretech.m113a_hv_cable": "Câble haute tension",
+  "block.starcoretech.m113a_busbar": "Jeu de barres",
+  "block.starcoretech.m113a_contactor": "Contacteur AC",
+  "block.starcoretech.m113a_fuse_box": "Boîtier à fusibles",
+  "block.starcoretech.m113a_variac": "Varia",
+  "block.starcoretech.m113a_electric_furnace": "Four électrique",
+  "block.starcoretech.m113a_fan": "Ventilateur électrique",
+  "block.starcoretech.m113a_fridge": "Réfrigérateur électrique",
+  "block.starcoretech.m113a_pump": "Pompe électrique",
+  "block.starcoretech.m113a_welder": "Poste à souder",
+  "block.starcoretech.m113a_crusher": "Broyeur",
+  "block.starcoretech.m113a_alarm": "Sirène",
+  "item.starcoretech.m113a_insulator": "Isolateur HT",
+  "item.starcoretech.m113a_copper_bus": "Barre de cuivre",
+  "item.starcoretech.m113a_motor": "Moteur électrique",
+  "item.starcoretech.m113a_heating_wire": "Fil chauffant",
+  "item.starcoretech.m113a_fuse_link": "Fusible"
 }

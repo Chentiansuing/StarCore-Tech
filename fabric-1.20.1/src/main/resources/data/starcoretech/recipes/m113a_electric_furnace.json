@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IHI",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "H": {
+      "item": "starcoretech:m113a_heating_wire"
+    },
+    "F": {
+      "item": "starcoretech:p58z_fuse"
+    }
+  },
+  "result": {
+    "item": "starcoretech:m113a_electric_furnace",
+    "count": 1
+  }
+}

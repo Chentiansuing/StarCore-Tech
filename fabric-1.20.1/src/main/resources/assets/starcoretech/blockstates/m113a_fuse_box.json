@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "blown=false": {
+      "model": "starcoretech:block/m113a_fuse_box"
+    },
+    "blown=true": {
+      "model": "starcoretech:block/m113a_fuse_box"
+    }
+  }
+}

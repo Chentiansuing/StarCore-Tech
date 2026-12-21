@@ -483,5 +483,22 @@
   "block.starcoretech.p58z_heater": "Elektroheizung",
   "item.starcoretech.p58z_coil": "Kupferspule",
   "item.starcoretech.p58z_fuse": "Sicherung",
-  "item.starcoretech.p58z_bulb": "Glühbirne"
+  "item.starcoretech.p58z_bulb": "Glühbirne",
+  "block.starcoretech.m113a_hv_cable": "Hochspannungskabel",
+  "block.starcoretech.m113a_busbar": "Sammelschiene",
+  "block.starcoretech.m113a_contactor": "Wechselstromschütz",
+  "block.starcoretech.m113a_fuse_box": "Sicherungskasten",
+  "block.starcoretech.m113a_variac": "Stelltransformator",
+  "block.starcoretech.m113a_electric_furnace": "Elektroofen",
+  "block.starcoretech.m113a_fan": "Elektrolüfter",
+  "block.starcoretech.m113a_fridge": "Elektrokühlschrank",
+  "block.starcoretech.m113a_pump": "Elektropumpe",
+  "block.starcoretech.m113a_welder": "Elektroschweißgerät",
+  "block.starcoretech.m113a_crusher": "Zerkleinerer",
+  "block.starcoretech.m113a_alarm": "Signalgeber",
+  "item.starcoretech.m113a_insulator": "Hochspannungsisolator",
+  "item.starcoretech.m113a_copper_bus": "Kupferschiene",
+  "item.starcoretech.m113a_motor": "Elektromotor",
+  "item.starcoretech.m113a_heating_wire": "Heizdraht",
+  "item.starcoretech.m113a_fuse_link": "Sicherungseinsatz"
 }

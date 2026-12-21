@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starcoretech:block/m113a_fan"
+    },
+    "facing=east": {
+      "model": "starcoretech:block/m113a_fan",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "starcoretech:block/m113a_fan",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "starcoretech:block/m113a_fan",
+      "y": 270
+    }
+  }
+}

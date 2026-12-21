@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IOI",
+    "ORO",
+    "IOI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "R": {
+      "item": "starcoretech:p58z_meter"
+    }
+  },
+  "result": {
+    "item": "starcoretech:m113a_variac",
+    "count": 1
+  }
+}

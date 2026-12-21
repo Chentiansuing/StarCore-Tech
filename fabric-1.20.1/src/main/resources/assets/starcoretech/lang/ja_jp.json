@@ -483,5 +483,22 @@
   "block.starcoretech.p58z_heater": "電気ヒーター",
   "item.starcoretech.p58z_coil": "銅コイル",
   "item.starcoretech.p58z_fuse": "ヒューズ",
-  "item.starcoretech.p58z_bulb": "電球"
+  "item.starcoretech.p58z_bulb": "電球",
+  "block.starcoretech.m113a_hv_cable": "高圧送電線",
+  "block.starcoretech.m113a_busbar": "バスバー",
+  "block.starcoretech.m113a_contactor": "交流接触器",
+  "block.starcoretech.m113a_fuse_box": "ヒューズボックス",
+  "block.starcoretech.m113a_variac": "スライダック",
+  "block.starcoretech.m113a_electric_furnace": "電気炉",
+  "block.starcoretech.m113a_fan": "電気扇風機",
+  "block.starcoretech.m113a_fridge": "電気冷蔵庫",
+  "block.starcoretech.m113a_pump": "電動ポンプ",
+  "block.starcoretech.m113a_welder": "電気溶接機",
+  "block.starcoretech.m113a_crusher": "粉砕機",
+  "block.starcoretech.m113a_alarm": "音光警報器",
+  "item.starcoretech.m113a_insulator": "高圧碍子",
+  "item.starcoretech.m113a_copper_bus": "銅バー",
+  "item.starcoretech.m113a_motor": "電動機",
+  "item.starcoretech.m113a_heating_wire": "電熱線",
+  "item.starcoretech.m113a_fuse_link": "ヒューズリンク"
 }

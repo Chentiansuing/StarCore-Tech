@@ -483,5 +483,22 @@
   "block.starcoretech.p58z_heater": "Электрообогреватель",
   "item.starcoretech.p58z_coil": "Медная катушка",
   "item.starcoretech.p58z_fuse": "Предохранитель",
-  "item.starcoretech.p58z_bulb": "Лампочка"
+  "item.starcoretech.p58z_bulb": "Лампочка",
+  "block.starcoretech.m113a_hv_cable": "Высоковольтный кабель",
+  "block.starcoretech.m113a_busbar": "Шинопровод",
+  "block.starcoretech.m113a_contactor": "Контактор",
+  "block.starcoretech.m113a_fuse_box": "Блок предохранителей",
+  "block.starcoretech.m113a_variac": "Латр",
+  "block.starcoretech.m113a_electric_furnace": "Электропечь",
+  "block.starcoretech.m113a_fan": "Электровентилятор",
+  "block.starcoretech.m113a_fridge": "Электрохолодильник",
+  "block.starcoretech.m113a_pump": "Электронасос",
+  "block.starcoretech.m113a_welder": "Электросварка",
+  "block.starcoretech.m113a_crusher": "Дробилка",
+  "block.starcoretech.m113a_alarm": "Светозвуковой сигнализатор",
+  "item.starcoretech.m113a_insulator": "Изолятор",
+  "item.starcoretech.m113a_copper_bus": "Медная шина",
+  "item.starcoretech.m113a_motor": "Электродвигатель",
+  "item.starcoretech.m113a_heating_wire": "Нагревательный провод",
+  "item.starcoretech.m113a_fuse_link": "Плавкая вставка"
 }

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "FNF",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "starcoretech:m113a_fuse_link"
+    },
+    "N": {
+      "item": "starcoretech:m113a_copper_bus"
+    }
+  },
+  "result": {
+    "item": "starcoretech:m113a_fuse_box",
+    "count": 1
+  }
+}
