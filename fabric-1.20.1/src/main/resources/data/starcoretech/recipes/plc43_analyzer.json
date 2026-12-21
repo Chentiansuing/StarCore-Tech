@@ -14,7 +14,7 @@
     }
   },
   "result": {
-    "id": "starcoretech:plc43_analyzer",
-    "count": 1
+    "count": 1,
+    "item": "starcoretech:plc43_analyzer"
   }
 }

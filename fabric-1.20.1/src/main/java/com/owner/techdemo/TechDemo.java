@@ -232,6 +232,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.computer.ComputerIds.register();
         com.owner.techdemo.computer.ComputerEvents.register();
 
+        // 1.3 Alpha Milestone 1 (Interim Alpha 2) build58z: 市电系统（插座/插头/电线/电表/断路器/配电箱/变压器/稳压器/逆变器/蓄电池/电灯/电暖器/交流发电机）
+        com.owner.techdemo.mains58z.MainsBlocks.register();
+        com.owner.techdemo.mains58z.MainsBlockEntities.register();
+        com.owner.techdemo.mains58z.MainsItems.register();
+        com.owner.techdemo.mains58z.MainsEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

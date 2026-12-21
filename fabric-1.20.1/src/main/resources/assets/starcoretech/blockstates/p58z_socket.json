@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "on=false,powered=false": {
+      "model": "starcoretech:block/p58z_socket"
+    },
+    "on=false,powered=true": {
+      "model": "starcoretech:block/p58z_socket"
+    },
+    "on=true,powered=false": {
+      "model": "starcoretech:block/p58z_socket"
+    },
+    "on=true,powered=true": {
+      "model": "starcoretech:block/p58z_socket"
+    }
+  }
+}

@@ -94,11 +94,6 @@ public final class Alpha1Events {
         UseItemCallback.EVENT.register((player, world, hand) -> {
             ItemStack stack = player.getStackInHand(hand);
             if (stack.isEmpty() || world.isClient) return TypedActionResult.pass(stack);
-            if (stack.isOf(Alpha1Items.DISC_STAR) || stack.isOf(Alpha1Items.DISC_NOTE) || stack.isOf(Alpha1Items.DISC_SUN)) {
-                String name = stack.isOf(Alpha1Items.DISC_STAR) ? "星之挽歌" : stack.isOf(Alpha1Items.DISC_NOTE) ? "机械音符" : "烈日进行曲";
-                player.sendMessage(Text.literal("§d♪ 正在播放: " + name + " ♪"), false);
-                return TypedActionResult.success(stack);
-            }
             if (stack.isOf(Alpha1Items.GEAR_ITEM)) {
                 player.addStatusEffect(new StatusEffectInstance(StatusEffects.HASTE, 200, 2));
                 return TypedActionResult.success(stack);

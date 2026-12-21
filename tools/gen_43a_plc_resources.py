@@ -75,7 +75,7 @@ for i, (bid, zh, en, rgb) in enumerate(BLOCKS):
         patt = [" I ", "IRI", " I "]
         key = {"I": {"item": "minecraft:iron_ingot"}, "R": {"item": "minecraft:redstone"}}
     rec = {"type": "minecraft:crafting_shaped", "pattern": patt, "key": key,
-           "result": {"id": f"starcoretech:{bid}", "count": 1}}
+           "result": {"item": f"starcoretech:{bid}", "count": 1}}
     json.dump(rec, open(f"{data}/{bid}.json", "w"), indent=2)
     print("generated", bid)
 

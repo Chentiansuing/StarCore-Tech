@@ -17,7 +17,7 @@
     }
   },
   "result": {
-    "id": "starcoretech:plc43_controller",
-    "count": 1
+    "count": 1,
+    "item": "starcoretech:plc43_controller"
   }
 }

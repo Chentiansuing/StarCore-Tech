@@ -2,7 +2,9 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-prealpha1-build101b**（2026-12-21）——**全面电脑系统**：① **高级机箱**（54 槽真库存）；② **多方块计算机**（CPU/内存/硬盘/主板/电源部件，凑齐结构开机，算力/存储由硬件决定）；③ **类操作系统 StarCore OS**（真虚拟文件系统 + 命令行 `ls/cd/cat/echo/write/mkdir/rm/ps/free/neofetch` + 进程调度，NBT 存盘）；④ **图形化 GUI**（右击主机开仪表盘）；⑤ **联网集群**（多台主机相邻自动组网，任务分发）。`/os` 命令交互。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**最新构建：v1.3-alpha-m1-interim-alpha2-build58z**（2026-12-21）——**市电系统**：13 种市电方块（**交流发电机 / 插座 / 插头 / 电线 / 电表 / 断路器 / 配电箱 / 变压器 / 稳压器 / 逆变器 / 蓄电池 / 电灯 / 电暖器**）+ 3 部件；`MainsGrid` 真实电压-电流-功率求解（线损/变压器降压/稳压器/电压跌落/16A 过流跳闸）；插座输出红石信号、插头取电、电表 kWh、蓄电池充放电、电灯发光、电暖器融冰；`/mains` 命令。**同时修复 1.3 系构建启动崩溃（遗留未注册物品字段）与 26 条配方格式错误。** ⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+
+**上一构建：v1.3-prealpha1-build101b**（2026-12-21）——全面电脑系统：高级机箱(54 槽) + 多方块计算机 + StarCore OS 类操作系统 + 图形 GUI + 联网集群。
 
 **历史原型：v1.3-prototype2**（2026-12-20）——绿石扩展 + 9 类机械真功能化 + 量子计算系统（已修复 conveyor 重复注册崩溃）。
 
@@ -12,11 +14,11 @@
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-prealpha1-build101b`。716 方块/物品 + 875 配方。
+当前源码版本：`1.3-alpha-m1-interim-alpha2-build58z`。729 方块/物品 + 885 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-prealpha1-build101b**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-prealpha1-build101b
+最新构建 **v1.3-alpha-m1-interim-alpha2-build58z**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m1-interim-alpha2-build58z
 
 **必需前置 SMTP Server API Addon 1.1-alpha1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha1
 
@@ -24,7 +26,7 @@
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-prealpha1-build101b.jar` |
+| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha-m1-interim-alpha2-build58z.jar` |
 | Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha1.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
@@ -36,7 +38,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-prealpha1-build101b`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-alpha-m1-interim-alpha2-build58z`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 

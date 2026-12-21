@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "starcoretech:block/p58z_lamp"
+    },
+    "lit=true": {
+      "model": "starcoretech:block/p58z_lamp"
+    }
+  }
+}

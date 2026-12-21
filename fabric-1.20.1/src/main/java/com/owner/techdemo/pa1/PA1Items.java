@@ -10,7 +10,7 @@ import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 /** Pre-Alpha 1 物品注册 - 自行车、齿轮、锁、便携传送器 */
 public final class PA1Items {
 
-    public static final Item BICYCLE = new Item(new Item.Settings().maxCount(1));
+    // 自行车已于 1.3 Prototype 1 清理（不符主题），字段同步移除，避免未注册 intrusive holder 启动崩溃
     public static final Item GEAR_ITEM = new Item(new Item.Settings().maxCount(64));
     public static final Item LOCK_ITEM = new Item(new Item.Settings().maxCount(16));
     public static final Item PORTABLE_TELEPORTER = new Item(new Item.Settings().maxCount(1));

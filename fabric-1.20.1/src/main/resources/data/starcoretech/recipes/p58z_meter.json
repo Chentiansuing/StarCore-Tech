@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GRG",
+    " O "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "starcoretech:p58z_meter"
+  }
+}

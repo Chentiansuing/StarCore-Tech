@@ -467,5 +467,21 @@
   "block.starcoretech.comp101_ram": "RAM-Modul",
   "block.starcoretech.comp101_disk": "Festplatte",
   "block.starcoretech.comp101_motherboard": "Mainboard",
-  "block.starcoretech.comp101_power": "Netzteil"
+  "block.starcoretech.comp101_power": "Netzteil",
+  "block.starcoretech.p58z_generator": "Wechselstromgenerator",
+  "block.starcoretech.p58z_socket": "Steckdose",
+  "block.starcoretech.p58z_plug": "Stecker",
+  "block.starcoretech.p58z_cable": "Stromkabel",
+  "block.starcoretech.p58z_meter": "Stromzähler",
+  "block.starcoretech.p58z_breaker": "Leitungsschutzschalter",
+  "block.starcoretech.p58z_distbox": "Verteilerkasten",
+  "block.starcoretech.p58z_transformer": "Transformator",
+  "block.starcoretech.p58z_stabilizer": "Spannungsstabilisator",
+  "block.starcoretech.p58z_inverter": "Wechselrichter",
+  "block.starcoretech.p58z_battery": "Akkumulator",
+  "block.starcoretech.p58z_lamp": "Elektrische Lampe",
+  "block.starcoretech.p58z_heater": "Elektroheizung",
+  "item.starcoretech.p58z_coil": "Kupferspule",
+  "item.starcoretech.p58z_fuse": "Sicherung",
+  "item.starcoretech.p58z_bulb": "Glühbirne"
 }

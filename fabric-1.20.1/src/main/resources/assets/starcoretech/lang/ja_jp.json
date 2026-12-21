@@ -467,5 +467,21 @@
   "block.starcoretech.comp101_ram": "RAMモジュール",
   "block.starcoretech.comp101_disk": "ハードディスク",
   "block.starcoretech.comp101_motherboard": "マザーボード",
-  "block.starcoretech.comp101_power": "電源"
+  "block.starcoretech.comp101_power": "電源",
+  "block.starcoretech.p58z_generator": "交流発電機",
+  "block.starcoretech.p58z_socket": "コンセント",
+  "block.starcoretech.p58z_plug": "プラグ",
+  "block.starcoretech.p58z_cable": "電力ケーブル",
+  "block.starcoretech.p58z_meter": "電力量計",
+  "block.starcoretech.p58z_breaker": "サーキットブレーカー",
+  "block.starcoretech.p58z_distbox": "分電盤",
+  "block.starcoretech.p58z_transformer": "変圧器",
+  "block.starcoretech.p58z_stabilizer": "電圧安定器",
+  "block.starcoretech.p58z_inverter": "インバーター",
+  "block.starcoretech.p58z_battery": "蓄電池",
+  "block.starcoretech.p58z_lamp": "電灯",
+  "block.starcoretech.p58z_heater": "電気ヒーター",
+  "item.starcoretech.p58z_coil": "銅コイル",
+  "item.starcoretech.p58z_fuse": "ヒューズ",
+  "item.starcoretech.p58z_bulb": "電球"
 }

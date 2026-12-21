@@ -467,5 +467,21 @@
   "block.starcoretech.comp101_ram": "RAM 모듈",
   "block.starcoretech.comp101_disk": "하드 디스크",
   "block.starcoretech.comp101_motherboard": "메인보드",
-  "block.starcoretech.comp101_power": "전원 공급 장치"
+  "block.starcoretech.comp101_power": "전원 공급 장치",
+  "block.starcoretech.p58z_generator": "교류 발전기",
+  "block.starcoretech.p58z_socket": "콘센트",
+  "block.starcoretech.p58z_plug": "플러그",
+  "block.starcoretech.p58z_cable": "전력 케이블",
+  "block.starcoretech.p58z_meter": "전력량계",
+  "block.starcoretech.p58z_breaker": "회로 차단기",
+  "block.starcoretech.p58z_distbox": "분전함",
+  "block.starcoretech.p58z_transformer": "변압기",
+  "block.starcoretech.p58z_stabilizer": "전압 안정기",
+  "block.starcoretech.p58z_inverter": "인버터",
+  "block.starcoretech.p58z_battery": "축전지",
+  "block.starcoretech.p58z_lamp": "전등",
+  "block.starcoretech.p58z_heater": "전기 히터",
+  "item.starcoretech.p58z_coil": "구리 코일",
+  "item.starcoretech.p58z_fuse": "퓨즈",
+  "item.starcoretech.p58z_bulb": "전구"
 }

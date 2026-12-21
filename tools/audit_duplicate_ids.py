@@ -108,6 +108,30 @@ if orphan_blocks:
 else:
     print(f"  PASS: all {len(declared_blocks)} declared Block fields are registered/referenced")
 
+# 5) 空壳 Item 字段检测：Item 构造同样会创建 intrusive holder，声明了 public static final Item XXX
+#    却从未出现在任何注册调用里，会在 Registry.freeze 抛 "Some intrusive holders were not registered"
+#    （1.3 P1 清理唱片/自行车/玩具核弹时只删了注册行、遗留 5 个字段 → 1.3 各构建 runClient 启动崩溃，build58z 修复）
+declared_items = {}
+for path in all_java:
+    text = open(path, encoding="utf-8").read()
+    for m in re.finditer(r'public\s+static\s+final\s+Item\s+(\w+)\s*=', text):
+        declared_items[m.group(1)] = os.path.relpath(path, src)
+item_refs = set()
+for path in all_java:
+    text = open(path, encoding="utf-8").read()
+    for m in re.finditer(r'(?:reg|register)\s*\(([^;]+)\)\s*;', text):
+        item_refs.update(re.findall(r'\b([A-Z][A-Z0-9_]{2,})\b', m.group(1)))
+    for m in re.finditer(r'Registry\.register\s*\(([^;]+)\)\s*;', text):
+        item_refs.update(re.findall(r'\b([A-Z][A-Z0-9_]{2,})\b', m.group(1)))
+orphan_items = {f: loc for f, loc in declared_items.items() if f not in item_refs}
+if orphan_items:
+    print(f"  ORPHAN Item fields (declared but never registered -> intrusive holder crash):")
+    for f, loc in sorted(orphan_items.items()):
+        print(f"    {loc}: {f}")
+    errors.append(f"{len(orphan_items)} orphan Item fields (intrusive holder crash)")
+else:
+    print(f"  PASS: all {len(declared_items)} declared Item fields are registered")
+
 print(f"\n=== RESULT: {'FAIL - ' + str(len(errors)) + ' issue(s)' if errors else 'ALL PASS'} ===")
 for e in errors: print("  -", e)
 sys.exit(1 if errors else 0)

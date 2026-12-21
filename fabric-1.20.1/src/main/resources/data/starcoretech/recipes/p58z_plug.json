@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " R ",
+    " C "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "count": 2,
+    "item": "starcoretech:p58z_plug"
+  }
+}
