@@ -457,5 +457,8 @@
   "block.starcoretech.pa1x_precision_circuit": "Precision Circuit",
   "item.starcoretech.pa1x_precision_circuit": "Precision Circuit",
   "block.starcoretech.pa1x_lens_pack": "Lens Pack",
-  "item.starcoretech.pa1x_lens_pack": "Lens Pack"
+  "item.starcoretech.pa1x_lens_pack": "Lens Pack",
+  "block.starcoretech.plc43_controller": "Contrôleur PLC",
+  "block.starcoretech.plc43_programmer": "Programmateur PLC",
+  "block.starcoretech.plc43_analyzer": "Analyseur logique"
 }

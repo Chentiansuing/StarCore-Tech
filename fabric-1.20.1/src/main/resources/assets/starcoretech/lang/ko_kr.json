@@ -457,5 +457,8 @@
   "block.starcoretech.pa1x_precision_circuit": "Precision Circuit",
   "item.starcoretech.pa1x_precision_circuit": "Precision Circuit",
   "block.starcoretech.pa1x_lens_pack": "Lens Pack",
-  "item.starcoretech.pa1x_lens_pack": "Lens Pack"
+  "item.starcoretech.pa1x_lens_pack": "Lens Pack",
+  "block.starcoretech.plc43_controller": "PLC 컨트롤러",
+  "block.starcoretech.plc43_programmer": "PLC 프로그래머",
+  "block.starcoretech.plc43_analyzer": "로직 분석기"
 }

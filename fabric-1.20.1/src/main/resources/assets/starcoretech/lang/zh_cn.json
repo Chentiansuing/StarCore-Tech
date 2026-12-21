@@ -1717,5 +1717,8 @@
   "block.starcoretech.pa1x_precision_circuit": "精密电路板",
   "item.starcoretech.pa1x_precision_circuit": "精密电路板",
   "block.starcoretech.pa1x_lens_pack": "镜头组",
-  "item.starcoretech.pa1x_lens_pack": "镜头组"
+  "item.starcoretech.pa1x_lens_pack": "镜头组",
+  "block.starcoretech.plc43_controller": "PLC 控制器",
+  "block.starcoretech.plc43_programmer": "PLC 编程器",
+  "block.starcoretech.plc43_analyzer": "逻辑分析仪"
 }

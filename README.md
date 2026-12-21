@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-prealpha1-build11a**（2026-12-20）——新增 8 类科技方块：**传动杆 / 步骤记录器 / 摄像机 / 中级机箱 / 游戏机 / 组装机床 / 组装机器 / 晶体管** + 5 部件（晶体管阵列/光盘/伺服齿轮/精密电路板/镜头组），每个有真实 tick 逻辑。命令 `/prealpha1`。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**最新构建：v1.3-prealpha1-build43a**（2026-12-21）——① 上批 8 类方块全部补成**真功能**（传动杆真链式动力传递/步骤记录器真测玩家移动/摄像机真扫描实体+红石拍照/中级机箱真 27 槽库存/游戏机真投币状态机/组装机床与组装机器真抽材料加工产出/晶体管真读红石放大输出）；② 全新 **PLC 可编程逻辑控制器**——真指令虚拟机（16 寄存器 + LOAD/ADD/MUL/位运算/比较/跳转/红石 IO），`/plc program|regs|run|stop` 写程序，可玩家自定义逻辑；③ 审计加固（空壳 Block 字段检测，杜绝启动崩溃）。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
 **历史原型：v1.3-prototype2**（2026-12-20）——绿石扩展 + 9 类机械真功能化 + 量子计算系统（已修复 conveyor 重复注册崩溃）。
 
@@ -12,11 +12,11 @@
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-prealpha1-build11a`。703 方块/物品 + 865 配方。
+当前源码版本：`1.3-prealpha1-build43a`。709 方块/物品 + 868 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-prealpha1-build11a**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-prealpha1-build11a
+最新构建 **v1.3-prealpha1-build43a**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-prealpha1-build43a
 
 **必需前置 SMTP Server API Addon 1.1-alpha1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha1
 
@@ -24,7 +24,7 @@
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-prealpha1-build11a.jar` |
+| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-prealpha1-build43a.jar` |
 | Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha1.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
@@ -36,7 +36,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-prealpha1-build11a`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-prealpha1-build43a`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 

@@ -221,6 +221,11 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.prealpha1.PreAlpha1BlockEntities.register();
         com.owner.techdemo.prealpha1.PreAlpha1Events.register();
 
+        // 1.3 build43a: PLC 可编程逻辑控制器（真指令虚拟机）
+        com.owner.techdemo.plc.PlcBlocks.register();
+        com.owner.techdemo.plc.PlcBlockEntities.register();
+        com.owner.techdemo.plc.PlcEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
