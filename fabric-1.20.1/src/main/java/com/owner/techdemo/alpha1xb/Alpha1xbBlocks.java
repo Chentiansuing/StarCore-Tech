@@ -59,10 +59,8 @@ public final class Alpha1xbBlocks {
     public static final Block ALUMINUM_FOIL = simple(1F, MapColor.WHITE);
 
     // 其他
-    public static final Block ROADSIGN = simple(2F, MapColor.BLUE);
     public static final Block ECO_FERTILIZER = simple(2F, MapColor.GREEN);
     public static final Block GITHUB_PORTAL = new Block(FabricBlockSettings.create().hardness(6F).luminance(12).mapColor(MapColor.BLACK));
-    public static final Block TOY_NUKE_DISPLAY = simple(4F, MapColor.RED);
 
     private static Block simple(float h, MapColor c) {
         return new Block(FabricBlockSettings.create().hardness(h).resistance(h*2).mapColor(c));
@@ -83,6 +81,7 @@ public final class Alpha1xbBlocks {
         reg("aluminum_ore", ALUMINUM_ORE); reg("aluminum_block", ALUMINUM_BLOCK);
         reg("aluminum_ingot_block", ALUMINUM_INGOT_BLOCK); reg("aluminum_plate", ALUMINUM_PLATE);
         reg("aluminum_foil", ALUMINUM_FOIL);
+        reg("eco_fertilizer", ECO_FERTILIZER); reg("github_portal", GITHUB_PORTAL);
     }
 
     private static void reg(String id, Block b) {

@@ -80,6 +80,34 @@ if no_item_im:
 else:
     print(f"  PASS: {len(item_ids)} item ids all have item models")
 
+# 4) 空壳 Block 字段检测：声明了 public static final Block XXX 却从未注册/被 BE 引用，
+#    会在 Registry 校验时产生 "Some intrusive holders were not registered" 崩溃（1.3-prealpha1 踩过）。
+all_java = glob.glob(f"{src}/**/*.java", recursive=True)
+declared_blocks = {}  # FIELD -> file
+for path in all_java:
+    if not os.path.basename(path).endswith("Blocks.java"):
+        continue
+    text = open(path, encoding="utf-8").read()
+    for m in re.finditer(r'public\s+static\s+final\s+Block\s+(\w+)\s*=', text):
+        declared_blocks[m.group(1)] = os.path.relpath(path, src)
+# 被注册或被 BlockEntityType.Builder 引用的字段
+referenced = set()
+for path in all_java:
+    text = open(path, encoding="utf-8").read()
+    for m in re.finditer(r'(?:reg|register)\s*\([^)]*\b([A-Z][A-Z0-9_]{2,})\b', text):
+        referenced.add(m.group(1))
+    for m in re.finditer(r'Builder\.create\s*\([^;]*?\)', text, re.S):
+        for x in re.findall(r'\b([A-Z][A-Z0-9_]{2,})\b', m.group(0)):
+            referenced.add(x)
+orphan_blocks = {f: loc for f, loc in declared_blocks.items() if f not in referenced}
+if orphan_blocks:
+    print(f"  ORPHAN Block fields (declared but never registered -> startup crash):")
+    for f, loc in sorted(orphan_blocks.items()):
+        print(f"    {loc}: {f}")
+    errors.append(f"{len(orphan_blocks)} orphan Block fields (intrusive holder crash)")
+else:
+    print(f"  PASS: all {len(declared_blocks)} declared Block fields are registered/referenced")
+
 print(f"\n=== RESULT: {'FAIL - ' + str(len(errors)) + ' issue(s)' if errors else 'ALL PASS'} ===")
 for e in errors: print("  -", e)
 sys.exit(1 if errors else 0)

@@ -49,7 +49,6 @@ public final class Alpha1hBlocks {
     public static final Block LOGISTICS_ELEVATOR = simple(6F, MapColor.LIGHT_BLUE);
     public static final Block LOGISTICS_BRIDGE = simple(6F, MapColor.STONE_GRAY);
     public static final Block DISPATCH_TERMINAL = new Block(FabricBlockSettings.create().hardness(4F).luminance(10).mapColor(MapColor.CYAN));
-    public static final Block ROUTE_SIGN = simple(2F, MapColor.YELLOW);
     public static final Block LOADING_DOCK = simple(5F, MapColor.GOLD);
     public static final Block UNLOADING_DOCK = simple(5F, MapColor.LIME);
 
@@ -76,6 +75,7 @@ public final class Alpha1hBlocks {
         reg("cargo_unloader", CARGO_UNLOADER); reg("cargo_router", CARGO_ROUTER);
         reg("logistics_conveyor_adv", LOGISTICS_CONVEYOR_ADV); reg("logistics_merger", LOGISTICS_MERGER);
         reg("logistics_elevator", LOGISTICS_ELEVATOR); reg("logistics_bridge", LOGISTICS_BRIDGE);
+        reg("dispatch_terminal", DISPATCH_TERMINAL);
         reg("loading_dock", LOADING_DOCK); reg("unloading_dock", UNLOADING_DOCK);
         reg("minecart_chest_adv", MINECART_CHEST_ADV); reg("minecart_tank", MINECART_TANK);
         reg("minecart_hopper", MINECART_HOPPER);
