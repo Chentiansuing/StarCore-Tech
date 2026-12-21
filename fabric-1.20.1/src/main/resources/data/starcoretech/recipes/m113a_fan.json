@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "OMO",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:m113a_fan",
+    "count": 1
+  }
+}

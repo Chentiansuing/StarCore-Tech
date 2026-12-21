@@ -1,5 +1,6 @@
 package com.owner.techdemo.mains58z;
 
+import com.owner.techdemo.mains113a.Mains113aBlocks;
 import com.owner.techdemo.mains58z.entity.BatteryBlockEntity;
 import com.owner.techdemo.mains58z.entity.BreakerBlockEntity;
 import com.owner.techdemo.mains58z.entity.DistBoxBlockEntity;
@@ -64,6 +65,8 @@ public final class MainsGrid {
         /** 每节点电流：正 = 该电源输出，负 = 该负载吸取（A） */
         public final Map<BlockPos, Double> flows = new HashMap<>();
         public final List<BlockPos> breakers = new ArrayList<>();
+        /** 113a 起：扩展保护器件（熔断器盒等，实现 MainsDevice#mainsProtectionRating） */
+        public final List<BlockPos> protections = new ArrayList<>();
         public int sourceCount;
         public int loadCount;
         public int socketCount;
@@ -119,6 +122,8 @@ public final class MainsGrid {
                 BlockEntity be = world.getBlockEntity(p);
                 if (!(be instanceof BreakerBlockEntity br) || !br.isConducting()) continue;
             }
+            // 113a：扩展开关器件（接触器断开 / 熔断器盒熔断）同样视为断路点
+            if (world.getBlockEntity(p) instanceof MainsDevice md && !md.mainsConducts(world, p)) continue;
             g.nodes.add(p.toImmutable());
             for (Direction d : Direction.values()) {
                 BlockPos n = p.offset(d);
@@ -169,6 +174,11 @@ public final class MainsGrid {
                 demands.put(p, 0.05);
             } else if (be instanceof TransformerBlockEntity || be instanceof StabilizerBlockEntity) {
                 demands.put(p, 0.05);
+            } else if (be instanceof MainsDevice dev) {
+                // 113a 扩展设备：负载 / 保护器件
+                double d = dev.mainsDemand(world, p);
+                if (d > 0.0) demands.put(p, d);
+                if (dev.mainsProtectionRating() > 0.0) g.protections.add(p.toImmutable());
             }
             // 电表：串联计量，自身不耗电；电线 / 断路器：无负载
         }
@@ -199,17 +209,41 @@ public final class MainsGrid {
             return g;
         }
 
-        // ③ 过流保护：总负载电流超过断路器 16A 额定 → 跳闸断电
+        // ③ 过流保护：断路器（16A 自动跳闸）与扩展保护器件（熔断器盒 25A 等）中，
+        //    选额定最低且已被超过的那一个动作（113a：多级保护）
+        double tripRating = Double.MAX_VALUE;
+        BlockPos tripPos = null;
+        boolean tripIsBreaker = false;
         if (demand > BREAKER_RATING_A + EPS) {
             for (BlockPos bp : g.breakers) {
                 if (world.getBlockEntity(bp) instanceof BreakerBlockEntity br && br.isConducting()) {
-                    br.trip();
-                    g.shorted = true;
-                    g.trippedBreaker = bp;
-                    for (BlockPos p : g.nodes) g.voltages.put(p, 0.0);
-                    return g;
+                    tripRating = BREAKER_RATING_A;
+                    tripPos = bp;
+                    tripIsBreaker = true;
+                    break;
                 }
             }
+        }
+        for (BlockPos bp : g.protections) {
+            if (!(world.getBlockEntity(bp) instanceof MainsDevice md)) continue;
+            double r = md.mainsProtectionRating();
+            if (r <= 0.0 || !md.mainsConducts(world, bp)) continue;
+            if (demand > r + EPS && r < tripRating) {
+                tripRating = r;
+                tripPos = bp;
+                tripIsBreaker = false;
+            }
+        }
+        if (tripPos != null) {
+            if (tripIsBreaker) {
+                if (world.getBlockEntity(tripPos) instanceof BreakerBlockEntity br) br.trip();
+            } else if (world.getBlockEntity(tripPos) instanceof MainsDevice md) {
+                md.mainsTrip(world, tripPos);
+            }
+            g.shorted = true;
+            g.trippedBreaker = tripPos;
+            for (BlockPos p : g.nodes) g.voltages.put(p, 0.0);
+            return g;
         }
 
         // ④ 电压分布：多源最大电压松弛
@@ -225,10 +259,18 @@ public final class MainsGrid {
             for (Direction d : Direction.values()) {
                 BlockPos n = cur.pos.offset(d);
                 if (!g.nodes.contains(n)) continue;
-                double v = cur.v * CABLE_DROP;
                 Block nb = world.getBlockState(n).getBlock();
+                // 113a：按导线等级取每格线损 —— 高压输电线 0.02%/格，母线槽 0 损耗，其余 0.1%/格
+                double stepLoss = CABLE_DROP;
+                if (nb == Mains113aBlocks.HV_CABLE) stepLoss = 0.9998;
+                else if (nb == Mains113aBlocks.BUSBAR) stepLoss = 1.0;
+                double v = cur.v * stepLoss;
                 if (nb == MainsBlocks.TRANSFORMER) v *= TRANSFORMER_RATIO;
                 else if (nb == MainsBlocks.STABILIZER && v >= 180.0) v = NOMINAL_V;
+                else if (nb == Mains113aBlocks.VARIAC && world.getBlockEntity(n) instanceof MainsDevice vd) {
+                    // 自耦调压器：按抽头比例调压（100%..50%）
+                    v *= vd.mainsVoltageRatio();
+                }
                 Double own = emf.get(n);
                 if (own != null && own > v) v = own;
                 if (v > best.getOrDefault(n, 0.0) + EPS) {

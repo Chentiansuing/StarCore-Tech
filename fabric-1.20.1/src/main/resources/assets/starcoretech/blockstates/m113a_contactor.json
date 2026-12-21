@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "closed=false": {
+      "model": "starcoretech:block/m113a_contactor"
+    },
+    "closed=true": {
+      "model": "starcoretech:block/m113a_contactor"
+    }
+  }
+}

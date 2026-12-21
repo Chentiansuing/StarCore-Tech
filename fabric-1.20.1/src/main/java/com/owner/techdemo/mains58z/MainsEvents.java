@@ -42,6 +42,8 @@ public final class MainsEvents {
             BlockPos pos = hit.getBlockPos();
             BlockState state = world.getBlockState(pos);
             if (!MainsBlocks.isMains(state.getBlock())) return ActionResult.PASS;
+            // 113a 起的市电二期设备由 Mains113aEvents 处理，这里放行
+            if (com.owner.techdemo.mains113a.Mains113aBlocks.isMains(state.getBlock())) return ActionResult.PASS;
             BlockEntity be = world.getBlockEntity(pos);
             ItemStack stack = player.getStackInHand(hand);
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/m113a_heating_wire"
+  }
+}

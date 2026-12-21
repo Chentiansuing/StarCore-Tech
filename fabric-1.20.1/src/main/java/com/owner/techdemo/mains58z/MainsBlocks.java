@@ -74,11 +74,12 @@ public final class MainsBlocks {
         Registry.register(Registries.ITEM, TechDemo.id(id), new BlockItem(block, new Item.Settings()));
     }
 
-    /** 是否属于市电导体（求解器 BFS 只沿这些方块扩散） */
+    /** 是否属于市电导体（求解器 BFS 只沿这些方块扩散；113a 起含市电二期设备） */
     public static boolean isMains(Block b) {
         return b == GENERATOR || b == SOCKET || b == PLUG || b == CABLE || b == METER || b == BREAKER
                 || b == DISTBOX || b == TRANSFORMER || b == STABILIZER || b == INVERTER
-                || b == BATTERY || b == LAMP || b == HEATER;
+                || b == BATTERY || b == LAMP || b == HEATER
+                || com.owner.techdemo.mains113a.Mains113aBlocks.isMains(b);
     }
 
     /** 交流发电机 */

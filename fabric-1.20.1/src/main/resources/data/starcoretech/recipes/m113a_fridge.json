@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IOI",
+    "OBO",
+    "IOI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "B": {
+      "item": "starcoretech:p58z_battery"
+    }
+  },
+  "result": {
+    "item": "starcoretech:m113a_fridge",
+    "count": 1
+  }
+}

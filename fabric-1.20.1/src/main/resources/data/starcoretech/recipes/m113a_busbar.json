@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "CCC",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "starcoretech:m113a_insulator"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:m113a_busbar",
+    "count": 4
+  }
+}
