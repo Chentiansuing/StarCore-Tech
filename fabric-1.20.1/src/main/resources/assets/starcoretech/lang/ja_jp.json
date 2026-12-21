@@ -460,5 +460,12 @@
   "item.starcoretech.pa1x_lens_pack": "Lens Pack",
   "block.starcoretech.plc43_controller": "PLCコントローラー",
   "block.starcoretech.plc43_programmer": "PLCプログラマー",
-  "block.starcoretech.plc43_analyzer": "ロジックアナライザー"
+  "block.starcoretech.plc43_analyzer": "ロジックアナライザー",
+  "block.starcoretech.comp101_core": "コンピュータ",
+  "block.starcoretech.comp101_adv_case": "アドバンスケース",
+  "block.starcoretech.comp101_cpu": "CPU",
+  "block.starcoretech.comp101_ram": "RAMモジュール",
+  "block.starcoretech.comp101_disk": "ハードディスク",
+  "block.starcoretech.comp101_motherboard": "マザーボード",
+  "block.starcoretech.comp101_power": "電源"
 }

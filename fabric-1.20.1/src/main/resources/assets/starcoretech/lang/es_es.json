@@ -460,5 +460,12 @@
   "item.starcoretech.pa1x_lens_pack": "Lens Pack",
   "block.starcoretech.plc43_controller": "Controlador PLC",
   "block.starcoretech.plc43_programmer": "Programador PLC",
-  "block.starcoretech.plc43_analyzer": "Analizador lógico"
+  "block.starcoretech.plc43_analyzer": "Analizador lógico",
+  "block.starcoretech.comp101_core": "Núcleo de ordenador",
+  "block.starcoretech.comp101_adv_case": "Caja avanzada",
+  "block.starcoretech.comp101_cpu": "CPU",
+  "block.starcoretech.comp101_ram": "Módulo RAM",
+  "block.starcoretech.comp101_disk": "Disco duro",
+  "block.starcoretech.comp101_motherboard": "Placa base",
+  "block.starcoretech.comp101_power": "Fuente de alimentación"
 }

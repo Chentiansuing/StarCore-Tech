@@ -57,6 +57,11 @@ public class TechDemoClient implements ClientModInitializer {
                 com.owner.techdemo.loginet.LogiNetIds.TERMINAL_SCREEN_HANDLER,
                 com.owner.techdemo.loginet.gui.TerminalScreen::new);
 
+        // 1.3 build101b: 全面电脑系统 GUI
+        net.fabricmc.fabric.api.client.screenhandler.v1.ScreenRegistry.register(
+                com.owner.techdemo.computer.ComputerIds.CORE_SCREEN_HANDLER,
+                com.owner.techdemo.computer.gui.ComputerScreen::new);
+
         // 1.2.1 prerelease 1: 统一可视化粒子引擎 —— 把原先 6 个各自盲扫
         // 玩家周围立方体的粒子类（动态机械/蒸汽/高速马达/监控/物流/无线能量）
         // 合并为单次扫描，坐标 Mutable 复用，消除每秒数十万次临时对象分配。

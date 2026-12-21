@@ -460,5 +460,12 @@
   "item.starcoretech.pa1x_lens_pack": "Lens Pack",
   "block.starcoretech.plc43_controller": "PLC-контроллер",
   "block.starcoretech.plc43_programmer": "PLC-программатор",
-  "block.starcoretech.plc43_analyzer": "Логический анализатор"
+  "block.starcoretech.plc43_analyzer": "Логический анализатор",
+  "block.starcoretech.comp101_core": "Компьютер",
+  "block.starcoretech.comp101_adv_case": "Продвинутый корпус",
+  "block.starcoretech.comp101_cpu": "Процессор CPU",
+  "block.starcoretech.comp101_ram": "Модуль RAM",
+  "block.starcoretech.comp101_disk": "Жёсткий диск",
+  "block.starcoretech.comp101_motherboard": "Материнская плата",
+  "block.starcoretech.comp101_power": "Блок питания"
 }
