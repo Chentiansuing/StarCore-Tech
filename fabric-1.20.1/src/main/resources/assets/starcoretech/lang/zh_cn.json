@@ -1720,5 +1720,12 @@
   "item.starcoretech.pa1x_lens_pack": "镜头组",
   "block.starcoretech.plc43_controller": "PLC 控制器",
   "block.starcoretech.plc43_programmer": "PLC 编程器",
-  "block.starcoretech.plc43_analyzer": "逻辑分析仪"
+  "block.starcoretech.plc43_analyzer": "逻辑分析仪",
+  "block.starcoretech.comp101_core": "计算机主机",
+  "block.starcoretech.comp101_adv_case": "高级机箱",
+  "block.starcoretech.comp101_cpu": "处理器 CPU",
+  "block.starcoretech.comp101_ram": "内存条",
+  "block.starcoretech.comp101_disk": "硬盘",
+  "block.starcoretech.comp101_motherboard": "主板",
+  "block.starcoretech.comp101_power": "电源"
 }

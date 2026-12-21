@@ -460,5 +460,12 @@
   "item.starcoretech.pa1x_lens_pack": "Lens Pack",
   "block.starcoretech.plc43_controller": "PLC 컨트롤러",
   "block.starcoretech.plc43_programmer": "PLC 프로그래머",
-  "block.starcoretech.plc43_analyzer": "로직 분석기"
+  "block.starcoretech.plc43_analyzer": "로직 분석기",
+  "block.starcoretech.comp101_core": "컴퓨터 코어",
+  "block.starcoretech.comp101_adv_case": "고급 케이스",
+  "block.starcoretech.comp101_cpu": "CPU",
+  "block.starcoretech.comp101_ram": "RAM 모듈",
+  "block.starcoretech.comp101_disk": "하드 디스크",
+  "block.starcoretech.comp101_motherboard": "메인보드",
+  "block.starcoretech.comp101_power": "전원 공급 장치"
 }

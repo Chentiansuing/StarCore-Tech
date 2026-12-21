@@ -226,6 +226,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.plc.PlcBlockEntities.register();
         com.owner.techdemo.plc.PlcEvents.register();
 
+        // 1.3 build101b: 全面电脑系统（高级机箱 + 多方块计算机 + OS + 集群）
+        com.owner.techdemo.computer.ComputerBlocks.register();
+        com.owner.techdemo.computer.ComputerBlockEntities.register();
+        com.owner.techdemo.computer.ComputerIds.register();
+        com.owner.techdemo.computer.ComputerEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
