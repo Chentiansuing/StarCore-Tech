@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "closed=false,tripped=false": {
+      "model": "starcoretech:block/p58z_breaker"
+    },
+    "closed=false,tripped=true": {
+      "model": "starcoretech:block/p58z_breaker"
+    },
+    "closed=true,tripped=false": {
+      "model": "starcoretech:block/p58z_breaker"
+    },
+    "closed=true,tripped=true": {
+      "model": "starcoretech:block/p58z_breaker"
+    }
+  }
+}

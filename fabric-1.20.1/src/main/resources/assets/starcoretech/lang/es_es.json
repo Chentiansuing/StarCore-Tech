@@ -467,5 +467,21 @@
   "block.starcoretech.comp101_ram": "Módulo RAM",
   "block.starcoretech.comp101_disk": "Disco duro",
   "block.starcoretech.comp101_motherboard": "Placa base",
-  "block.starcoretech.comp101_power": "Fuente de alimentación"
+  "block.starcoretech.comp101_power": "Fuente de alimentación",
+  "block.starcoretech.p58z_generator": "Generador de CA",
+  "block.starcoretech.p58z_socket": "Enchufe de pared",
+  "block.starcoretech.p58z_plug": "Clavija",
+  "block.starcoretech.p58z_cable": "Cable eléctrico",
+  "block.starcoretech.p58z_meter": "Medidor de electricidad",
+  "block.starcoretech.p58z_breaker": "Disyuntor",
+  "block.starcoretech.p58z_distbox": "Caja de distribución",
+  "block.starcoretech.p58z_transformer": "Transformador",
+  "block.starcoretech.p58z_stabilizer": "Estabilizador de voltaje",
+  "block.starcoretech.p58z_inverter": "Inversor",
+  "block.starcoretech.p58z_battery": "Batería de almacenamiento",
+  "block.starcoretech.p58z_lamp": "Lámpara eléctrica",
+  "block.starcoretech.p58z_heater": "Calentador eléctrico",
+  "item.starcoretech.p58z_coil": "Bobina de cobre",
+  "item.starcoretech.p58z_fuse": "Fusible",
+  "item.starcoretech.p58z_bulb": "Bombilla"
 }

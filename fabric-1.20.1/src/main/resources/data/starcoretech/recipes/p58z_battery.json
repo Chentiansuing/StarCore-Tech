@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "RPR",
+    "OOO"
+  ],
+  "key": {
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "P": {
+      "item": "minecraft:redstone_block"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "starcoretech:p58z_battery"
+  }
+}

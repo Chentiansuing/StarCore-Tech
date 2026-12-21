@@ -7,7 +7,7 @@ import net.minecraft.registry.Registry;
 
 /** build110a 物品 - 游戏内虚构道具 */
 public final class Alpha1xbItems {
-    public static final Item TOY_NUKE = new Item(new Item.Settings().maxCount(16));          // 玩具核弹（装饰）
+    // 玩具核弹已于 1.3 Prototype 1 清理（不符主题），字段同步移除，避免未注册 intrusive holder 启动崩溃
     public static final Item PRINTED_DOCUMENT = new Item(new Item.Settings().maxCount(64));   // 打印文件
     public static final Item ALUMINUM_INGOT = new Item(new Item.Settings().maxCount(64));     // 铝锭
     public static final Item ECO_FERTILIZER_ITEM = new Item(new Item.Settings().maxCount(64));// 生态肥料

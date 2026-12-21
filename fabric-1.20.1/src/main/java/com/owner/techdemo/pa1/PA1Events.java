@@ -31,13 +31,6 @@ public final class PA1Events {
                 return TypedActionResult.pass(stack);
             }
 
-            // 自行车：右击获得 30 秒速度 III（模拟骑行加速）
-            if (stack.isOf(PA1Items.BICYCLE)) {
-                player.addStatusEffect(new StatusEffectInstance(StatusEffects.SPEED, 600, 2));
-                player.sendMessage(Text.literal("§a[自行车] 冲刺加速！"), false);
-                return TypedActionResult.success(stack);
-            }
-
             // 便携传送器：右击传送到当前维度的最高安全位置（向上寻找）
             if (stack.isOf(PA1Items.PORTABLE_TELEPORTER)) {
                 int targetY = findSurfaceY(world, (int) player.getX(), (int) player.getZ());

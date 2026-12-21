@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "plugged=false": {
+      "model": "starcoretech:block/p58z_plug"
+    },
+    "plugged=true": {
+      "model": "starcoretech:block/p58z_plug"
+    }
+  }
+}

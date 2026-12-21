@@ -10,10 +10,7 @@ import net.minecraft.registry.Registry;
 /** Alpha 1 物品 - 唱片、齿轮物品等 */
 public final class Alpha1Items {
 
-    // 唱片（用 vanilla MusicDisc 基类需 SoundEvent，这里用普通 Item + 右击播放提示）
-    public static final Item DISC_STAR = new Item(new Item.Settings().maxCount(1));
-    public static final Item DISC_NOTE = new Item(new Item.Settings().maxCount(1));
-    public static final Item DISC_SUN = new Item(new Item.Settings().maxCount(1));
+    // 唱片已于 1.3 Prototype 1 清理（不符主题），字段同步移除，避免未注册 intrusive holder 启动崩溃
     public static final Item GEAR_ITEM = new Item(new Item.Settings().maxCount(64));
     public static final Item CABLE_ITEM = new Item(new Item.Settings().maxCount(64));
 

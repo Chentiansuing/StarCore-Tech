@@ -14,7 +14,7 @@
     }
   },
   "result": {
-    "id": "starcoretech:comp101_power",
-    "count": 1
+    "count": 1,
+    "item": "starcoretech:comp101_power"
   }
 }

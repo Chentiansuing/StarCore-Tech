@@ -1727,5 +1727,21 @@
   "block.starcoretech.comp101_ram": "内存条",
   "block.starcoretech.comp101_disk": "硬盘",
   "block.starcoretech.comp101_motherboard": "主板",
-  "block.starcoretech.comp101_power": "电源"
+  "block.starcoretech.comp101_power": "电源",
+  "block.starcoretech.p58z_generator": "交流发电机",
+  "block.starcoretech.p58z_socket": "插座",
+  "block.starcoretech.p58z_plug": "插头",
+  "block.starcoretech.p58z_cable": "电线",
+  "block.starcoretech.p58z_meter": "电表",
+  "block.starcoretech.p58z_breaker": "断路器",
+  "block.starcoretech.p58z_distbox": "配电箱",
+  "block.starcoretech.p58z_transformer": "变压器",
+  "block.starcoretech.p58z_stabilizer": "稳压器",
+  "block.starcoretech.p58z_inverter": "逆变器",
+  "block.starcoretech.p58z_battery": "蓄电池",
+  "block.starcoretech.p58z_lamp": "电灯",
+  "block.starcoretech.p58z_heater": "电暖器",
+  "item.starcoretech.p58z_coil": "铜线圈",
+  "item.starcoretech.p58z_fuse": "保险丝",
+  "item.starcoretech.p58z_bulb": "灯泡"
 }

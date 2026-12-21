@@ -1727,5 +1727,21 @@
   "block.starcoretech.comp101_ram": "RAM Module",
   "block.starcoretech.comp101_disk": "Hard Disk",
   "block.starcoretech.comp101_motherboard": "Motherboard",
-  "block.starcoretech.comp101_power": "Power Supply"
+  "block.starcoretech.comp101_power": "Power Supply",
+  "block.starcoretech.p58z_generator": "AC Generator",
+  "block.starcoretech.p58z_socket": "Wall Socket",
+  "block.starcoretech.p58z_plug": "Plug",
+  "block.starcoretech.p58z_cable": "Power Cable",
+  "block.starcoretech.p58z_meter": "Electricity Meter",
+  "block.starcoretech.p58z_breaker": "Circuit Breaker",
+  "block.starcoretech.p58z_distbox": "Distribution Box",
+  "block.starcoretech.p58z_transformer": "Transformer",
+  "block.starcoretech.p58z_stabilizer": "Voltage Stabilizer",
+  "block.starcoretech.p58z_inverter": "Inverter",
+  "block.starcoretech.p58z_battery": "Storage Battery",
+  "block.starcoretech.p58z_lamp": "Electric Lamp",
+  "block.starcoretech.p58z_heater": "Electric Heater",
+  "item.starcoretech.p58z_coil": "Copper Coil",
+  "item.starcoretech.p58z_fuse": "Fuse",
+  "item.starcoretech.p58z_bulb": "Light Bulb"
 }

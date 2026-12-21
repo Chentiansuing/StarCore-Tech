@@ -17,7 +17,7 @@
     }
   },
   "result": {
-    "id": "starcoretech:comp101_core",
-    "count": 1
+    "count": 1,
+    "item": "starcoretech:comp101_core"
   }
 }

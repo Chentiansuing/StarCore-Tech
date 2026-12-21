@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "IRI",
+    "OOO"
+  ],
+  "key": {
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "starcoretech:p58z_generator"
+  }
+}

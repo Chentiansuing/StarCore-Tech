@@ -84,7 +84,7 @@ for i, (bid, zh, en, rgb) in enumerate(BLOCKS):
     else:
         patt = [" I ", "ISI", " I "]; key = {"I": IRON, "S": SILICON}
     json.dump({"type": "minecraft:crafting_shaped", "pattern": patt, "key": key,
-               "result": {"id": f"starcoretech:{bid}", "count": 1}}, open(f"{data}/{bid}.json", "w"), indent=2)
+               "result": {"item": f"starcoretech:{bid}", "count": 1}}, open(f"{data}/{bid}.json", "w"), indent=2)
     print("generated", bid)
 
 for lang, names in LANGS.items():

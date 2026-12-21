@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "FOF",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "starcoretech:p58z_fuse"
+    },
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "starcoretech:p58z_distbox"
+  }
+}

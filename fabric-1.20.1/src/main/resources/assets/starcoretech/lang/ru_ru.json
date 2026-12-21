@@ -467,5 +467,21 @@
   "block.starcoretech.comp101_ram": "Модуль RAM",
   "block.starcoretech.comp101_disk": "Жёсткий диск",
   "block.starcoretech.comp101_motherboard": "Материнская плата",
-  "block.starcoretech.comp101_power": "Блок питания"
+  "block.starcoretech.comp101_power": "Блок питания",
+  "block.starcoretech.p58z_generator": "Генератор переменного тока",
+  "block.starcoretech.p58z_socket": "Розетка",
+  "block.starcoretech.p58z_plug": "Вилка",
+  "block.starcoretech.p58z_cable": "Силовой кабель",
+  "block.starcoretech.p58z_meter": "Электросчётчик",
+  "block.starcoretech.p58z_breaker": "Автоматический выключатель",
+  "block.starcoretech.p58z_distbox": "Распределительный щит",
+  "block.starcoretech.p58z_transformer": "Трансформатор",
+  "block.starcoretech.p58z_stabilizer": "Стабилизатор напряжения",
+  "block.starcoretech.p58z_inverter": "Инвертор",
+  "block.starcoretech.p58z_battery": "Аккумулятор",
+  "block.starcoretech.p58z_lamp": "Электролампа",
+  "block.starcoretech.p58z_heater": "Электрообогреватель",
+  "item.starcoretech.p58z_coil": "Медная катушка",
+  "item.starcoretech.p58z_fuse": "Предохранитель",
+  "item.starcoretech.p58z_bulb": "Лампочка"
 }
