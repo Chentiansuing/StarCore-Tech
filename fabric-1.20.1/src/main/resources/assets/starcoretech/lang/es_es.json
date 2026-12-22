@@ -510,5 +510,21 @@
   "block.starcoretech.e177a_price_board": "Tablero de precios",
   "block.starcoretech.e177a_payroll": "Terminal de nóminas",
   "block.starcoretech.e177a_auction": "Casa de subastas",
-  "block.starcoretech.e177a_mint": "Casa de moneda"
+  "block.starcoretech.e177a_mint": "Casa de moneda",
+  "block.starcoretech.f220b_pipe": "Tubería de fluido",
+  "block.starcoretech.f220b_tank": "Depósito",
+  "block.starcoretech.f220b_valve": "Válvula",
+  "block.starcoretech.f220b_pump": "Bomba eléctrica",
+  "block.starcoretech.f220b_gauge": "Manómetro",
+  "block.starcoretech.f220b_filter": "Filtro de fluido",
+  "block.starcoretech.f220b_boiler": "Caldera de vapor",
+  "block.starcoretech.f220b_turbine": "Turbina de vapor",
+  "block.starcoretech.f220b_condenser": "Condensador",
+  "block.starcoretech.f220b_mixer": "Mezclador electrolítico",
+  "block.starcoretech.f220b_cooler": "Torre de refrigeración",
+  "block.starcoretech.f220b_dispenser": "Dispensador",
+  "item.starcoretech.f220b_seal": "Junta",
+  "item.starcoretech.f220b_impeller": "Rodete",
+  "item.starcoretech.f220b_heat_core": "Núcleo térmico",
+  "item.starcoretech.f220b_gauge_glass": "Cristal de manómetro"
 }

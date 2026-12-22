@@ -1770,5 +1770,21 @@
   "block.starcoretech.e177a_price_board": "行情板",
   "block.starcoretech.e177a_payroll": "工资终端",
   "block.starcoretech.e177a_auction": "拍卖行",
-  "block.starcoretech.e177a_mint": "铸币机"
+  "block.starcoretech.e177a_mint": "铸币机",
+  "block.starcoretech.f220b_pipe": "流体管道",
+  "block.starcoretech.f220b_tank": "储液罐",
+  "block.starcoretech.f220b_valve": "阀门",
+  "block.starcoretech.f220b_pump": "电动泵",
+  "block.starcoretech.f220b_gauge": "压力表",
+  "block.starcoretech.f220b_filter": "流体过滤器",
+  "block.starcoretech.f220b_boiler": "蒸汽锅炉",
+  "block.starcoretech.f220b_turbine": "蒸汽轮机",
+  "block.starcoretech.f220b_condenser": "冷凝器",
+  "block.starcoretech.f220b_mixer": "电解混合器",
+  "block.starcoretech.f220b_cooler": "冷却塔",
+  "block.starcoretech.f220b_dispenser": "灌装机",
+  "item.starcoretech.f220b_seal": "密封件",
+  "item.starcoretech.f220b_impeller": "叶轮",
+  "item.starcoretech.f220b_heat_core": "换热芯",
+  "item.starcoretech.f220b_gauge_glass": "表盘玻璃"
 }

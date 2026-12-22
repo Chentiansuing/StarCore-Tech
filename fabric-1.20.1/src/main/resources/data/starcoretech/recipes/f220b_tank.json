@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "SIS",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_tank",
+    "count": 1
+  }
+}

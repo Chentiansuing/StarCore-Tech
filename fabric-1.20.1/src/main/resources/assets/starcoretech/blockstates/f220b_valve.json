@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "starcoretech:block/f220b_valve"
+    },
+    "open=true": {
+      "model": "starcoretech:block/f220b_valve"
+    }
+  }
+}

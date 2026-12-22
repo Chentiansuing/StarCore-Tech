@@ -510,5 +510,21 @@
   "block.starcoretech.e177a_price_board": "相場板",
   "block.starcoretech.e177a_payroll": "給与端末",
   "block.starcoretech.e177a_auction": "オークションハウス",
-  "block.starcoretech.e177a_mint": "造幣局"
+  "block.starcoretech.e177a_mint": "造幣局",
+  "block.starcoretech.f220b_pipe": "流体パイプ",
+  "block.starcoretech.f220b_tank": "貯液タンク",
+  "block.starcoretech.f220b_valve": "バルブ",
+  "block.starcoretech.f220b_pump": "電動ポンプ",
+  "block.starcoretech.f220b_gauge": "圧力計",
+  "block.starcoretech.f220b_filter": "流体フィルター",
+  "block.starcoretech.f220b_boiler": "蒸気ボイラー",
+  "block.starcoretech.f220b_turbine": "蒸気タービン",
+  "block.starcoretech.f220b_condenser": "復水器",
+  "block.starcoretech.f220b_mixer": "電解ミキサー",
+  "block.starcoretech.f220b_cooler": "冷却塔",
+  "block.starcoretech.f220b_dispenser": "充填機",
+  "item.starcoretech.f220b_seal": "シール",
+  "item.starcoretech.f220b_impeller": "インペラ",
+  "item.starcoretech.f220b_heat_core": "熱交換コア",
+  "item.starcoretech.f220b_gauge_glass": "計器ガラス"
 }

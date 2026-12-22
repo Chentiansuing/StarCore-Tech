@@ -510,5 +510,21 @@
   "block.starcoretech.e177a_price_board": "Tableau des cours",
   "block.starcoretech.e177a_payroll": "Terminal de paie",
   "block.starcoretech.e177a_auction": "Maison de ventes",
-  "block.starcoretech.e177a_mint": "Hôtel des monnaies"
+  "block.starcoretech.e177a_mint": "Hôtel des monnaies",
+  "block.starcoretech.f220b_pipe": "Tuyau de fluide",
+  "block.starcoretech.f220b_tank": "Réservoir",
+  "block.starcoretech.f220b_valve": "Vanne",
+  "block.starcoretech.f220b_pump": "Pompe électrique",
+  "block.starcoretech.f220b_gauge": "Manomètre",
+  "block.starcoretech.f220b_filter": "Filtre à fluide",
+  "block.starcoretech.f220b_boiler": "Chaudière à vapeur",
+  "block.starcoretech.f220b_turbine": "Turbine à vapeur",
+  "block.starcoretech.f220b_condenser": "Condenseur",
+  "block.starcoretech.f220b_mixer": "Mélangeur électrolytique",
+  "block.starcoretech.f220b_cooler": "Tour de refroidissement",
+  "block.starcoretech.f220b_dispenser": "Distributeur",
+  "item.starcoretech.f220b_seal": "Joint",
+  "item.starcoretech.f220b_impeller": "Rotor",
+  "item.starcoretech.f220b_heat_core": "Noyau d'échange",
+  "item.starcoretech.f220b_gauge_glass": "Verre de jauge"
 }

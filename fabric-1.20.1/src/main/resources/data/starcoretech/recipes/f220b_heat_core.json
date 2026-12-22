@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "CFC",
+    "OOO"
+  ],
+  "key": {
+    "O": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "starcoretech:p58z_fuse"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_heat_core",
+    "count": 1
+  }
+}

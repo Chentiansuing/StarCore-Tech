@@ -29,4 +29,10 @@ public interface MainsDevice {
 
     /** 调压比：电压穿过本设备时乘以该系数（默认 1.0）。 */
     default double mainsVoltageRatio() { return 1.0; }
+
+    /** 1.3 Alpha Milestone 2：作为市电电源时的电动势（V）；<=1 表示不是电源。 */
+    default double mainsSourceEmf(World world, BlockPos pos) { return 0.0; }
+
+    /** 1.3 Alpha Milestone 2：作为市电电源时的额定电流（A）。 */
+    default double mainsSourceAmps(World world, BlockPos pos) { return 0.0; }
 }

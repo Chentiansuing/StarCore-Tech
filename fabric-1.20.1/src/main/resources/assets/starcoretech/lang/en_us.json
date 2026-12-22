@@ -1770,5 +1770,21 @@
   "block.starcoretech.e177a_price_board": "Price Board",
   "block.starcoretech.e177a_payroll": "Payroll Terminal",
   "block.starcoretech.e177a_auction": "Auction House",
-  "block.starcoretech.e177a_mint": "Mint"
+  "block.starcoretech.e177a_mint": "Mint",
+  "block.starcoretech.f220b_pipe": "Fluid Pipe",
+  "block.starcoretech.f220b_tank": "Fluid Tank",
+  "block.starcoretech.f220b_valve": "Valve",
+  "block.starcoretech.f220b_pump": "Electric Pump",
+  "block.starcoretech.f220b_gauge": "Pressure Gauge",
+  "block.starcoretech.f220b_filter": "Fluid Filter",
+  "block.starcoretech.f220b_boiler": "Steam Boiler",
+  "block.starcoretech.f220b_turbine": "Steam Turbine",
+  "block.starcoretech.f220b_condenser": "Condenser",
+  "block.starcoretech.f220b_mixer": "Electrolytic Mixer",
+  "block.starcoretech.f220b_cooler": "Cooling Tower",
+  "block.starcoretech.f220b_dispenser": "Fluid Dispenser",
+  "item.starcoretech.f220b_seal": "Seal",
+  "item.starcoretech.f220b_impeller": "Impeller",
+  "item.starcoretech.f220b_heat_core": "Heat Exchanger Core",
+  "item.starcoretech.f220b_gauge_glass": "Gauge Glass"
 }

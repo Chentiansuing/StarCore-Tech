@@ -2,11 +2,13 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-alpha-m1-interim-alpha2-build177a**（2026-12-22）——**经济学**：10 种经济终端（**银行终端 / 交易所终端 / 自动贩卖机 / 信贷终端 / 税务终端 / 金库 / 行情板 / 工资终端 / 拍卖行 / 铸币机**）+ 世界级持久化账本 `EconLedger`（账户余额/债务/国库/动态市场）；9 种商品买卖冲击价格、按日均值回归、1% 交易税、每日 5% 贷款利息、信用分与额度、国库分红、自动工资、NBT 拍卖挂单、`/econ balance|pay|price|select|rank|treasury`。751 方块/912 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**最新构建：v1.3-alpha-m2-interim-alpha2-220b**（2026-12-23）——**流体与蒸汽系统（Alpha Milestone 2）**：12 方块（**流体管道 / 储液罐 / 阀门 / 电动泵 / 压力表 / 流体过滤器 / 蒸汽锅炉 / 蒸汽轮机 / 冷凝器 / 电解混合器 / 冷却塔 / 灌装机**）+ 4 部件；`FluidGrid` 按面求解流体连通/压力/物料守恒，水→蒸汽→轮机发电 220V·8A→冷凝回水闭环，红石粉制电解液、冰块制冷却液，`/fluid status`。763 方块/928 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
-**上一构建：v1.3-alpha-m1-interim-alpha2-build113a**（2026-12-22）——**市电二期**：12 种新方块（**高压输电线 / 母线槽 / 交流接触器 / 熔断器盒 / 自耦调压器 / 电炉 / 电风扇 / 电冰箱 / 电水泵 / 电焊机 / 粉碎机 / 声光报警器**）+ 5 部件（高压绝缘子/铜排/电动机/电热丝/熔断片）；分级线损（高压线 0.02%/格、母线槽 0）、多级过流保护（16A 断路器 / 25A 熔断器盒）、调压器 6 档调压、电炉 10A 自动熔炼、粉碎机 7A、电焊机 9A 修工具、电风扇吹实体、电冰箱冻水、电水泵灌溉、声光报警器红石 15 + 鸣响。741 方块/902 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**上一构建：v1.3-alpha-m1-interim-alpha2-build177a**（2026-12-22）——**经济学**：10 种经济终端（**银行终端 / 交易所终端 / 自动贩卖机 / 信贷终端 / 税务终端 / 金库 / 行情板 / 工资终端 / 拍卖行 / 铸币机**）+ 世界级持久化账本 `EconLedger`（账户余额/债务/国库/动态市场）；9 种商品买卖冲击价格、按日均值回归、1% 交易税、每日 5% 贷款利息、信用分与额度、国库分红、自动工资、NBT 拍卖挂单、`/econ balance|pay|price|select|rank|treasury`。751 方块/912 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
-**更早构建：v1.3-alpha-m1-interim-alpha2-build58z**（2026-12-21）——**市电系统**：13 种市电方块（**交流发电机 / 插座 / 插头 / 电线 / 电表 / 断路器 / 配电箱 / 变压器 / 稳压器 / 逆变器 / 蓄电池 / 电灯 / 电暖器**）+ 3 部件；`MainsGrid` 真实电压-电流-功率求解（线损/变压器降压/稳压器/电压跌落/16A 过流跳闸）；插座输出红石信号、插头取电、电表 kWh、蓄电池充放电、电灯发光、电暖器融冰；`/mains` 命令。**同时修复 1.3 系构建启动崩溃（遗留未注册物品字段）与 26 条配方格式错误。** ⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**更早构建：v1.3-alpha-m1-interim-alpha2-build113a**（2026-12-22）——**市电二期**：12 种新方块（**高压输电线 / 母线槽 / 交流接触器 / 熔断器盒 / 自耦调压器 / 电炉 / 电风扇 / 电冰箱 / 电水泵 / 电焊机 / 粉碎机 / 声光报警器**）+ 5 部件（高压绝缘子/铜排/电动机/电热丝/熔断片）；分级线损（高压线 0.02%/格、母线槽 0）、多级过流保护（16A 断路器 / 25A 熔断器盒）、调压器 6 档调压、电炉 10A 自动熔炼、粉碎机 7A、电焊机 9A 修工具、电风扇吹实体、电冰箱冻水、电水泵灌溉、声光报警器红石 15 + 鸣响。741 方块/902 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+
+**历史构建：v1.3-alpha-m1-interim-alpha2-build58z**（2026-12-21）——**市电系统**：13 种市电方块（**交流发电机 / 插座 / 插头 / 电线 / 电表 / 断路器 / 配电箱 / 变压器 / 稳压器 / 逆变器 / 蓄电池 / 电灯 / 电暖器**）+ 3 部件；`MainsGrid` 真实电压-电流-功率求解（线损/变压器降压/稳压器/电压跌落/16A 过流跳闸）；插座输出红石信号、插头取电、电表 kWh、蓄电池充放电、电灯发光、电暖器融冰；`/mains` 命令。**同时修复 1.3 系构建启动崩溃（遗留未注册物品字段）与 26 条配方格式错误。** ⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
 **历史构建：v1.3-prealpha1-build101b**（2026-12-21）——全面电脑系统：高级机箱(54 槽) + 多方块计算机 + StarCore OS 类操作系统 + 图形 GUI + 联网集群。
 
@@ -18,11 +20,11 @@
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-alpha-m1-interim-alpha2-build177a`。751 方块/物品 + 912 配方。
+当前源码版本：`1.3-alpha-m2-interim-alpha2-220b`。763 方块/物品 + 928 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-alpha-m1-interim-alpha2-build113a**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m1-interim-alpha2-build177a
+最新构建 **v1.3-alpha-m2-interim-alpha2-220b**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m2-interim-alpha2-220b
 
 **必需前置 SMTP Server API Addon 1.1-alpha1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha1
 
@@ -30,7 +32,7 @@
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha-m1-interim-alpha2-build177a.jar` |
+| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha-m2-interim-alpha2-220b.jar` |
 | Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha1.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
@@ -42,7 +44,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-alpha-m1-interim-alpha2-build177a`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-alpha-m2-interim-alpha2-220b`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 

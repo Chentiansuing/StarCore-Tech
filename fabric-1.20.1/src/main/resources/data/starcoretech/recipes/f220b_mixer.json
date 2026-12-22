@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "CMI",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:f220b_gauge_glass"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_mixer",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starcoretech:block/f220b_mixer"
+    },
+    "facing=east": {
+      "model": "starcoretech:block/f220b_mixer",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "starcoretech:block/f220b_mixer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "starcoretech:block/f220b_mixer",
+      "y": 270
+    }
+  }
+}
