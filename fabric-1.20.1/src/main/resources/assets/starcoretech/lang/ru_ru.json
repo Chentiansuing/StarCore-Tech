@@ -500,5 +500,15 @@
   "item.starcoretech.m113a_copper_bus": "Медная шина",
   "item.starcoretech.m113a_motor": "Электродвигатель",
   "item.starcoretech.m113a_heating_wire": "Нагревательный провод",
-  "item.starcoretech.m113a_fuse_link": "Плавкая вставка"
+  "item.starcoretech.m113a_fuse_link": "Плавкая вставка",
+  "block.starcoretech.e177a_bank": "Банковский терминал",
+  "block.starcoretech.e177a_market": "Биржевой терминал",
+  "block.starcoretech.e177a_vendor": "Торговый автомат",
+  "block.starcoretech.e177a_lender": "Кредитный терминал",
+  "block.starcoretech.e177a_tax": "Налоговая",
+  "block.starcoretech.e177a_vault": "Сейф",
+  "block.starcoretech.e177a_price_board": "Табло цен",
+  "block.starcoretech.e177a_payroll": "Терминал зарплаты",
+  "block.starcoretech.e177a_auction": "Аукционный дом",
+  "block.starcoretech.e177a_mint": "Монетный двор"
 }

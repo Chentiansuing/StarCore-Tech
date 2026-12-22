@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "rising=false": {
+      "model": "starcoretech:block/e177a_price_board"
+    },
+    "rising=true": {
+      "model": "starcoretech:block/e177a_price_board"
+    }
+  }
+}

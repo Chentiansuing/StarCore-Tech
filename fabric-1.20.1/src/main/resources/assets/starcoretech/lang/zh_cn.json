@@ -1760,5 +1760,15 @@
   "item.starcoretech.m113a_copper_bus": "铜排",
   "item.starcoretech.m113a_motor": "电动机",
   "item.starcoretech.m113a_heating_wire": "电热丝",
-  "item.starcoretech.m113a_fuse_link": "熔断片"
+  "item.starcoretech.m113a_fuse_link": "熔断片",
+  "block.starcoretech.e177a_bank": "银行终端",
+  "block.starcoretech.e177a_market": "交易所终端",
+  "block.starcoretech.e177a_vendor": "自动贩卖机",
+  "block.starcoretech.e177a_lender": "信贷终端",
+  "block.starcoretech.e177a_tax": "税务终端",
+  "block.starcoretech.e177a_vault": "金库",
+  "block.starcoretech.e177a_price_board": "行情板",
+  "block.starcoretech.e177a_payroll": "工资终端",
+  "block.starcoretech.e177a_auction": "拍卖行",
+  "block.starcoretech.e177a_mint": "铸币机"
 }
