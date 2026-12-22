@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HHH",
+    "IHI",
+    "IFI"
+  ],
+  "key": {
+    "H": {
+      "item": "starcoretech:f220b_heat_core"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "starcoretech:p58z_fuse"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_boiler",
+    "count": 1
+  }
+}

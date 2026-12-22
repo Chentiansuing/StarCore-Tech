@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "IMI",
+    "S S"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_pump",
+    "count": 1
+  }
+}

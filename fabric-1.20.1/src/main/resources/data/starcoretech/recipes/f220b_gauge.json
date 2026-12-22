@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "IGI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "starcoretech:f220b_gauge_glass"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_gauge",
+    "count": 2
+  }
+}

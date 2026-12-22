@@ -510,5 +510,21 @@
   "block.starcoretech.e177a_price_board": "Табло цен",
   "block.starcoretech.e177a_payroll": "Терминал зарплаты",
   "block.starcoretech.e177a_auction": "Аукционный дом",
-  "block.starcoretech.e177a_mint": "Монетный двор"
+  "block.starcoretech.e177a_mint": "Монетный двор",
+  "block.starcoretech.f220b_pipe": "Трубопровод",
+  "block.starcoretech.f220b_tank": "Бак для жидкости",
+  "block.starcoretech.f220b_valve": "Клапан",
+  "block.starcoretech.f220b_pump": "Электронасос",
+  "block.starcoretech.f220b_gauge": "Манометр",
+  "block.starcoretech.f220b_filter": "Фильтр жидкости",
+  "block.starcoretech.f220b_boiler": "Паровой котёл",
+  "block.starcoretech.f220b_turbine": "Паровая турбина",
+  "block.starcoretech.f220b_condenser": "Конденсатор",
+  "block.starcoretech.f220b_mixer": "Электролитный смеситель",
+  "block.starcoretech.f220b_cooler": "Градирня",
+  "block.starcoretech.f220b_dispenser": "Розливочная машина",
+  "item.starcoretech.f220b_seal": "Уплотнение",
+  "item.starcoretech.f220b_impeller": "Крыльчатка",
+  "item.starcoretech.f220b_heat_core": "Теплообменник",
+  "item.starcoretech.f220b_gauge_glass": "Стекло манометра"
 }

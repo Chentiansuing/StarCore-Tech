@@ -179,6 +179,15 @@ public final class MainsGrid {
                 double d = dev.mainsDemand(world, p);
                 if (d > 0.0) demands.put(p, d);
                 if (dev.mainsProtectionRating() > 0.0) g.protections.add(p.toImmutable());
+                // 220b：扩展电源（蒸汽轮机等）——电动势与额定电流
+                double emfV = dev.mainsSourceEmf(world, p);
+                if (emfV > 1.0) {
+                    primaries.add(p);
+                    emf.put(p, emfV);
+                    caps.put(p, dev.mainsSourceAmps(world, p));
+                    g.sourceCount++;
+                    hasPrimary = true;
+                }
             }
             // 电表：串联计量，自身不耗电；电线 / 断路器：无负载
         }

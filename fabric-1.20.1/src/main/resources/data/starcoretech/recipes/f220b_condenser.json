@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HHH",
+    "SIS",
+    "III"
+  ],
+  "key": {
+    "H": {
+      "item": "starcoretech:f220b_heat_core"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:f220b_condenser",
+    "count": 1
+  }
+}

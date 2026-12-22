@@ -510,5 +510,21 @@
   "block.starcoretech.e177a_price_board": "Kurstafel",
   "block.starcoretech.e177a_payroll": "Lohnterminal",
   "block.starcoretech.e177a_auction": "Auktionshaus",
-  "block.starcoretech.e177a_mint": "Münzprägeanstalt"
+  "block.starcoretech.e177a_mint": "Münzprägeanstalt",
+  "block.starcoretech.f220b_pipe": "Fluidrohr",
+  "block.starcoretech.f220b_tank": "Vorratstank",
+  "block.starcoretech.f220b_valve": "Ventil",
+  "block.starcoretech.f220b_pump": "Elektropumpe",
+  "block.starcoretech.f220b_gauge": "Druckmesser",
+  "block.starcoretech.f220b_filter": "Fluidfilter",
+  "block.starcoretech.f220b_boiler": "Dampfkessel",
+  "block.starcoretech.f220b_turbine": "Dampfturbine",
+  "block.starcoretech.f220b_condenser": "Kondensator",
+  "block.starcoretech.f220b_mixer": "Elektromischer",
+  "block.starcoretech.f220b_cooler": "Kühlturm",
+  "block.starcoretech.f220b_dispenser": "Abfüllmaschine",
+  "item.starcoretech.f220b_seal": "Dichtung",
+  "item.starcoretech.f220b_impeller": "Laufrad",
+  "item.starcoretech.f220b_heat_core": "Wärmetauscherkern",
+  "item.starcoretech.f220b_gauge_glass": "Messglas"
 }

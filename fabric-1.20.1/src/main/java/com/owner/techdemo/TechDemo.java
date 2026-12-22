@@ -244,6 +244,10 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.econ177a.EconBlocks.register();
         com.owner.techdemo.econ177a.EconBlockEntities.register();
         com.owner.techdemo.econ177a.EconEvents.register();
+        com.owner.techdemo.fluid220b.Fluid220bBlocks.register();
+        com.owner.techdemo.fluid220b.Fluid220bBlockEntities.register();
+        com.owner.techdemo.fluid220b.Fluid220bItems.register();
+        com.owner.techdemo.fluid220b.Fluid220bEvents.register();
 
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {

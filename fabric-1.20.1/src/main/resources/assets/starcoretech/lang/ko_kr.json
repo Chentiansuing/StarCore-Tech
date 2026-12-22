@@ -510,5 +510,21 @@
   "block.starcoretech.e177a_price_board": "시세판",
   "block.starcoretech.e177a_payroll": "급여 단말기",
   "block.starcoretech.e177a_auction": "경매장",
-  "block.starcoretech.e177a_mint": "조폐국"
+  "block.starcoretech.e177a_mint": "조폐국",
+  "block.starcoretech.f220b_pipe": "유체 파이프",
+  "block.starcoretech.f220b_tank": "저액 탱크",
+  "block.starcoretech.f220b_valve": "밸브",
+  "block.starcoretech.f220b_pump": "전동 펌프",
+  "block.starcoretech.f220b_gauge": "압력계",
+  "block.starcoretech.f220b_filter": "유체 필터",
+  "block.starcoretech.f220b_boiler": "증기 보일러",
+  "block.starcoretech.f220b_turbine": "증기 터빈",
+  "block.starcoretech.f220b_condenser": "응축기",
+  "block.starcoretech.f220b_mixer": "전해 혼합기",
+  "block.starcoretech.f220b_cooler": "냉각탑",
+  "block.starcoretech.f220b_dispenser": "충전기",
+  "item.starcoretech.f220b_seal": "씰",
+  "item.starcoretech.f220b_impeller": "임펠러",
+  "item.starcoretech.f220b_heat_core": "열교환 코어",
+  "item.starcoretech.f220b_gauge_glass": "계기 유리"
 }
