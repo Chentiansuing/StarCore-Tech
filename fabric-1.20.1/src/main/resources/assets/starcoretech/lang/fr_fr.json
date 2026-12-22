@@ -500,5 +500,15 @@
   "item.starcoretech.m113a_copper_bus": "Barre de cuivre",
   "item.starcoretech.m113a_motor": "Moteur électrique",
   "item.starcoretech.m113a_heating_wire": "Fil chauffant",
-  "item.starcoretech.m113a_fuse_link": "Fusible"
+  "item.starcoretech.m113a_fuse_link": "Fusible",
+  "block.starcoretech.e177a_bank": "Terminal bancaire",
+  "block.starcoretech.e177a_market": "Terminal de marché",
+  "block.starcoretech.e177a_vendor": "Distributeur",
+  "block.starcoretech.e177a_lender": "Terminal de prêt",
+  "block.starcoretech.e177a_tax": "Bureau des impôts",
+  "block.starcoretech.e177a_vault": "Coffre-fort",
+  "block.starcoretech.e177a_price_board": "Tableau des cours",
+  "block.starcoretech.e177a_payroll": "Terminal de paie",
+  "block.starcoretech.e177a_auction": "Maison de ventes",
+  "block.starcoretech.e177a_mint": "Hôtel des monnaies"
 }

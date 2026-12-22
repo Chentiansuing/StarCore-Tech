@@ -1760,5 +1760,15 @@
   "item.starcoretech.m113a_copper_bus": "Copper Busbar",
   "item.starcoretech.m113a_motor": "Electric Motor",
   "item.starcoretech.m113a_heating_wire": "Heating Wire",
-  "item.starcoretech.m113a_fuse_link": "Fuse Link"
+  "item.starcoretech.m113a_fuse_link": "Fuse Link",
+  "block.starcoretech.e177a_bank": "Bank Terminal",
+  "block.starcoretech.e177a_market": "Market Terminal",
+  "block.starcoretech.e177a_vendor": "Vending Machine",
+  "block.starcoretech.e177a_lender": "Loan Terminal",
+  "block.starcoretech.e177a_tax": "Tax Office",
+  "block.starcoretech.e177a_vault": "Vault",
+  "block.starcoretech.e177a_price_board": "Price Board",
+  "block.starcoretech.e177a_payroll": "Payroll Terminal",
+  "block.starcoretech.e177a_auction": "Auction House",
+  "block.starcoretech.e177a_mint": "Mint"
 }

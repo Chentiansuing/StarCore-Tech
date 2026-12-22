@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "I I",
+    "IPI"
+  ],
+  "key": {
+    "C": {
+      "item": "starcoretech:corp_coin"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "item": "starcoretech:e177a_lender",
+    "count": 1
+  }
+}

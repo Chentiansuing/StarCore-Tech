@@ -500,5 +500,15 @@
   "item.starcoretech.m113a_copper_bus": "구리 부스바",
   "item.starcoretech.m113a_motor": "전동기",
   "item.starcoretech.m113a_heating_wire": "발열선",
-  "item.starcoretech.m113a_fuse_link": "퓨즈 링크"
+  "item.starcoretech.m113a_fuse_link": "퓨즈 링크",
+  "block.starcoretech.e177a_bank": "은행 단말기",
+  "block.starcoretech.e177a_market": "거래소 단말기",
+  "block.starcoretech.e177a_vendor": "자판기",
+  "block.starcoretech.e177a_lender": "대출 단말기",
+  "block.starcoretech.e177a_tax": "세무소",
+  "block.starcoretech.e177a_vault": "금고",
+  "block.starcoretech.e177a_price_board": "시세판",
+  "block.starcoretech.e177a_payroll": "급여 단말기",
+  "block.starcoretech.e177a_auction": "경매장",
+  "block.starcoretech.e177a_mint": "조폐국"
 }

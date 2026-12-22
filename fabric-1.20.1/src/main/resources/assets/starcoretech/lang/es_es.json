@@ -500,5 +500,15 @@
   "item.starcoretech.m113a_copper_bus": "Barra de cobre",
   "item.starcoretech.m113a_motor": "Motor eléctrico",
   "item.starcoretech.m113a_heating_wire": "Hilo calefactor",
-  "item.starcoretech.m113a_fuse_link": "Fusible"
+  "item.starcoretech.m113a_fuse_link": "Fusible",
+  "block.starcoretech.e177a_bank": "Terminal bancario",
+  "block.starcoretech.e177a_market": "Terminal de mercado",
+  "block.starcoretech.e177a_vendor": "Máquina expendedora",
+  "block.starcoretech.e177a_lender": "Terminal de préstamos",
+  "block.starcoretech.e177a_tax": "Oficina tributaria",
+  "block.starcoretech.e177a_vault": "Bóveda",
+  "block.starcoretech.e177a_price_board": "Tablero de precios",
+  "block.starcoretech.e177a_payroll": "Terminal de nóminas",
+  "block.starcoretech.e177a_auction": "Casa de subastas",
+  "block.starcoretech.e177a_mint": "Casa de moneda"
 }

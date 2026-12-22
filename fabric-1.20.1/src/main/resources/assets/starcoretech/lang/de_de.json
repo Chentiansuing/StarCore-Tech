@@ -500,5 +500,15 @@
   "item.starcoretech.m113a_copper_bus": "Kupferschiene",
   "item.starcoretech.m113a_motor": "Elektromotor",
   "item.starcoretech.m113a_heating_wire": "Heizdraht",
-  "item.starcoretech.m113a_fuse_link": "Sicherungseinsatz"
+  "item.starcoretech.m113a_fuse_link": "Sicherungseinsatz",
+  "block.starcoretech.e177a_bank": "Bankterminal",
+  "block.starcoretech.e177a_market": "Marktterminal",
+  "block.starcoretech.e177a_vendor": "Verkaufsautomat",
+  "block.starcoretech.e177a_lender": "Kreditterminal",
+  "block.starcoretech.e177a_tax": "Steueramt",
+  "block.starcoretech.e177a_vault": "Tresor",
+  "block.starcoretech.e177a_price_board": "Kurstafel",
+  "block.starcoretech.e177a_payroll": "Lohnterminal",
+  "block.starcoretech.e177a_auction": "Auktionshaus",
+  "block.starcoretech.e177a_mint": "Münzprägeanstalt"
 }

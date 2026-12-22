@@ -500,5 +500,15 @@
   "item.starcoretech.m113a_copper_bus": "銅バー",
   "item.starcoretech.m113a_motor": "電動機",
   "item.starcoretech.m113a_heating_wire": "電熱線",
-  "item.starcoretech.m113a_fuse_link": "ヒューズリンク"
+  "item.starcoretech.m113a_fuse_link": "ヒューズリンク",
+  "block.starcoretech.e177a_bank": "銀行端末",
+  "block.starcoretech.e177a_market": "取引所端末",
+  "block.starcoretech.e177a_vendor": "自動販売機",
+  "block.starcoretech.e177a_lender": "ローン端末",
+  "block.starcoretech.e177a_tax": "税務署",
+  "block.starcoretech.e177a_vault": "金庫",
+  "block.starcoretech.e177a_price_board": "相場板",
+  "block.starcoretech.e177a_payroll": "給与端末",
+  "block.starcoretech.e177a_auction": "オークションハウス",
+  "block.starcoretech.e177a_mint": "造幣局"
 }
