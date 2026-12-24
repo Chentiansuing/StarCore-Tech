@@ -1805,5 +1805,16 @@
   "item.starcoretech.t301a_catalyst": "催化剂",
   "item.starcoretech.t301a_steel_ingot": "淬火钢锭",
   "item.starcoretech.t301a_alloy_plate": "热工合金板",
-  "item.starcoretech.t301a_polymer": "聚合物颗粒"
+  "item.starcoretech.t301a_polymer": "聚合物颗粒",
+  "block.starcoretech.a2f_bus": "工厂总线",
+  "block.starcoretech.a2f_dispatcher": "生产调度器",
+  "block.starcoretech.a2f_telemetry": "四网遥测台",
+  "block.starcoretech.a2f_relay": "优先继电器",
+  "block.starcoretech.a2f_stock": "出货仓",
+  "block.starcoretech.a2f_order": "订单终端",
+  "block.starcoretech.a2f_payroll": "自动结算台",
+  "block.starcoretech.a2f_safety": "安全联锁器",
+  "item.starcoretech.a2f_chip": "总控芯片",
+  "item.starcoretech.a2f_bus_module": "总线模块",
+  "item.starcoretech.a2f_contract": "电子合同"
 }

@@ -545,5 +545,16 @@
   "item.starcoretech.t301a_catalyst": "触媒",
   "item.starcoretech.t301a_steel_ingot": "焼入れ鋼インゴット",
   "item.starcoretech.t301a_alloy_plate": "熱工合金板",
-  "item.starcoretech.t301a_polymer": "ポリマーペレット"
+  "item.starcoretech.t301a_polymer": "ポリマーペレット",
+  "block.starcoretech.a2f_bus": "ファクトリーバス",
+  "block.starcoretech.a2f_dispatcher": "生産ディスパッチャー",
+  "block.starcoretech.a2f_telemetry": "四網テレメトリ",
+  "block.starcoretech.a2f_relay": "優先リレー",
+  "block.starcoretech.a2f_stock": "出荷倉庫",
+  "block.starcoretech.a2f_order": "注文端末",
+  "block.starcoretech.a2f_payroll": "自動精算台",
+  "block.starcoretech.a2f_safety": "安全インターロック",
+  "item.starcoretech.a2f_chip": "制御チップ",
+  "item.starcoretech.a2f_bus_module": "バスモジュール",
+  "item.starcoretech.a2f_contract": "電子契約"
 }

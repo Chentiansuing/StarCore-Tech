@@ -545,5 +545,16 @@
   "item.starcoretech.t301a_catalyst": "촉매",
   "item.starcoretech.t301a_steel_ingot": "담금질 강괴",
   "item.starcoretech.t301a_alloy_plate": "열공 합금판",
-  "item.starcoretech.t301a_polymer": "폴리머 펠릿"
+  "item.starcoretech.t301a_polymer": "폴리머 펠릿",
+  "block.starcoretech.a2f_bus": "공장 버스",
+  "block.starcoretech.a2f_dispatcher": "생산 디스패처",
+  "block.starcoretech.a2f_telemetry": "4망 텔레메트리",
+  "block.starcoretech.a2f_relay": "우선 릴레이",
+  "block.starcoretech.a2f_stock": "출하 창고",
+  "block.starcoretech.a2f_order": "주문 단말",
+  "block.starcoretech.a2f_payroll": "자동 정산대",
+  "block.starcoretech.a2f_safety": "안전 인터록",
+  "item.starcoretech.a2f_chip": "제어 칩",
+  "item.starcoretech.a2f_bus_module": "버스 모듈",
+  "item.starcoretech.a2f_contract": "전자 계약서"
 }

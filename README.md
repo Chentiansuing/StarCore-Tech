@@ -2,7 +2,9 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-alpha-m2-interim-alpha3-301a**（2026-12-24）——**热工冶金与化工精炼系统（Alpha Milestone 2）**：12 方块（**导热管 / 热闸阀 / 蓄热器 / 高温计 / 电弧炉 / 感应炉 / 热交换器 / 热电发电机 / 淬火炉 / 合金精炼炉 / 化工反应釜 / 蒸馏塔**）+ 4 部件 + 3 新材料；`ThermalGrid` 按面求解温度场与真实 kJ 蓄热（热源注热 / 加工抽热，能量守恒），电弧炉 16A·1350°C、感应炉 12A·1050°C，热交换器水+150 kJ→高压蒸汽直连蒸汽轮机，热电发电机 220V·6A 并网；`/thermal status`。775 方块/944 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**最新构建：v1.3-alpha2**（2026-12-24）——**Alpha 2 正式收官 · 四网联调与工厂总控**：8 方块（**工厂总线 / 生产调度器 / 四网遥测台 / 优先继电器 / 出货仓 / 订单终端 / 自动结算台 / 安全联锁器**）+ 3 部件 + 11 配方；`FactoryGrid` 按面 BFS 建工厂域并采样市电/流体/热工/经济四网，`FactoryStock` 世界级库存账本；按动态行情驱动产线配额经优先继电器真实改变市电导通，出货仓吸收产物自动售货、订单从库存真实扣货并结算、结算台按活跃产线从国库发工资，超温/超压/欠压/跳闸触发安全联锁；`/factory status|stock|orders`。783 方块/955 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+
+**上一构建：v1.3-alpha-m2-interim-alpha3-301a**（2026-12-24）——**热工冶金与化工精炼系统（Alpha Milestone 2）**：12 方块（**导热管 / 热闸阀 / 蓄热器 / 高温计 / 电弧炉 / 感应炉 / 热交换器 / 热电发电机 / 淬火炉 / 合金精炼炉 / 化工反应釜 / 蒸馏塔**）+ 4 部件 + 3 新材料；`ThermalGrid` 按面求解温度场与真实 kJ 蓄热（热源注热 / 加工抽热，能量守恒），电弧炉 16A·1350°C、感应炉 12A·1050°C，热交换器水+150 kJ→高压蒸汽直连蒸汽轮机，热电发电机 220V·6A 并网；`/thermal status`。775 方块/944 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
 **上一构建：v1.3-alpha-m2-interim-alpha2-220b**（2026-12-23）——**流体与蒸汽系统**：12 方块（**流体管道 / 储液罐 / 阀门 / 电动泵 / 压力表 / 流体过滤器 / 蒸汽锅炉 / 蒸汽轮机 / 冷凝器 / 电解混合器 / 冷却塔 / 灌装机**）+ 4 部件；`FluidGrid` 按面求解流体连通/压力/物料守恒，水→蒸汽→轮机发电 220V·8A→冷凝回水闭环，红石粉制电解液、冰块制冷却液，`/fluid status`。763 方块/928 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
@@ -16,26 +18,26 @@
 
 **历史原型：v1.3-prototype2**（2026-12-20）——绿石扩展 + 9 类机械真功能化 + 量子计算系统（已修复 conveyor 重复注册崩溃）。
 
-**前置库（必需）：SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)，当前 `1.1-alpha1`：P 键配置 GUI + 多邮箱预设 + 测试发送）。**必须先装它才能启动 1.3。**
+**前置库（必需）：SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)，当前 `1.1-alpha3`：P 键配置 GUI + 多邮箱预设 + 邮件队列/模板/回调 + 纯 Java 自测）。**必须先装它才能启动 1.3。**
 
 **历史稳定版：v1.2.1**（2026-12-20 正式发布，性能深化 + 配置菜单 + 联系作者）。v1.2.0 完整走过 `demo → alpha → beta → rc → 正式`。
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-alpha-m2-interim-alpha3-301a`。775 方块/物品 + 944 配方。
+当前源码版本：`1.3-alpha2`。783 方块/物品 + 955 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-alpha-m2-interim-alpha3-301a**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m2-interim-alpha3-301a
+最新构建 **v1.3-alpha2**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha2
 
-**必需前置 SMTP Server API Addon 1.1-alpha1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha1
+**必需前置 SMTP Server API Addon 1.1-alpha3**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha3
 
 历史正式版 **v1.2.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha-m2-interim-alpha3-301a.jar` |
-| Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha1.jar` |
+| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha2.jar` |
+| Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha3.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
 依赖：Fabric Loader 0.15.11+ / Fabric API / **SMTP Server API Addon ≥1.0.0（硬前置）**。O 键打开配置菜单。绿石命令 `/greenstone`、1.3 机械命令 `/p13`。
@@ -46,7 +48,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-alpha-m2-interim-alpha3-301a`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-alpha2`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 

@@ -545,5 +545,16 @@
   "item.starcoretech.t301a_catalyst": "Catalizador",
   "item.starcoretech.t301a_steel_ingot": "Lingote de acero templado",
   "item.starcoretech.t301a_alloy_plate": "Placa de aleación térmica",
-  "item.starcoretech.t301a_polymer": "Gránulo de polímero"
+  "item.starcoretech.t301a_polymer": "Gránulo de polímero",
+  "block.starcoretech.a2f_bus": "Bus de fábrica",
+  "block.starcoretech.a2f_dispatcher": "Despachador de producción",
+  "block.starcoretech.a2f_telemetry": "Telemetría de cuatro redes",
+  "block.starcoretech.a2f_relay": "Relé prioritario",
+  "block.starcoretech.a2f_stock": "Almacén de salida",
+  "block.starcoretech.a2f_order": "Terminal de pedidos",
+  "block.starcoretech.a2f_payroll": "Nómina automática",
+  "block.starcoretech.a2f_safety": "Enclavamiento de seguridad",
+  "item.starcoretech.a2f_chip": "Chip de control",
+  "item.starcoretech.a2f_bus_module": "Módulo de bus",
+  "item.starcoretech.a2f_contract": "Contrato electrónico"
 }

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "DCP",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "D": {
+      "item": "starcoretech:a2f_contract"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "P": {
+      "item": "starcoretech:a2f_bus_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a2f_order",
+    "count": 1
+  }
+}
