@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "open=false": {
+      "model": "starcoretech:block/t301a_heat_valve"
+    },
+    "open=true": {
+      "model": "starcoretech:block/t301a_heat_valve"
+    }
+  }
+}

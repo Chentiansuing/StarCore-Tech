@@ -249,6 +249,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.fluid220b.Fluid220bItems.register();
         com.owner.techdemo.fluid220b.Fluid220bEvents.register();
 
+        // 1.3 Alpha Milestone 2 (Interim Alpha 3) build301a: 热工冶金与化工（导热管/蓄热器/电弧炉/感应炉/热交换器/热电发电机/淬火炉/精炼炉/反应釜/蒸馏塔）
+        com.owner.techdemo.thermal301a.Thermal301aBlocks.register();
+        com.owner.techdemo.thermal301a.Thermal301aBlockEntities.register();
+        com.owner.techdemo.thermal301a.Thermal301aItems.register();
+        com.owner.techdemo.thermal301a.Thermal301aEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
