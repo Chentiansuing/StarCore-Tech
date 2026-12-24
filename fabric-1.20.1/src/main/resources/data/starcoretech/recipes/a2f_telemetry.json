@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    " B "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "B": {
+      "item": "starcoretech:a2f_bus_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a2f_telemetry",
+    "count": 1
+  }
+}

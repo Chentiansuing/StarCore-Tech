@@ -1805,5 +1805,16 @@
   "item.starcoretech.t301a_catalyst": "Catalyst",
   "item.starcoretech.t301a_steel_ingot": "Quenched Steel Ingot",
   "item.starcoretech.t301a_alloy_plate": "Thermal Alloy Plate",
-  "item.starcoretech.t301a_polymer": "Polymer Pellet"
+  "item.starcoretech.t301a_polymer": "Polymer Pellet",
+  "block.starcoretech.a2f_bus": "Factory Bus",
+  "block.starcoretech.a2f_dispatcher": "Production Dispatcher",
+  "block.starcoretech.a2f_telemetry": "Quad-Grid Telemetry",
+  "block.starcoretech.a2f_relay": "Priority Relay",
+  "block.starcoretech.a2f_stock": "Outbound Depot",
+  "block.starcoretech.a2f_order": "Order Terminal",
+  "block.starcoretech.a2f_payroll": "Auto Payroll",
+  "block.starcoretech.a2f_safety": "Safety Interlock",
+  "item.starcoretech.a2f_chip": "Control Chip",
+  "item.starcoretech.a2f_bus_module": "Bus Module",
+  "item.starcoretech.a2f_contract": "E-Contract"
 }

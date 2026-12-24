@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "FCF",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "starcoretech:p58z_fuse"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a2f_relay",
+    "count": 2
+  }
+}

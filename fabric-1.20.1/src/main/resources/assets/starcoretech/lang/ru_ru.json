@@ -545,5 +545,16 @@
   "item.starcoretech.t301a_catalyst": "Катализатор",
   "item.starcoretech.t301a_steel_ingot": "Закалённый стальной слиток",
   "item.starcoretech.t301a_alloy_plate": "Термическая плита сплава",
-  "item.starcoretech.t301a_polymer": "Полимерные гранулы"
+  "item.starcoretech.t301a_polymer": "Полимерные гранулы",
+  "block.starcoretech.a2f_bus": "Заводская шина",
+  "block.starcoretech.a2f_dispatcher": "Диспетчер производства",
+  "block.starcoretech.a2f_telemetry": "Телеметрия четырёх сетей",
+  "block.starcoretech.a2f_relay": "Приоритетное реле",
+  "block.starcoretech.a2f_stock": "Склад отгрузки",
+  "block.starcoretech.a2f_order": "Терминал заказов",
+  "block.starcoretech.a2f_payroll": "Авторасчёт",
+  "block.starcoretech.a2f_safety": "Безопасностная блокировка",
+  "item.starcoretech.a2f_chip": "Контрольный чип",
+  "item.starcoretech.a2f_bus_module": "Модуль шины",
+  "item.starcoretech.a2f_contract": "Электронный контракт"
 }

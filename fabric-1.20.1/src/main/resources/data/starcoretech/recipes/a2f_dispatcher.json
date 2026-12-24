@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "BCB",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "starcoretech:a2f_bus_module"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a2f_dispatcher",
+    "count": 1
+  }
+}

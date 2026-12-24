@@ -545,5 +545,16 @@
   "item.starcoretech.t301a_catalyst": "Katalysator",
   "item.starcoretech.t301a_steel_ingot": "Gehärteter Stahlbarren",
   "item.starcoretech.t301a_alloy_plate": "Thermische Legierungsplatte",
-  "item.starcoretech.t301a_polymer": "Polymerpellet"
+  "item.starcoretech.t301a_polymer": "Polymerpellet",
+  "block.starcoretech.a2f_bus": "Fabrikbus",
+  "block.starcoretech.a2f_dispatcher": "Produktionsdisponent",
+  "block.starcoretech.a2f_telemetry": "Viernetz-Telemetrie",
+  "block.starcoretech.a2f_relay": "Prioritätsrelais",
+  "block.starcoretech.a2f_stock": "Versandlager",
+  "block.starcoretech.a2f_order": "Auftragsterminal",
+  "block.starcoretech.a2f_payroll": "Automatische Abrechnung",
+  "block.starcoretech.a2f_safety": "Sicherheitsverriegelung",
+  "item.starcoretech.a2f_chip": "Steuerchip",
+  "item.starcoretech.a2f_bus_module": "Busmodul",
+  "item.starcoretech.a2f_contract": "Elektronischer Vertrag"
 }

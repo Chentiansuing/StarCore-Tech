@@ -255,6 +255,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.thermal301a.Thermal301aItems.register();
         com.owner.techdemo.thermal301a.Thermal301aEvents.register();
 
+        // 1.3 Alpha 2: 四网联调与工厂总控（总线/调度器/遥测台/优先继电器/出货仓/订单终端/结算台/安全联锁器）
+        com.owner.techdemo.alpha2factory.Alpha2FactoryBlocks.register();
+        com.owner.techdemo.alpha2factory.Alpha2FactoryBlockEntities.register();
+        com.owner.techdemo.alpha2factory.Alpha2FactoryItems.register();
+        com.owner.techdemo.alpha2factory.Alpha2FactoryEvents.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
