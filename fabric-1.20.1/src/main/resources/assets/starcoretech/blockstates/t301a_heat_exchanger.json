@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starcoretech:block/t301a_heat_exchanger"
+    },
+    "facing=east": {
+      "model": "starcoretech:block/t301a_heat_exchanger",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "starcoretech:block/t301a_heat_exchanger",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "starcoretech:block/t301a_heat_exchanger",
+      "y": 270
+    }
+  }
+}

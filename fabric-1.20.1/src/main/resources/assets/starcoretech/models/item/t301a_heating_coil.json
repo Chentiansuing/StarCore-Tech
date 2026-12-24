@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/t301a_heating_coil"
+  }
+}

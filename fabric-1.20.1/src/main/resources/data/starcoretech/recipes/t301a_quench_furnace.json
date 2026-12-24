@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "IHI",
+    "ISI"
+  ],
+  "key": {
+    "R": {
+      "item": "starcoretech:t301a_refractory_brick"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "H": {
+      "item": "starcoretech:t301a_heating_coil"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:t301a_quench_furnace",
+    "count": 1
+  }
+}

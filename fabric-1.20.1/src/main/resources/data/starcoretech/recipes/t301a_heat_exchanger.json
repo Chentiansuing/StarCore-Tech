@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HHH",
+    "SPS",
+    "HHH"
+  ],
+  "key": {
+    "H": {
+      "item": "starcoretech:f220b_heat_core"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    },
+    "P": {
+      "item": "starcoretech:f220b_pipe"
+    }
+  },
+  "result": {
+    "item": "starcoretech:t301a_heat_exchanger",
+    "count": 1
+  }
+}

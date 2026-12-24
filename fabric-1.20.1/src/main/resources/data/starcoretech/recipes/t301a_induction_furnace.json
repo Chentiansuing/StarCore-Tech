@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "ICI",
+    "IFI"
+  ],
+  "key": {
+    "R": {
+      "item": "starcoretech:t301a_refractory_brick"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "starcoretech:t301a_heating_coil"
+    },
+    "F": {
+      "item": "starcoretech:p58z_fuse"
+    }
+  },
+  "result": {
+    "item": "starcoretech:t301a_induction_furnace",
+    "count": 1
+  }
+}

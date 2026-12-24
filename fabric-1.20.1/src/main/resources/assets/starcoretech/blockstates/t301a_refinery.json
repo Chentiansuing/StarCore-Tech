@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starcoretech:block/t301a_refinery"
+    },
+    "facing=east": {
+      "model": "starcoretech:block/t301a_refinery",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "starcoretech:block/t301a_refinery",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "starcoretech:block/t301a_refinery",
+      "y": 270
+    }
+  }
+}

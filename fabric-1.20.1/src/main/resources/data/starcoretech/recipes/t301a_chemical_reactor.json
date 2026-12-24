@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "CMC",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "M": {
+      "item": "starcoretech:t301a_catalyst"
+    }
+  },
+  "result": {
+    "item": "starcoretech:t301a_chemical_reactor",
+    "count": 1
+  }
+}
