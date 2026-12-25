@@ -44,6 +44,6 @@ Alpha 4.1 把全项目 45 组命令收拢进唯一总入口 **`/starcoremain`**�
 ## 统计与验证
 - 865 个注册 ID 零冲突、809 方块、915 blockstates、995 配方、1871 语言键
 - 重复 ID / 预发布 / 静态初始化 / 深度代码审计全部通过
-- 硬前置：SMTP Server API Addon（缺少 `smtpserverapiaddon` 会直接崩溃拒绝启动）
+- **Jar-in-Jar 内嵌前置**：SMTP Server API Addon 1.1-beta1 已随主 jar 打包（`META-INF/jars/` + `fabric.mod.json` jars 声明），只需一个 jar 即可启动；SSAA 独立仓库仍保留，供其它模组作为前置库使用。若手动剥离内嵌 jar，缺少 `smtpserverapiaddon` 仍会崩溃拒绝启动
 
-**必需前置**：[SMTP Server API Addon 1.1-beta1](https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1)
+**内嵌前置（独立可选，供其它项目使用）**：[SMTP Server API Addon 1.1-beta1](https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1)

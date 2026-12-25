@@ -98,8 +98,7 @@
 
   projects.forEach(function (p) {
     fetch("https://api.modrinth.com/v2/project/" + encodeURIComponent(p.slug), {
-      method: "GET",
-      headers: { "User-Agent": "StarCoreTech-Website/1.0" }
+      method: "GET"
     }).then(function (resp) {
       if (resp.status === 200) return resp.json().then(function (d) {
         setStatus(p.el, "已通过审核 · " + (d.status || "published"), "ok");
@@ -113,4 +112,138 @@
       setStatus(p.el, "未能查询", "fail");
     });
   });
+
+  // ===== WorkBuddy 云服务接入（真实云端数据库） =====
+  // 来自当前应用的 publicConfig：endpoint / oauthRelayBaseUrl / publishableKey
+  var publicConfig = {
+    endpoint: "https://starcore-tech.app.workbuddy.host",
+    oauthRelayBaseUrl: "https://www.workbuddy.cn/v2/as/genie-baas/oauth",
+    publishableKey: "wbpk_z80TTAq0oJ5hrJG7sEBavc_gOJrn3qWno9z0HXzpwNkmmYvmTisiD3h"
+  };
+  var cloud = null;
+  if (window.WorkBuddyCloud && typeof window.WorkBuddyCloud.createWorkBuddyCloud === "function") {
+    cloud = window.WorkBuddyCloud.createWorkBuddyCloud({
+      endpoint: publicConfig.endpoint,
+      oauthRelayBaseUrl: publicConfig.oauthRelayBaseUrl,
+      publishableKey: publicConfig.publishableKey
+    });
+  }
+
+  function cloudError(err) {
+    var code = err && (err.code || (err.error && err.error.code));
+    var msg = err && (err.message || (err.error && err.error.message)) || "未知错误";
+    if (code === "42501") return "云端权限不足，请稍后重试";
+    if (code === "42P01") return "云端数据表尚未就绪";
+    if (code === "23505") return "记录已存在";
+    if (/quota|limit|额度|配额/i.test(msg)) return "云端额度不足，请稍后再试";
+    return "云端连接失败：" + msg;
+  }
+  function setCloudState(id, text, cls) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = text;
+    el.className = "mr-state " + (cls || "");
+  }
+
+  function loadStats() {
+    if (!cloud) {
+      setCloudState("cloud-state", "云服务未加载", "fail");
+      return;
+    }
+    setCloudState("cloud-state", "同步中…", "pending");
+    var all = cloud.database.from("download_events").select("*", { count: "exact", head: true });
+    var sct = cloud.database.from("download_events").select("*", { count: "exact", head: true }).eq("artifact", "sct-main");
+    var ssaa = cloud.database.from("download_events").select("*", { count: "exact", head: true }).eq("artifact", "ssaa-prereq");
+    Promise.all([all, sct, ssaa]).then(function (rs) {
+      for (var i = 0; i < rs.length; i++) {
+        if (rs[i] && rs[i].error) throw rs[i].error;
+      }
+      document.getElementById("dl-total").textContent = rs[0].count || 0;
+      document.getElementById("dl-sct").textContent = rs[1].count || 0;
+      document.getElementById("dl-ssaa").textContent = rs[2].count || 0;
+      setCloudState("cloud-state", "云端实时", "ok");
+    }).catch(function (err) {
+      setCloudState("cloud-state", cloudError(err), "fail");
+    });
+  }
+
+  function recordDownload(artifact, version) {
+    if (!cloud) return;
+    cloud.database.from("download_events").insert({
+      artifact: artifact,
+      version: version,
+      channel: "website"
+    }).then(function (res) {
+      if (res && res.error) setCloudState("cloud-state", cloudError(res.error), "fail");
+      else loadStats();
+    }).catch(function (err) {
+      setCloudState("cloud-state", cloudError(err), "fail");
+    });
+  }
+
+  document.querySelectorAll("[data-cloud-download]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      recordDownload(a.getAttribute("data-cloud-download"), a.getAttribute("data-cloud-version") || "unknown");
+    });
+  });
+
+  function escapeHtml(s) {
+    return String(s || "").replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function loadFeedback() {
+    if (!cloud) {
+      setCloudState("fb-state", "云服务未加载", "fail");
+      return;
+    }
+    cloud.database.from("site_feedback").select("author, contact, message, created_at")
+      .order("created_at", { ascending: false }).limit(20).then(function (res) {
+        if (res.error) throw res.error;
+        var box = document.getElementById("fb-list");
+        box.innerHTML = "";
+        var rows = res.data || [];
+        if (!rows.length) {
+          box.innerHTML = '<div class="fb-empty">还没有留言，来做第一个吧～</div>';
+        } else {
+          rows.forEach(function (r) {
+            var item = document.createElement("div");
+            item.className = "fb-item";
+            var t = r.created_at ? new Date(r.created_at).toLocaleString("zh-CN") : "";
+            var contact = r.contact ? " · " + escapeHtml(r.contact) : "";
+            item.innerHTML = '<div class="fb-meta"><b>' + escapeHtml(r.author) + '</b><small>' + escapeHtml(t) + contact + '</small></div><p>' + escapeHtml(r.message) + '</p>';
+            box.appendChild(item);
+          });
+        }
+        setCloudState("fb-state", "云端实时", "ok");
+      }).catch(function (err) {
+        setCloudState("fb-state", cloudError(err), "fail");
+      });
+  }
+
+  var fbForm = document.getElementById("fb-form");
+  if (fbForm) fbForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!cloud) {
+      setCloudState("fb-state", "云服务未加载", "fail");
+      return;
+    }
+    var author = document.getElementById("fb-author").value.trim();
+    var contact = document.getElementById("fb-contact").value.trim();
+    var message = document.getElementById("fb-message").value.trim();
+    if (!author || !message) return;
+    setCloudState("fb-state", "发送中…", "pending");
+    cloud.database.from("site_feedback").insert({
+      author: author, contact: contact || null, message: message
+    }).then(function (res) {
+      if (res.error) throw res.error;
+      document.getElementById("fb-message").value = "";
+      loadFeedback();
+    }).catch(function (err) {
+      setCloudState("fb-state", cloudError(err), "fail");
+    });
+  });
+
+  loadStats();
+  loadFeedback();
 })();

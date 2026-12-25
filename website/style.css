@@ -128,6 +128,28 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:rgba(
 .mr-state.fail{background:rgba(251,113,133,.13);color:var(--red)}
 .mr-desc{font-size:13.5px;color:var(--muted);margin:0 0 12px}
 .mr-note{margin-top:16px;text-align:center;font-size:12px;color:var(--muted)}
+.cloud-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cloud-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.cloud-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.cloud-head b{font-size:15px}
+.cloud-head .mr-state{margin-left:auto}
+.dl-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.dl-stats>div{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:10px;padding:14px 10px;text-align:center}
+.dl-stats b{display:block;font-size:24px;color:var(--green)}
+.dl-stats small{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+.cloud-note{color:var(--muted);font-size:12.5px;margin:14px 0 0}
+.fb-form{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fb-form input,.fb-form textarea{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--text);font-size:13px;outline:none;font-family:inherit}
+.fb-form input:focus,.fb-form textarea:focus{border-color:var(--green)}
+.fb-form textarea{grid-column:1/-1;resize:vertical}
+.fb-form button{grid-column:1/-1;justify-self:start}
+.fb-list{margin-top:14px;max-height:220px;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.fb-item{padding:10px 12px;border-radius:9px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.05);font-size:13px}
+.fb-item .fb-meta{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.fb-item .fb-meta b{color:var(--green)}
+.fb-item .fb-meta small{color:var(--muted);font-size:11px}
+.fb-item p{margin:0;color:var(--text);white-space:pre-wrap;word-break:break-word}
+.fb-empty{color:var(--muted);font-size:12.5px;padding:8px 0}
 .footer{border-top:1px solid var(--line);background:rgba(5,8,14,.85);margin-top:30px}
 .footer-inner{max-width:var(--max);margin:auto;padding:36px 24px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 .f-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
@@ -137,7 +159,7 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:rgba(
 .footer-bottom{text-align:center;padding:14px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media(max-width:900px){
   .cards,.showcase-grid{grid-template-columns:repeat(2,1fr)}
-  .dl-grid,.mr-grid,.cmd-list{grid-template-columns:1fr}
+  .dl-grid,.mr-grid,.cmd-list,.cloud-grid{grid-template-columns:1fr}
   .nav-links{display:none}
 }
 @media(max-width:600px){

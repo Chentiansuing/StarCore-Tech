@@ -22,6 +22,20 @@ dependencies {
 
     // Beta 3: MixinExtras (Fabric Loader 0.15+ ships the same version)
     implementation(annotationProcessor("io.github.llamalad7:mixinextras-fabric:0.3.5"))
+
+}
+
+// Jar-in-Jar: 内嵌 SMTP Server API Addon（已 remap 的生产 jar）。
+// SSAA 独立仓库仍保留，继续作为其它模组的前置库发布；SCT 内嵌后玩家无需单独安装。
+def embeddedSsaa = file("libs/smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar")
+tasks.register('embedSsaaJar', Copy) {
+    from embeddedSsaa
+    into layout.buildDirectory.dir("resources/main/META-INF/jars")
+}
+tasks.named('processResources') { finalizedBy 'embedSsaaJar' }
+tasks.named('jar') { dependsOn 'embedSsaaJar' }
+tasks.matching { it.name in ['runServer', 'runClient', 'galleryClient'] }.configureEach {
+    dependsOn 'embedSsaaJar'
 }
 
 processResources {

@@ -4,14 +4,55 @@
 <style>body{font-family:system-ui;background:#0f1420;color:#e8ecf4;margin:0;padding:2rem;display:flex;justify-content:center}
 .card{background:#181e2c;border:1px solid #2a3448;border-radius:16px;padding:2rem;max-width:520px;width:100%}
 h1{color:#1bd96a;margin:0 0 .5rem}a{display:inline-block;background:#1bd96a;color:#08120a;padding:.8rem 1.4rem;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:1rem}
-small{color:#8993a4}</style></head><body><div class="card">
+small{color:#8993a4}
+.cloud{margin-top:20px;border-top:1px solid #2a3448;padding-top:16px;display:flex;align-items:center;gap:12px;font-size:13px}
+.cloud b{color:#1bd96a;font-size:20px}.cloud span{color:#8993a4}</style></head><body><div class="card">
 <h1>StarCore Tech</h1><p>最新构建：v1.3-alpha4.1 · Minecraft 1.20.1 Fabric</p>
-<small>Alpha 4.1：统一命令入口 /starcoremain（45 组命令全部合并，后续新功能统一挂载）+ 航天与轨道工业——齐奥尔科夫斯基火箭方程、可驾驶液体火箭、推进剂储罐接流体网、低温制冷机抽热网、开普勒轨道卫星与载荷合同、太阳能阵列并网、科技树 8→12 项；/starcoremain help。⚠️ 缺少前置库会崩溃。</small><br>
-<a href="starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar" download>⬇ 下载 1.3-alpha4.1 jar (3.3 MB)</a><br>
-<small>必需前置（不装会崩溃，请务必同时安装）</small><br>
-<a href="https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1" style="background:#c0392b">⬇ 前往下载 SMTP Server API Addon 1.1-beta1（必需）</a><br><br>
+<small>Alpha 4.1：统一命令入口 /starcoremain（45 组命令全部合并，后续新功能统一挂载）+ 航天与轨道工业——齐奥尔科夫斯基火箭方程、可驾驶液体火箭、推进剂储罐接流体网、低温制冷机抽热网、开普勒轨道卫星与载荷合同、太阳能阵列并网、科技树 8→12 项；/starcoremain help。✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，一个 jar 开箱即用。</small><br>
+<a href="starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar" download data-cloud-download="sct-main" data-cloud-version="1.3-alpha4.1">⬇ 下载 1.3-alpha4.1 jar (3.3 MB)</a><br>
+<small>独立前置库（SCT 已内嵌，无需安装；供其它模组项目使用）</small><br>
+<a href="https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1" style="background:#c0392b">⬇ 前往下载 SMTP Server API Addon 1.1-beta1（独立库）</a><br><br>
 <small>历史正式版</small><br>
-<a href="starcore-tech-fabric-1.20.1-1.2.1.jar" download style="background:#2b7a4b">⬇ 下载 1.2.1 正式版 jar (2.3 MB)</a><br><br>
+<a href="starcore-tech-fabric-1.20.1-1.2.1.jar" download data-cloud-download="sct-legacy" data-cloud-version="1.2.1" style="background:#2b7a4b">⬇ 下载 1.2.1 正式版 jar (2.3 MB)</a><br><br>
 <small>历史版本</small><br>
-<a href="starcore-tech-fabric-1.20.1-1.1.0.jar" download style="background:#4a5568">⬇ 下载 1.1.0 正式版 jar (1.4 MB)</a>
-</div></body></html>
+<a href="starcore-tech-fabric-1.20.1-1.1.0.jar" download data-cloud-download="sct-legacy" data-cloud-version="1.1.0" style="background:#4a5568">⬇ 下载 1.1.0 正式版 jar (1.4 MB)</a>
+<div class="cloud"><b id="dl-total">—</b><span id="cloud-state">云端下载统计连接中…</span></div>
+</div>
+<script src="vendor/wb-cloud-sdk.global.js"></script>
+<script>
+(function(){
+  var publicConfig = {
+    endpoint: "https://starcore-tech-dl.app.workbuddy.host",
+    oauthRelayBaseUrl: "https://www.workbuddy.cn/v2/as/genie-baas/oauth",
+    publishableKey: "wbpk_KQI34HBat5kfrQAFMVFY4M_HUmM5ULIa1f9lzDVRU2LahnEllkBBO07"
+  };
+  var cloud = window.WorkBuddyCloud && window.WorkBuddyCloud.createWorkBuddyCloud
+    ? window.WorkBuddyCloud.createWorkBuddyCloud({
+        endpoint: publicConfig.endpoint,
+        oauthRelayBaseUrl: publicConfig.oauthRelayBaseUrl,
+        publishableKey: publicConfig.publishableKey
+      }) : null;
+  function state(text, ok){ var e=document.getElementById("cloud-state"); e.textContent=text; e.style.color=ok?"#1bd96a":"#f59e0b"; }
+  function load(){
+    if(!cloud){ state("云服务未加载", false); return; }
+    cloud.database.from("download_events").select("*", { count: "exact", head: true }).then(function(r){
+      if(r.error) throw r.error;
+      document.getElementById("dl-total").textContent = r.count || 0;
+      state("次云端累计下载（实时）", true);
+    }).catch(function(e){ state("云端连接失败：" + (e.message || "未知错误"), false); });
+  }
+  document.querySelectorAll("[data-cloud-download]").forEach(function(a){
+    a.addEventListener("click", function(){
+      if(!cloud) return;
+      cloud.database.from("download_events").insert({
+        artifact: a.getAttribute("data-cloud-download"),
+        version: a.getAttribute("data-cloud-version") || "unknown",
+        channel: "downloads"
+      }).then(function(r){ if(!r.error) load(); else state("写入失败：" + r.error.message, false); })
+        .catch(function(e){ state("写入失败：" + e.message, false); });
+    });
+  });
+  load();
+})();
+</script>
+</body></html>

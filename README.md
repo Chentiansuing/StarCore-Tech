@@ -2,7 +2,7 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-alpha4.1**（2026-12-26）——**统一命令入口 `/starcoremain` 与航天轨道工业**：全项目 45 组命令收拢进唯一总入口 `/starcoremain`，同名命令树递归合并，后续新功能统一往此处挂载；`OrbitalMechanics` 全 SI 轨道力学（v=√(μ/r)、T=2π√(r³/μ)、齐奥尔科夫斯基 Δv=Isp·g0·ln(m0/mf)、F=ṁ·Isp·g0、重力转弯与气动阻力）；**可驾驶液体火箭实体**（干重 12 t / 推进剂 30 t / 海平面推力 760 kN，真实质量流逐 tick 扣推进剂，160 km 且 ≥95% 圆轨道速度自动入轨部署卫星）；**开普勒轨道卫星**（遥测中继/对地遥感/微重力实验三种载荷，耗电产数据，地面站兑现 RP/企业币）；12 方块（发射台/推进剂储罐/低温制冷机/火箭总装架/地面测控天线/任务控制台/太阳能阵列/轨道中继器/对地遥感仪/微重力实验舱/轨道升降机锚站/卫星追踪屏）+ 10 物品 + 22 配方；推进剂储罐接流体网、低温制冷机抽热网、太阳能阵列并网、载荷合同走经济账本；科技树 8 → 12 项；`/starcoremain help|list|search|version|modules|space|tech|units|mains|fluid|thermal|econ|factory|...`。809 方块/995 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**最新构建：v1.3-alpha4.1**（2026-12-26）——**统一命令入口 `/starcoremain` 与航天轨道工业**：全项目 45 组命令收拢进唯一总入口 `/starcoremain`，同名命令树递归合并，后续新功能统一往此处挂载；`OrbitalMechanics` 全 SI 轨道力学（v=√(μ/r)、T=2π√(r³/μ)、齐奥尔科夫斯基 Δv=Isp·g0·ln(m0/mf)、F=ṁ·Isp·g0、重力转弯与气动阻力）；**可驾驶液体火箭实体**（干重 12 t / 推进剂 30 t / 海平面推力 760 kN，真实质量流逐 tick 扣推进剂，160 km 且 ≥95% 圆轨道速度自动入轨部署卫星）；**开普勒轨道卫星**（遥测中继/对地遥感/微重力实验三种载荷，耗电产数据，地面站兑现 RP/企业币）；12 方块（发射台/推进剂储罐/低温制冷机/火箭总装架/地面测控天线/任务控制台/太阳能阵列/轨道中继器/对地遥感仪/微重力实验舱/轨道升降机锚站/卫星追踪屏）+ 10 物品 + 22 配方；推进剂储罐接流体网、低温制冷机抽热网、太阳能阵列并网、载荷合同走经济账本；科技树 8 → 12 项；`/starcoremain help|list|search|version|modules|space|tech|units|mains|fluid|thermal|econ|factory|...`。809 方块/995 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
 
 **上一构建：v1.3-alpha3**（2026-12-25）——**统一计量单位、独有科技与载具装配工业**：`Units` 统一 SI/IEC 量纲（V/A/W/kW/MW/J/kJ/kWh/Pa/kPa/°C/N·m/RPM/m·s⁻¹/km·h⁻¹/mB/L/kg）；8 项独有科技树 `A3Tech`（研究装置真实耗 8 kW 市电产 RP，RP + 企业币双重门控）；**可驾驶汽车与飞机实体**（900 kg / 450 N·m / 118 kW 汽车，650 kg / 10 m² 翼面积 / 180 kW 飞机，真实驱动力、升力 L=0.5ρv²SC_L、失速、电芯 kWh 消耗与 SI 仪表，右键点火钥匙生成）；4 级装配流水线（车架/动力总成/航电/总装龙门，10 条真配方）+ 6 实用机器（自动采掘/收割/分拣/压缩/离心/载具充电）+ 3 动力计量（扭矩传动轴/测功发电机/多单位仪表）；`/units`、`/tech`、`/a3`。797 方块/973 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
@@ -44,7 +44,7 @@
 | Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
-依赖：Fabric Loader 0.15.11+ / Fabric API / **SMTP Server API Addon ≥1.0.0（硬前置）**。O 键打开配置菜单。绿石命令 `/greenstone`、1.3 机械命令 `/p13`。
+依赖：Fabric Loader 0.15.11+ / Fabric API / **SMTP Server API Addon ≥1.0.0（已 Jar-in-Jar 内嵌 1.1-beta1，单 jar 开箱即用；独立仓库仍保留）**。O 键打开配置菜单。绿石命令 `/greenstone`、1.3 机械命令 `/p13`。
 
 ## 支持版本
 
@@ -52,7 +52,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-alpha4.1`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-alpha4.1`　内嵌前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 
