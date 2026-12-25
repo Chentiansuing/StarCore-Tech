@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    "IMI",
+    "I I"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a3i_auto_miner",
+    "count": 1
+  }
+}
