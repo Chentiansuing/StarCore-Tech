@@ -95,11 +95,11 @@ public final class Thermal301aEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(literal("thermal")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("thermal")
                 .executes(ctx -> {
                     ServerCommandSource src = ctx.getSource();
                     send(src, "§b=== 热工冶金与化工系统 · build 301a ===");
-                    send(src, "§7/thermal status §f- 附近热网（峰值温度/总蓄热/节点/注入与消耗）");
+                    send(src, "§7/starcoremain thermal status §f- 附近热网（峰值温度/总蓄热/节点/注入与消耗）");
                     send(src, "§7右键设备 §f- 投料/取料/读数；潜行右键开关机；岩浆桶点蓄热器注热");
                     send(src, "§7工艺链 §f- 电弧炉/感应炉供热 → 导热管 → 蓄热器 → 淬火炉/精炼炉/反应釜/蒸馏塔");
                     return 1;

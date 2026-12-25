@@ -74,7 +74,8 @@ public final class Thermal301aBlocks {
         return b == HEAT_PIPE || b == HEAT_VALVE || b == HEAT_RESERVOIR || b == PYROMETER
                 || b == ARC_FURNACE || b == INDUCTION_FURNACE || b == HEAT_EXCHANGER
                 || b == THERMOELECTRIC || b == QUENCH_FURNACE || b == REFINERY
-                || b == CHEMICAL_REACTOR || b == DISTILLATION_TOWER;
+                || b == CHEMICAL_REACTOR || b == DISTILLATION_TOWER
+                || b == com.owner.techdemo.a4space.A4Blocks.CRYO_COOLER; // 1.3 Alpha 4 低温制冷机
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

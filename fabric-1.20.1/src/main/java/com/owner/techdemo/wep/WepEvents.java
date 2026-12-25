@@ -41,14 +41,14 @@ public final class WepEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("wep")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("wep")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1.1 · 无线能量传输 ==="), false);
                     p.sendMessage(Text.literal("§7流程 §f发射塔(频率+功率) → [中继/天线延长] → 接收器(同频+直视+距离) → 电网"), false);
-                    p.sendMessage(Text.literal("§7/wep status §f- 脚下设备状态"), false);
-                    p.sendMessage(Text.literal("§7/wep freq <1-16> §f- 设置脚下设备频率"), false);
-                    p.sendMessage(Text.literal("§7/wep power <20-1000> §f- 设置发射塔功率"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain wep status §f- 脚下设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain wep freq <1-16> §f- 设置脚下设备频率"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain wep power <20-1000> §f- 设置发射塔功率"), false);
                     p.sendMessage(Text.literal("§7注意 §f距离每格衰减2%，中间有方块会阻断！"), false);
                     return 1;
                 }))

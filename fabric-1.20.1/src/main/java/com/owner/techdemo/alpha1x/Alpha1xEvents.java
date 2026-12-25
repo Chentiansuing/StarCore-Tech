@@ -17,15 +17,15 @@ public final class Alpha1xEvents {
 
     public static void register() {
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("alpha1x")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("alpha1x")
                     .then(literal("help").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§b=== 1.1 Alpha 1: 智慧农业 + 机器人 ==="), false);
-                        p.sendMessage(Text.literal("§7/alpha1x farm §f- 智能农场状态"), false);
-                        p.sendMessage(Text.literal("§7/alpha1x water <量> §f- 农场加水"), false);
-                        p.sendMessage(Text.literal("§7/alpha1x ai §f- AI 核心状态"), false);
-                        p.sendMessage(Text.literal("§7/alpha1x mode <AUTO|MANUAL> §f- AI 模式"), false);
-                        p.sendMessage(Text.literal("§7/alpha1x drone §f- 无人机平台状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain alpha1x farm §f- 智能农场状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain alpha1x water <量> §f- 农场加水"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain alpha1x ai §f- AI 核心状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain alpha1x mode <AUTO|MANUAL> §f- AI 模式"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain alpha1x drone §f- 无人机平台状态"), false);
                         return 1;
                     }))
                     .then(literal("farm").executes(ctx -> {

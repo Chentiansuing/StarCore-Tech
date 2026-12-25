@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "TCT",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "T": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "C": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_propellant_tank",
+    "count": 1
+  }
+}

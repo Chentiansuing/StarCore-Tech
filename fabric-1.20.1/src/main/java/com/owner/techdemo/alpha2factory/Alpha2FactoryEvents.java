@@ -87,12 +87,12 @@ public final class Alpha2FactoryEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(literal("factory")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("factory")
                 .executes(ctx -> {
                     send(ctx.getSource(), "§b=== Alpha 2 · 四网联调与工厂总控 ===");
-                    send(ctx.getSource(), "§7/factory status §f- 四网实时状态与产线配额");
-                    send(ctx.getSource(), "§7/factory stock §f- 工厂库存账本与售货收入");
-                    send(ctx.getSource(), "§7/factory orders §f- 订单完成情况");
+                    send(ctx.getSource(), "§7/starcoremain factory status §f- 四网实时状态与产线配额");
+                    send(ctx.getSource(), "§7/starcoremain factory stock §f- 工厂库存账本与售货收入");
+                    send(ctx.getSource(), "§7/starcoremain factory orders §f- 订单完成情况");
                     send(ctx.getSource(), "§7右键设备 §f- 查看/接单/交付/切换通道；潜行右键开关或复位");
                     return 1;
                 })

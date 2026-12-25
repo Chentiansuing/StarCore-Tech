@@ -40,12 +40,12 @@ public final class ComputerEvents {
 
         // /os 命令
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("os")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("os")
                 .executes(c -> {
                     send(c.getSource(), "§b=== StarCore OS ===");
-                    send(c.getSource(), "§7/os help §f- 命令列表");
-                    send(c.getSource(), "§7/os <命令> §f- 执行（如 /os ls、/os echo hi > /home/a.txt）");
-                    send(c.getSource(), "§7/os status §f- 硬件/集群状态");
+                    send(c.getSource(), "§7/starcoremain os help §f- 命令列表");
+                    send(c.getSource(), "§7/starcoremain os <命令> §f- 执行（如 /os ls、/os echo hi > /home/a.txt）");
+                    send(c.getSource(), "§7/starcoremain os status §f- 硬件/集群状态");
                     send(c.getSource(), "§7右击计算机 §f- 打开 GUI 仪表盘");
                     return 1;
                 })

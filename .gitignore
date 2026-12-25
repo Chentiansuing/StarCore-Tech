@@ -39,3 +39,7 @@ desktop.ini
 ssaa/
 spaa-work/
 smtp-server-api-addon/
+
+# WorkBuddy published app markers
+.wbapp_*.genie
+website/downloads/

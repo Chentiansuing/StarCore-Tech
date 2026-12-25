@@ -35,7 +35,7 @@ public final class Beta2Events {
 
         // /beta2 命令
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("beta2")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("beta2")
                     .then(literal("bus").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal(SystemBus.Stats.report()), false);

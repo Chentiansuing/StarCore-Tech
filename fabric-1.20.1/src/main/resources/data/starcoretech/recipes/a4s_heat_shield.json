@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "CAC",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:a3i_aviation_alloy"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_heat_shield",
+    "count": 2
+  }
+}

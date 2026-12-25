@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "RCR",
+    " R "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "starcoretech:a2f_bus_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_orbit_relay",
+    "count": 1
+  }
+}

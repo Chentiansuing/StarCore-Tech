@@ -49,9 +49,9 @@ public class ComputerScreen extends HandledScreen<ComputerScreenHandler> {
 
         ctx.drawCenteredTextWithShadow(textRenderer, "§8— 类操作系统 StarCore OS —", cx, yy, 0xAAAAAA); yy += 14;
         ctx.drawCenteredTextWithShadow(textRenderer, "§7站旁边输入命令：", cx, yy, 0xAAAAAA); yy += 12;
-        ctx.drawCenteredTextWithShadow(textRenderer, "§e/os help §7/ §e/os ls §7/ §e/os cat <文件>", cx, yy, 0xCCCCCC); yy += 12;
-        ctx.drawCenteredTextWithShadow(textRenderer, "§e/os echo hi > /home/a.txt", cx, yy, 0xCCCCCC); yy += 12;
-        ctx.drawCenteredTextWithShadow(textRenderer, "§e/os ps §7/ §e/os free §7/ §e/os neofetch", cx, yy, 0xCCCCCC);
+        ctx.drawCenteredTextWithShadow(textRenderer, "§e/starcoremain os help §7/ §e/starcoremain os ls §7/ §e/starcoremain os cat <文件>", cx, yy, 0xCCCCCC); yy += 12;
+        ctx.drawCenteredTextWithShadow(textRenderer, "§e/starcoremain os echo hi > /home/a.txt", cx, yy, 0xCCCCCC); yy += 12;
+        ctx.drawCenteredTextWithShadow(textRenderer, "§e/starcoremain os ps §7/ §e/starcoremain os free §7/ §e/starcoremain os neofetch", cx, yy, 0xCCCCCC);
 
         drawMouseoverTooltip(ctx, mouseX, mouseY);
     }

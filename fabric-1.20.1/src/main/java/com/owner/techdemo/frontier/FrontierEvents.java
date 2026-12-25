@@ -42,15 +42,15 @@ public final class FrontierEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("frontier")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("frontier")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1 · 前沿工业系统 ==="), false);
-                    p.sendMessage(Text.literal("§7/frontier status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/frontier tech <0-4> §f- 解锁科技"), false);
-                    p.sendMessage(Text.literal("§7/frontier techlist §f- 科技树列表"), false);
-                    p.sendMessage(Text.literal("§7/frontier knowledge <n> §f- 注入知识（调试）"), false);
-                    p.sendMessage(Text.literal("§7/frontier repair §f- 修复采矿机钻头"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain frontier status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain frontier tech <0-4> §f- 解锁科技"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain frontier techlist §f- 科技树列表"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain frontier knowledge <n> §f- 注入知识（调试）"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain frontier repair §f- 修复采矿机钻头"), false);
                     return 1;
                 }))
                 .then(literal("techlist").executes(c -> {

@@ -138,7 +138,7 @@ public final class Units {
                 "§7牵引 §fF(N) = τ(N·m) × 传动比 / 轮半径(m) §7| a = F / m",
                 "§7气动 §fL(N) = 0.5 × ρ(1.225 kg/m³) × v² × S × C_L",
                 "§7时间 §f1 tick = 3.6 s = 0.001 h §7| 1 m/s = 3.6 km/h",
-                "§7提示 §f/units status §7查看当前世界四网与动力实时读数"
+                "§7提示 §f/starcoremain units status §7查看当前世界四网与动力实时读数"
         };
     }
 

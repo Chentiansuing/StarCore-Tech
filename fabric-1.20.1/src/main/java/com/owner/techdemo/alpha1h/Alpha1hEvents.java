@@ -15,15 +15,15 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha1hEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("logistics")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("logistics")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Build 473b: 自动物流与铁路 ==="), false);
-                    p.sendMessage(Text.literal("§7/logistics status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/logistics capacity <n> §f- 货站容量"), false);
-                    p.sendMessage(Text.literal("§7/logistics priority <n> §f- 调度优先级"), false);
-                    p.sendMessage(Text.literal("§7/logistics power <n> §f- 加速轨道推力"), false);
-                    p.sendMessage(Text.literal("§7/logistics route <n> §f- 控制路线"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain logistics status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain logistics capacity <n> §f- 货站容量"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain logistics priority <n> §f- 调度优先级"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain logistics power <n> §f- 加速轨道推力"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain logistics route <n> §f- 控制路线"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

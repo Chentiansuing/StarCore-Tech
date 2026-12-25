@@ -15,12 +15,12 @@ import com.mojang.brigadier.arguments.StringArgumentType;
 public final class PlcEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("plc")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("plc")
                 .executes(c -> {
                     c.getSource().sendMessage(Text.literal("§b=== PLC 可编程逻辑控制器 ==="));
-                    c.getSource().sendMessage(Text.literal("§7/plc program <代码|default> §f- 写入程序（_ 表示空格，| 表示换行）"));
-                    c.getSource().sendMessage(Text.literal("§7/plc regs §f- 查看 R0-R7 寄存器 / 周期 / PC"));
-                    c.getSource().sendMessage(Text.literal("§7/plc run|stop §f- 运行/暂停"));
+                    c.getSource().sendMessage(Text.literal("§7/starcoremain plc program <代码|default> §f- 写入程序（_ 表示空格，| 表示换行）"));
+                    c.getSource().sendMessage(Text.literal("§7/starcoremain plc regs §f- 查看 R0-R7 寄存器 / 周期 / PC"));
+                    c.getSource().sendMessage(Text.literal("§7/starcoremain plc run|stop §f- 运行/暂停"));
                     return 1;
                 })
                 .then(literal("program")

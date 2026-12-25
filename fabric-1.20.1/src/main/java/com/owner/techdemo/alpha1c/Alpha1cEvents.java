@@ -17,16 +17,16 @@ public final class Alpha1cEvents {
 
     public static void register() {
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("space")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("space")
                     .then(literal("help").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§b=== 1.1 Build 157a: 太空纪元 ==="), false);
-                        p.sendMessage(Text.literal("§7/space rocket §f- 火箭发射台状态"), false);
-                        p.sendMessage(Text.literal("§7/space fuel <量> §f- 给发射台加燃料"), false);
-                        p.sendMessage(Text.literal("§7/space oxygen §f- 氧气发生器状态"), false);
-                        p.sendMessage(Text.literal("§7/space station §f- 空间站核心状态"), false);
-                        p.sendMessage(Text.literal("§7/space radar §f- 深空雷达状态"), false);
-                        p.sendMessage(Text.literal("§7/space lunar §f- 月球提取器状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain space rocket §f- 火箭发射台状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain space fuel <量> §f- 给发射台加燃料"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain space oxygen §f- 氧气发生器状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain space station §f- 空间站核心状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain space radar §f- 深空雷达状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain space lunar §f- 月球提取器状态"), false);
                         return 1;
                     }))
                     .then(literal("rocket").executes(ctx -> {

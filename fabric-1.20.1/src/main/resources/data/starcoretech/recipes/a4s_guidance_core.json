@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "BCB",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "B": {
+      "item": "starcoretech:a2f_bus_module"
+    },
+    "C": {
+      "item": "starcoretech:a3i_nav_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_guidance_core",
+    "count": 1
+  }
+}

@@ -33,13 +33,13 @@ public final class Beta1Events {
 
         // 命令 /beta
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("beta")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("beta")
                     .then(literal("help").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§b=== Future-Platform Beta 1 ==="), false);
-                        p.sendMessage(Text.literal("§7/beta achievements §f- 查看成就列表"), false);
-                        p.sendMessage(Text.literal("§7/beta stats §f- 查看准星机器状态"), false);
-                        p.sendMessage(Text.literal("§7/beta portal <x> <y> <z> §f- 设置传送门目标"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta achievements §f- 查看成就列表"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta stats §f- 查看准星机器状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta portal <x> <y> <z> §f- 设置传送门目标"), false);
                         return 1;
                     }))
                     .then(literal("achievements").executes(ctx -> {

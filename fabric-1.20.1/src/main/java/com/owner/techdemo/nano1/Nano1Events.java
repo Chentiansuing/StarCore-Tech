@@ -13,13 +13,13 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Nano1Events {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("nano")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("nano")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Alpha 1 · 纳米科技与分子制造 ==="), false);
-                    p.sendMessage(Text.literal("§7/nano status §f- 设备状态"), false);
-                    p.sendMessage(Text.literal("§7/nano power <n> §f- 合成器供能"), false);
-                    p.sendMessage(Text.literal("§7/nano tier <n> §f- 制造机等级"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain nano status §f- 设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain nano power <n> §f- 合成器供能"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain nano tier <n> §f- 制造机等级"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

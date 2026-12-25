@@ -268,6 +268,13 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a3industry.A3Entities.register();
         com.owner.techdemo.a3industry.A3Events.register();
 
+        // 1.3 Alpha 4: 航天与轨道工业（发射台 / 推进剂 / 低温制冷 / 测控天线 / 火箭与卫星）
+        com.owner.techdemo.a4space.A4Blocks.register();
+        com.owner.techdemo.a4space.A4BlockEntities.register();
+        com.owner.techdemo.a4space.A4Items.register();
+        com.owner.techdemo.a4space.A4Entities.register();
+        com.owner.techdemo.a4space.A4Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -296,6 +303,9 @@ public class TechDemo implements ModInitializer {
                 }
             });
         });
+
+        // 1.3 Alpha 4.1: 唯一命令总入口 /starcoremain（必须在所有模块命令注册之后安装）
+        com.owner.techdemo.command.StarCoreMainCommands.install();
 
         System.out.println("[StarCore Tech] Core online. (Fabric " + BuildInfo.MC_VERSION + ", " + BuildInfo.display() + " / " + BuildInfo.BRANCH + ")");
     }

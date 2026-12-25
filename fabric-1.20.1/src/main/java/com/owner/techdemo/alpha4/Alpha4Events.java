@@ -25,7 +25,7 @@ public final class Alpha4Events {
         com.owner.techdemo.alpha4.recipe.MachineRecipe.register();
 
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("alpha4")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("alpha4")
                     .then(literal("recipes").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         for (MachineRecipe.Kind kind : MachineRecipe.Kind.values()) {

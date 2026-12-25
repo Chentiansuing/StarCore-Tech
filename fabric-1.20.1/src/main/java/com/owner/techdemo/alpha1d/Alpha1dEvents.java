@@ -17,17 +17,17 @@ public final class Alpha1dEvents {
 
     public static void register() {
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("redstone")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("redstone")
                     .then(literal("help").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§c=== Build 193a: 红石特大更新 ==="), false);
-                        p.sendMessage(Text.literal("§7/redstone pulse <ticks> §f- 脉冲宽度"), false);
-                        p.sendMessage(Text.literal("§7/redstone div <n> §f- 分频系数"), false);
-                        p.sendMessage(Text.literal("§7/redstone limit <n> §f- 计数上限"), false);
-                        p.sendMessage(Text.literal("§7/redstone delay <ticks> §f- 定时延时"), false);
-                        p.sendMessage(Text.literal("§7/redstone mode <0-3> §f- 逻辑门模式(AND/OR/XOR/NAND)"), false);
-                        p.sendMessage(Text.literal("§7/redstone channel <n> §f- 无线频道"), false);
-                        p.sendMessage(Text.literal("§7/redstone status §f- 当前红石设备状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone pulse <ticks> §f- 脉冲宽度"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone div <n> §f- 分频系数"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone limit <n> §f- 计数上限"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone delay <ticks> §f- 定时延时"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone mode <0-3> §f- 逻辑门模式(AND/OR/XOR/NAND)"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone channel <n> §f- 无线频道"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain redstone status §f- 当前红石设备状态"), false);
                         return 1;
                     }))
                     .then(literal("status").executes(ctx -> {

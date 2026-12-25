@@ -59,12 +59,12 @@ public final class LogiNetEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("logi")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("logi")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1.1 · 智能物流仓储 ==="), false);
                     p.sendMessage(Text.literal("§7流程 §f输入总线→存储核心(+单元扩容)→输出总线/请求终端取物"), false);
-                    p.sendMessage(Text.literal("§7/logi status §f- 附近存储核心状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain logi status §f- 附近存储核心状态"), false);
                     p.sendMessage(Text.literal("§7右击请求终端 §f- 打开 GUI 取物；Shift+点击背包存入网络"), false);
                     return 1;
                 }))

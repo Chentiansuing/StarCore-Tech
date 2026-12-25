@@ -29,13 +29,13 @@ public final class HighSpeedEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("spd")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("spd")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1 build109a · 高速马达与传动 ==="), false);
                     p.sendMessage(Text.literal("§7马达 §fMk.I(1.6x) / Mk.II(2.8x) / Mk.III(4.2x) / 涡轮(5.0x)，红石信号调速"), false);
                     p.sendMessage(Text.literal("§7传动 §f飞轮储能 / 齿轮箱变速 / 离合器 / 调速器 / 联轴器 / 轴承 / 转子"), false);
-                    p.sendMessage(Text.literal("§7/spd chain §f- 扫描脚下传动链转速"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain spd chain §f- 扫描脚下传动链转速"), false);
                     return 1;
                 }))
                 .then(literal("chain").executes(c -> {

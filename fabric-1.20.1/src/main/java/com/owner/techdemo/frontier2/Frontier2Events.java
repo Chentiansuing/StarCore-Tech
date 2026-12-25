@@ -35,12 +35,12 @@ public final class Frontier2Events {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("dyn")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("dyn")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1 build20a · 动态机械 ==="), false);
-                    p.sendMessage(Text.literal("§7/dyn status §f- 脚下设备状态"), false);
-                    p.sendMessage(Text.literal("§7/dyn energy <n> §f- 给脚下能量管道注入能量"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain dyn status §f- 脚下设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain dyn energy <n> §f- 给脚下能量管道注入能量"), false);
                     p.sendMessage(Text.literal("§7潜行+右击 §f- 旋转传送带/提取器朝向"), false);
                     p.sendMessage(Text.literal("§7红石供能传动轴 §f- 相邻轴链式旋转（逐格衰减）"), false);
                     return 1;

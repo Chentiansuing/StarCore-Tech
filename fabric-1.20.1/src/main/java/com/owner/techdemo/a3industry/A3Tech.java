@@ -19,15 +19,17 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 8;
+    public static final int COUNT = 12; // Alpha 3 首发 8 项 + Alpha 4 航天分支 4 项
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
-            "a3i_antigrav", "a3i_avionics", "a3i_fusioncell", "a3i_quantum"
+            "a3i_antigrav", "a3i_avionics", "a3i_fusioncell", "a3i_quantum",
+            "a4s_cryo", "a4s_propulsion", "a4s_guidance", "a4s_orbital"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
-            "反重力升力场", "惯性导航与飞控", "微型聚变电芯", "量子总装总线"
+            "反重力升力场", "惯性导航与飞控", "微型聚变电芯", "量子总装总线",
+            "低温推进与深冷储存", "拉瓦尔喷管与液体火箭发动机", "惯性制导与轨道入轨控制", "卫星平台与轨道工业"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -37,12 +39,17 @@ public final class A3Tech extends PersistentState {
             "解锁升力场与涡轮风扇推进",
             "解锁惯性导航仪与自动姿态稳定",
             "解锁聚变电芯与载具高续航供能",
-            "解锁总装龙门与飞机最终交付"
+            "解锁总装龙门与飞机最终交付",
+            "Alpha 4：解锁低温制冷机、推进剂储罐与液氧/液氢",
+            "Alpha 4：解锁涡轮泵、拉瓦尔喷管与液体火箭总装",
+            "Alpha 4：解锁制导计算机、发射台与入轨控制",
+            "Alpha 4：解锁卫星平台、测控天线与轨道载荷"
     };
-    public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80 };
-    public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400 };
+    public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220 };
+    public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000 };
     public static final int[][] REQUIRES = {
-            {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6}
+            {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
+            {3, 6}, {8, 1}, {9, 5}, {10, 7}
     };
 
     public double rp;
@@ -137,7 +144,7 @@ public final class A3Tech extends PersistentState {
                     + " §7| " + RP_COST[i] + " RP + " + COIN_COST[i] + " 币 §7| 前置 " + req
                     + " §8| " + DESCS[i];
         }
-        out[COUNT + 1] = "§7/tech unlock <编号> §f- 解锁科技（需站在研究装置旁供电积累 RP）";
+        out[COUNT + 1] = "§7/starcoremain tech unlock <编号> §f- 解锁科技（需站在研究装置旁供电积累 RP）";
         return out;
     }
 

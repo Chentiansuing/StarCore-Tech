@@ -18,7 +18,7 @@ public final class Alpha3Events {
 
     public static void register() {
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("factory")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("factory")
                     .then(literal("list").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§b[组合机械] §f12 种机器 + 5 种工具 + 5 种轨道 + 34 功能方块"), false);

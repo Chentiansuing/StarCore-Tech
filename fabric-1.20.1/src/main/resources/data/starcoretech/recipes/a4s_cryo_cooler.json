@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "CHC",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "starcoretech:f220b_heat_core"
+    },
+    "C": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "H": {
+      "item": "starcoretech:f220b_cooler"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_cryo_cooler",
+    "count": 1
+  }
+}

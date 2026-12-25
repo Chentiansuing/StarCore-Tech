@@ -72,7 +72,8 @@ public final class Fluid220bBlocks {
     public static boolean isFluid(Block b) {
         return b == PIPE || b == TANK || b == VALVE || b == PUMP || b == GAUGE || b == FILTER
                 || b == BOILER || b == TURBINE || b == CONDENSER || b == MIXER || b == COOLER
-                || b == DISPENSER;
+                || b == DISPENSER
+                || b == com.owner.techdemo.a4space.A4Blocks.PROPELLANT_TANK; // 1.3 Alpha 4 推进剂储罐
     }
 
     public static final class TankBlock extends MachineBlock<TankBlockEntity> {

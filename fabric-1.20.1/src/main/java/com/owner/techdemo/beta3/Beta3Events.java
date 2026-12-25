@@ -21,16 +21,16 @@ public final class Beta3Events {
 
     public static void register() {
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("beta3")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("beta3")
                     .then(literal("help").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§b=== Beta 3 核能与公司 ==="), false);
-                        p.sendMessage(Text.literal("§7/beta3 reactor §f- 查看核反应堆状态"), false);
-                        p.sendMessage(Text.literal("§7/beta3 corp §f- 查看公司状态"), false);
-                        p.sendMessage(Text.literal("§7/beta3 rods <0-100> §f- 调整控制棒"), false);
-                        p.sendMessage(Text.literal("§7/beta3 fuel <数量> §f- 加注核燃料"), false);
-                        p.sendMessage(Text.literal("§7/beta3 deposit <数量> §f- 存入公司代币"), false);
-                        p.sendMessage(Text.literal("§7/beta3 hire <数量> §f- 雇佣员工"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta3 reactor §f- 查看核反应堆状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta3 corp §f- 查看公司状态"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta3 rods <0-100> §f- 调整控制棒"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta3 fuel <数量> §f- 加注核燃料"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta3 deposit <数量> §f- 存入公司代币"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain beta3 hire <数量> §f- 雇佣员工"), false);
                         return 1;
                     }))
                     .then(literal("reactor").executes(ctx -> {

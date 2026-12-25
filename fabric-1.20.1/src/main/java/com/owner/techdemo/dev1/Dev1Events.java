@@ -16,14 +16,14 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Dev1Events {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("dev")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("dev")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Dev 1.0 build221a · 开发者工具集 ==="), false);
-                    p.sendMessage(Text.literal("§7/dev status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/dev api §f- API 版本与接入说明"), false);
-                    p.sendMessage(Text.literal("§7/dev power <n> §f- 控制器功率"), false);
-                    p.sendMessage(Text.literal("§7/dev rpm <n> §f- 马达转速"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain dev status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain dev api §f- API 版本与接入说明"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain dev power <n> §f- 控制器功率"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain dev rpm <n> §f- 马达转速"), false);
                     return 1;
                 }))
                 .then(literal("api").executes(c -> {

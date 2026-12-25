@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:f220b_gauge_glass"
+    },
+    "C": {
+      "item": "starcoretech:a3i_nav_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_earth_observer",
+    "count": 1
+  }
+}

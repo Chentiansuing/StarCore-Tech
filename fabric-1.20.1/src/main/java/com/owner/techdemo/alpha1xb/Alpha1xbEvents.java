@@ -27,19 +27,19 @@ public final class Alpha1xbEvents {
     public static void register() {
         // 一键跳转 GitHub：命令 + 聊天可点击链接
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("github").executes(ctx -> {
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("github").executes(ctx -> {
                 sendGithubLink(ctx.getSource().getPlayerOrThrow());
                 return 1;
             }));
-            dispatcher.register(literal("b110")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("b110")
                     .then(literal("help").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         p.sendMessage(Text.literal("§b=== build 110a 命令 ==="), false);
-                        p.sendMessage(Text.literal("§7/github §f- 一键跳转 GitHub（可点击链接）"), false);
-                        p.sendMessage(Text.literal("§7/b110 random <间隔> §f- 红石随机器间隔"), false);
-                        p.sendMessage(Text.literal("§7/b110 repeater <延迟> §f- 红石中转器延迟"), false);
-                        p.sendMessage(Text.literal("§7/b110 chest §f- 铁箱子占用格数"), false);
-                        p.sendMessage(Text.literal("§7/b110 stats §f- 机器统计"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain github §f- 一键跳转 GitHub（可点击链接）"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain b110 random <间隔> §f- 红石随机器间隔"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain b110 repeater <延迟> §f- 红石中转器延迟"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain b110 chest §f- 铁箱子占用格数"), false);
+                        p.sendMessage(Text.literal("§7/starcoremain b110 stats §f- 机器统计"), false);
                         return 1;
                     }))
                     .then(literal("random").then(argument("ticks", IntegerArgumentType.integer(1,200)).executes(ctx -> {

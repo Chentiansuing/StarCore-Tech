@@ -15,15 +15,15 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha1gEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("network")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("network")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Build 379a: 智能存储网络 ==="), false);
-                    p.sendMessage(Text.literal("§7/network status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/network channels <n> §f- 存储核心频道"), false);
-                    p.sendMessage(Text.literal("§7/network tier <n> §f- 驱动器等级"), false);
-                    p.sendMessage(Text.literal("§7/network speed <n> §f- 合成核心速度"), false);
-                    p.sendMessage(Text.literal("§7/network channel <n> §f- 路由频道"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain network status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain network channels <n> §f- 存储核心频道"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain network tier <n> §f- 驱动器等级"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain network speed <n> §f- 合成核心速度"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain network channel <n> §f- 路由频道"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

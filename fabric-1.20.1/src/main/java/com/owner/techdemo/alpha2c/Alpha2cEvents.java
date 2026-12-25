@@ -15,15 +15,15 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha2cEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("quantum")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("quantum")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Alpha2 build103a: 量子存储与物质压缩 ==="), false);
-                    p.sendMessage(Text.literal("§7/quantum status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/quantum factor <n> §f- 物质压缩倍率"), false);
-                    p.sendMessage(Text.literal("§7/quantum ratio <n> §f- 虚空压缩比"), false);
-                    p.sendMessage(Text.literal("§7/quantum phase <n> §f- 相位调节"), false);
-                    p.sendMessage(Text.literal("§7/quantum tier <n> §f- 量子驱动器等级"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain quantum status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain quantum factor <n> §f- 物质压缩倍率"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain quantum ratio <n> §f- 虚空压缩比"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain quantum phase <n> §f- 相位调节"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain quantum tier <n> §f- 量子驱动器等级"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "STS",
+    "CBC",
+    "STS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "T": {
+      "item": "starcoretech:a3i_aviation_alloy"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "B": {
+      "item": "starcoretech:a2f_bus_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_launch_pad",
+    "count": 1
+  }
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarCore Tech · 星核工业 — Minecraft 1.20.1 Fabric 大型科技模组</title>
+<meta name="description" content="StarCore Tech 星核工业：四网联调、SI 工程计量、独有科技树、可驾驶载具与航天轨道工业。Minecraft 1.20.1 Fabric 模组官网。">
+<link rel="icon" href="assets/logo.png">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <img src="assets/logo.png" alt="StarCore Tech 图标">
+      <span><strong>StarCore Tech</strong><small>星核工业 · 1.20.1 Fabric</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#features">系统</a>
+      <a href="#download">下载</a>
+      <a href="#commands">命令</a>
+      <a href="#timeline">版本</a>
+      <a href="#modrinth">Modrinth</a>
+    </nav>
+    <a class="btn btn-sm btn-primary" href="#download">获取模组 ↓</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-badges">
+      <span class="badge badge-live">v1.3-alpha4.1</span>
+      <span class="badge">Minecraft 1.20.1</span>
+      <span class="badge">Fabric Loader 0.15.11</span>
+      <span class="badge badge-soft">Java 17</span>
+    </div>
+    <h1>把 <span class="grad">整条工业文明</span><br>装进你的世界</h1>
+    <p class="hero-sub">从插座里的第一安培电流，到 200 km 近地轨道的第一颗卫星。<br>
+      StarCore Tech 用真实 SI 量纲、四网物料守恒与独有科技树，把 Minecraft 变成一座可运转的工程系统。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="downloads/starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar" download>
+        ⬇ 下载 v1.3-alpha4.1 <small>(3.3 MB)</small>
+      </a>
+      <a class="btn btn-ghost btn-lg" href="downloads/smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar" download>
+        ⬇ 必需前置 SSAA 1.1-beta1 <small>(64 KB)</small>
+      </a>
+    </div>
+    <div class="alert">
+      <span class="alert-icon">⚠</span>
+      <div><strong>硬前置警告：</strong>必须先安装 <a href="https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1" target="_blank" rel="noopener">SMTP Server API Addon 1.1-beta1</a>。缺少前置库时模组会<strong>直接崩溃、拒绝启动</strong>——这是刻意设计，不是故障。</div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>809</b><span>方块 / 物品</span></div>
+      <div class="stat"><b>995</b><span>配方</span></div>
+      <div class="stat"><b>45</b><span>命令组 → /starcoremain</span></div>
+      <div class="stat"><b>12</b><span>独有科技</span></div>
+    </div>
+  </section>
+
+  <section class="showcase" aria-label="模组展示">
+    <div class="showcase-grid">
+      <figure><img src="assets/gallery/01-fusion-particles-152a.png" alt="聚变粒子装置"><figcaption>聚变与高能粒子</figcaption></figure>
+      <figure><img src="assets/gallery/02-quantum-storage-103a.png" alt="量子存储阵列"><figcaption>量子存储集群</figcaption></figure>
+      <figure><img src="assets/gallery/03-computing-network.png" alt="计算网络"><figcaption>计算与网络拓扑</figcaption></figure>
+      <figure><img src="assets/gallery/gameplay-171a-world.png" alt="游戏内世界实景"><figcaption>游戏内实景</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="section-head">
+      <span class="eyebrow">SYSTEMS / 工程系统</span>
+      <h2>不是贴图，是<span class="grad">会算账的机器</span></h2>
+      <p>每一条线路、每一焦耳热量、每一升推进剂都参与求解。四网真实耦合，拒绝空壳方块。</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="ico">⚡</div><h3>市电与电力网</h3><p>220 V 母线电压、电流与功率求解，分级线损、变压器降压、16 A 断路器过流跳闸、蓄电池充放电与 kWh 计量。</p><span class="tag">MainsGrid</span></article>
+      <article class="card"><div class="ico">💧</div><h3>流体与蒸汽</h3><p>按面连通、分流体、多源压力与管损；水→蒸汽→轮机发电→冷凝回水闭环，物料守恒可查。</p><span class="tag">FluidGrid</span></article>
+      <article class="card"><div class="ico">🔥</div><h3>热工冶金与化工</h3><p>°C / kJ 温度场求解，最高温松弛 + 管损；电弧炉 1350 °C、感应炉、热交换器、热电发电、蒸馏塔。</p><span class="tag">ThermalGrid</span></article>
+      <article class="card"><div class="ico">🏭</div><h3>工厂总控与四网联调</h3><p>工厂域 BFS 采样四网，动态行情驱动产线配额，优先继电器切市电；世界级库存账本、订单与工资结算。</p><span class="tag">FactoryGrid</span></article>
+      <article class="card"><div class="ico">📐</div><h3>统一 SI 工程单位</h3><p>V / A / kW / kWh / Pa / °C / N·m / RPM / m/s / kg / mB / L 全量纲贯通，公式与仪表读数同源。</p><span class="tag">Units</span></article>
+      <article class="card"><div class="ico">🧬</div><h3>独有科技树</h3><p>12 项 1.3 专属科技；RP 只能由研究装置真实消耗 8 kW 市电产出（1.6 kWh = 1 RP），RP + 企业币双重门控。</p><span class="tag">A3Tech</span></article>
+      <article class="card"><div class="ico">🚗</div><h3>可驾驶汽车与飞机</h3><p>900 kg / 450 N·m / 118 kW 地面汽车；650 kg / 10 m² 翼面积飞机，真实驱动力、升力、失速与电芯消耗。</p><span class="tag">A3 Vehicles</span></article>
+      <article class="card"><div class="ico">🚀</div><h3>航天与轨道工业</h3><p>齐奥尔科夫斯基火箭方程、760 kN 液体火箭、推进剂流体网、低温抽热制冷、开普勒轨道卫星与载荷合同。</p><span class="tag">A4 Space</span></article>
+      <article class="card"><div class="ico">💰</div><h3>经济学与自动化</h3><p>世界级账本、9 种商品动态行情、交易税、信贷利息、拍卖挂单、国库分红，以及自动采掘/收割/分拣/压缩/离心。</p><span class="tag">EconLedger</span></article>
+    </div>
+  </section>
+
+  <section id="download" class="section alt">
+    <div class="section-head">
+      <span class="eyebrow">DOWNLOAD / 获取构建</span>
+      <h2>两个 jar，<span class="grad">缺一不可</span></h2>
+      <p>本站直接提供当前构建与硬前置库；也可从 GitHub Releases 获取。Modrinth 审核通过后会自动同步状态。</p>
+    </div>
+    <div class="dl-grid">
+      <div class="dl-card dl-main">
+        <div class="dl-top"><span class="pill pill-green">主模组 · 最新</span><span>v1.3-alpha4.1</span></div>
+        <h3>StarCore Tech</h3>
+        <p>统一命令入口 /starcoremain 与航天轨道工业。809 方块/物品 · 995 配方。</p>
+        <a class="btn btn-primary" href="downloads/starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar" download>⬇ 直接下载 jar</a>
+        <a class="link" href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha4.1" target="_blank" rel="noopener">GitHub Release ↗</a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-top"><span class="pill pill-amber">必须安装</span><span>v1.1-beta1</span></div>
+        <div class="dl-prereq"><img src="assets/ssaa-icon.png" alt="SSAA 图标"><div><h3>SMTP Server API Addon</h3><small>独立前置库</small></div></div>
+        <p>EHLO/AUTH 协商与 OAuth2、严格 JSON 原子队列、富邮件/附件 API、失败分类与取消。不装它，SCT 1.3 会崩溃。</p>
+        <a class="btn btn-outline" href="downloads/smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar" download>⬇ 下载前置 jar</a>
+        <a class="link" href="https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1" target="_blank" rel="noopener">GitHub Release ↗</a>
+      </div>
+    </div>
+    <div class="install">
+      <h3>安装步骤</h3>
+      <ol>
+        <li>安装 <a href="https://fabricmc.net/use/" target="_blank" rel="noopener">Fabric Loader 0.15.11</a>（Minecraft 1.20.1，Java 17）。</li>
+        <li>把 <code>smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar</code> 和 <code>starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar</code> 一起放入 <code>.minecraft/mods</code>。</li>
+        <li>启动游戏，进入世界后输入 <code>/starcoremain help</code> 查看完整命令目录；按 <b>P</b> 打开前置库配置界面。</li>
+      </ol>
+    </div>
+    <details class="history">
+      <summary>历史构建归档（GitHub Releases）</summary>
+      <div class="history-list">
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha3" target="_blank" rel="noopener">v1.3-alpha3 · SI 单位 / 科技树 / 载具装配</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha2" target="_blank" rel="noopener">v1.3-alpha2 · 四网联调与工厂总控</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m2-interim-alpha3-301a" target="_blank" rel="noopener">301a · 热工冶金与化工精炼</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m2-interim-alpha2-220b" target="_blank" rel="noopener">220b · 流体与蒸汽系统</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m1-interim-alpha2-build177a" target="_blank" rel="noopener">177a · 经济学系统</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m1-interim-alpha2-build113a" target="_blank" rel="noopener">113a · 市电二期</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha-m1-interim-alpha2-build58z" target="_blank" rel="noopener">58z · 市电一期</a>
+        <a href="https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1" target="_blank" rel="noopener">v1.2.1 · 历史稳定版</a>
+      </div>
+    </details>
+  </section>
+
+  <section id="commands" class="section">
+    <div class="section-head">
+      <span class="eyebrow">COMMANDS / 唯一命令入口</span>
+      <h2>一切命令，收拢于 <code class="inline-code">/starcoremain</code></h2>
+      <p>Alpha 4.1 起全项目命令统一挂载到同一棵命令树；同名子树递归合并，后续新功能也全部往这里加。</p>
+    </div>
+    <div class="cmd-box">
+      <div class="cmd-bar"><span>/starcoremain</span><input id="cmdFilter" type="search" placeholder="筛选命令，例如 space / tech / econ / factory ..." aria-label="筛选命令"></div>
+      <div id="cmdList" class="cmd-list"></div>
+      <p class="cmd-hint">提示：也可使用 <code>/starcoremain help</code>、<code>list</code>、<code>search &lt;关键词&gt;</code>、<code>stats</code>、<code>version</code>、<code>modules</code>。</p>
+    </div>
+  </section>
+
+  <section id="timeline" class="section alt">
+    <div class="section-head">
+      <span class="eyebrow">RELEASES / 版本历程</span>
+      <h2>从原型到<span class="grad">近地轨道</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item current"><span class="tl-dot"></span><div><b>v1.3-alpha4.1</b><small>2026-12-26</small><p>统一命令入口 /starcoremain + 航天轨道工业：45 组命令合并、火箭方程、可驾驶液体火箭、开普勒卫星与轨道载荷合同。</p></div></div>
+      <div class="tl-item"><span class="tl-dot"></span><div><b>v1.3-alpha3</b><small>2026-12-25</small><p>统一 SI 计量单位、8 项独有科技树首发（Alpha 4 扩至 12 项）、可驾驶汽车与飞机、4 级装配流水线、6 实用机器。</p></div></div>
+      <div class="tl-item"><span class="tl-dot"></span><div><b>v1.3-alpha2</b><small>2026-12-24</small><p>四网联调、工厂总线与调度器、世界级库存账本、订单结算与安全联锁。</p></div></div>
+      <div class="tl-item"><span class="tl-dot"></span><div><b>301a / 220b / 177a / 113a / 58z</b><small>2026-12-21 ~ 24</small><p>热工冶金与化工、流体蒸汽、经济学、市电二期与市电一期，逐层搭起四网物理求解。</p></div></div>
+      <div class="tl-item"><span class="tl-dot"></span><div><b>v1.2.1</b><small>2026-12-20</small><p>1.2 稳定线正式收官：配置菜单、联系作者、无线能量、智能物流、核电与太空纪元。</p></div></div>
+    </div>
+  </section>
+
+  <section id="modrinth" class="section">
+    <div class="section-head">
+      <span class="eyebrow">MODRINTH / 上架状态</span>
+      <h2>安静等待<span class="grad">审核完成</span></h2>
+      <p>我们只读取公开 API 状态，不催促审核。页面会自动探测两个项目是否已公开。</p>
+    </div>
+    <div class="mr-grid">
+      <div class="mr-card" id="mr-sct">
+        <div class="mr-head"><img src="assets/logo.png" alt=""><div><b>StarCore Tech</b><small>starcore-technology</small></div><span class="mr-state">检测中…</span></div>
+        <p class="mr-desc">主模组在 Modrinth 的公开状态。审核尚未通过时 API 返回 404 属于正常现象。</p>
+        <a class="link" href="https://modrinth.com/mod/starcore-technology" target="_blank" rel="noopener">Modrinth 项目页 ↗</a>
+      </div>
+      <div class="mr-card" id="mr-ssaa">
+        <div class="mr-head"><img src="assets/ssaa-icon.png" alt=""><div><b>SMTP Server API Addon</b><small>smtp-server-api-addon</small></div><span class="mr-state">检测中…</span></div>
+        <p class="mr-desc">硬前置库在 Modrinth 的公开状态。审核通过后即可直接通过 Modrinth 安装依赖。</p>
+        <a class="link" href="https://modrinth.com/mod/smtp-server-api-addon" target="_blank" rel="noopener">Modrinth 项目页 ↗</a>
+      </div>
+    </div>
+    <div class="mr-note">状态说明：<span id="mr-time">—</span> 查询于浏览器本地；若网络受限会显示「未能查询」，不影响 GitHub 与本站直链下载。</div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="f-brand"><img src="assets/logo.png" alt=""><b>StarCore Tech · 星核工业</b></div>
+      <p>纯科技方向的 Minecraft 1.20.1 Fabric 大型模组。所有计量、物料与轨道计算均基于真实公式。</p>
+    </div>
+    <div class="f-links">
+      <a href="https://github.com/Chentiansuing/StarCore-Tech" target="_blank" rel="noopener">GitHub 主仓库 ↗</a>
+      <a href="https://github.com/Chentiansuing/SMTP-Server-API-Addon" target="_blank" rel="noopener">前置库仓库 ↗</a>
+      <a href="https://modrinth.com/mod/starcore-technology" target="_blank" rel="noopener">Modrinth ↗</a>
+      <a href="mailto:abcdefgabcdefg2026@yeah.net">联系作者 ✉</a>
+    </div>
+  </div>
+  <div class="footer-bottom">v1.3-alpha4.1 · Minecraft 1.20.1 Fabric · 由软糯香甜的小蛋糕烘焙维护 喵</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

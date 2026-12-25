@@ -32,7 +32,7 @@ public final class Alpha1Events {
 
         // === 命令 /starcore ===
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(literal("starcore")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("starcore")
                     .then(literal("info").executes(ctx -> {
                         ServerCommandSource src = ctx.getSource();
                         src.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.display()));
@@ -78,15 +78,14 @@ public final class Alpha1Events {
                     .then(com.owner.techdemo.command.UnifiedCommands.versionNode())
                     .then(com.owner.techdemo.command.UnifiedCommands.modulesNode())
             );
-            // build191a: 短别名 /sc
-            com.owner.techdemo.command.UnifiedCommands.registerAlias();
+            // 1.3 Alpha 4.1: 所有命令统一收拢到 /starcoremain
         });
 
         // === 更新通知 ===
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             if (Alpha1Config.enableUpdateNotification) {
                 handler.player.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.VERSION
-                        + " 已加载 — 输入 /starcore help 查看命令"), false);
+                        + " 已加载 — 输入 /starcoremain help 查看命令"), false);
             }
         });
 

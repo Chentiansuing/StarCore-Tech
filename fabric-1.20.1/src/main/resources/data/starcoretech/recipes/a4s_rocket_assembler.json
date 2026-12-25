@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "CSC",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:a3i_aviation_alloy"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a4s_rocket_assembler",
+    "count": 1
+  }
+}

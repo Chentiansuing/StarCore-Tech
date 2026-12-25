@@ -15,14 +15,14 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha1fEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("chemistry")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("chemistry")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Build 302a: 矿石深加工与化工 ==="), false);
-                    p.sendMessage(Text.literal("§7/chemistry status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/chemistry inject <n> §f- 向溶液槽注入流体"), false);
-                    p.sendMessage(Text.literal("§7/chemistry extract <n> §f- 从溶液槽抽取流体"), false);
-                    p.sendMessage(Text.literal("§7/chemistry ratio <n> §f- 流体混合器配比"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain chemistry status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain chemistry inject <n> §f- 向溶液槽注入流体"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain chemistry extract <n> §f- 从溶液槽抽取流体"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain chemistry ratio <n> §f- 流体混合器配比"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

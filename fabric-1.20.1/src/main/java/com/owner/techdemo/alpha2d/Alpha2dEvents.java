@@ -15,15 +15,15 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha2dEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("fusion")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("fusion")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Alpha2 build152a: 聚变能源与粒子物理 ==="), false);
-                    p.sendMessage(Text.literal("§7/fusion status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/fusion current <n> §f- 磁线圈电流"), false);
-                    p.sendMessage(Text.literal("§7/fusion efficiency <n> §f- 聚变发电机效率"), false);
-                    p.sendMessage(Text.literal("§7/fusion luminosity <n> §f- 对撞机亮度"), false);
-                    p.sendMessage(Text.literal("§7/fusion intensity <n> §f- 中子束强度"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain fusion status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain fusion current <n> §f- 磁线圈电流"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain fusion efficiency <n> §f- 聚变发电机效率"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain fusion luminosity <n> §f- 对撞机亮度"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain fusion intensity <n> §f- 中子束强度"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

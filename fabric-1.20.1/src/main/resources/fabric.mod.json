@@ -16,7 +16,8 @@
     ],
     "client": [
       "com.owner.techdemo.ponder.TechDemoClient",
-      "com.owner.techdemo.a3industry.client.A3Client"
+      "com.owner.techdemo.a3industry.client.A3Client",
+      "com.owner.techdemo.a4space.client.A4Client"
     ]
   },
   "mixins": [

@@ -43,12 +43,12 @@ public final class ControlEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("ctl")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("ctl")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1.1 · 中央监控台 ==="), false);
-                    p.sendMessage(Text.literal("§7/ctl status §f- 控制台汇总（能量/蒸汽/转速）"), false);
-                    p.sendMessage(Text.literal("§7/ctl radius <4-24> §f- 调整扫描半径"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain ctl status §f- 控制台汇总（能量/蒸汽/转速）"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain ctl radius <4-24> §f- 调整扫描半径"), false);
                     p.sendMessage(Text.literal("§7右击控制台 §f- 打开真 GUI 仪表盘"), false);
                     return 1;
                 }))

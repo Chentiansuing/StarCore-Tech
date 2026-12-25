@@ -25,7 +25,7 @@ public final class Alpha2Events {
     public static void register() {
         // === 命令 /network ===
         CommandRegistrationCallback.EVENT.register((dispatcher, ra, env) -> {
-            dispatcher.register(literal("network")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("network")
                     .then(literal("scan").executes(ctx -> {
                         PlayerEntity p = ctx.getSource().getPlayerOrThrow();
                         net.minecraft.util.math.BlockPos pos = p.getBlockPos();

@@ -15,16 +15,16 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha2bEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("compute")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("compute")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Alpha2 build51a: 计算机与数据处理 ==="), false);
-                    p.sendMessage(Text.literal("§7/compute status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/compute freq <n> §f- 计算核心主频"), false);
-                    p.sendMessage(Text.literal("§7/compute cores <n> §f- CPU 核心数"), false);
-                    p.sendMessage(Text.literal("§7/compute rate <n> §f- 数据处理速率"), false);
-                    p.sendMessage(Text.literal("§7/compute qubits <n> §f- 量子比特数"), false);
-                    p.sendMessage(Text.literal("§7/compute wake <0|1> §f- 机器人唤醒/休眠"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain compute status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain compute freq <n> §f- 计算核心主频"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain compute cores <n> §f- CPU 核心数"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain compute rate <n> §f- 数据处理速率"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain compute qubits <n> §f- 量子比特数"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain compute wake <0|1> §f- 机器人唤醒/休眠"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

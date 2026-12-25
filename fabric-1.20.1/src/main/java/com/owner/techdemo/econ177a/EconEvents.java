@@ -246,15 +246,15 @@ public final class EconEvents {
 
     private static void registerCommands() {
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(literal("econ")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("econ")
                 .executes(ctx -> {
                     ServerCommandSource src = ctx.getSource();
                     send(src, "§b=== 星核经济学 · build 177a ===");
-                    send(src, "§7/econ balance §f- 余额/债务/信用分");
-                    send(src, "§7/econ pay <玩家> <数量> §f- 转账");
-                    send(src, "§7/econ price §f- 全部商品行情");
-                    send(src, "§7/econ select <商品ID> §f- 设置交易所选中商品");
-                    send(src, "§7/econ rank §f- 富豪榜  §7/econ treasury §f- 国库");
+                    send(src, "§7/starcoremain econ balance §f- 余额/债务/信用分");
+                    send(src, "§7/starcoremain econ pay <玩家> <数量> §f- 转账");
+                    send(src, "§7/starcoremain econ price §f- 全部商品行情");
+                    send(src, "§7/starcoremain econ select <商品ID> §f- 设置交易所选中商品");
+                    send(src, "§7/starcoremain econ rank §f- 富豪榜  §7/starcoremain econ treasury §f- 国库");
                     return 1;
                 })
                 .then(literal("balance").executes(ctx -> {

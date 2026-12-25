@@ -87,7 +87,7 @@ public final class A3Events {
         });
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registry, env) -> {
-            dispatcher.register(literal("units")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("units")
                     .executes(ctx -> {
                         for (String line : Units.table()) ctx.getSource().sendMessage(Text.literal(line));
                         return 1;
@@ -133,11 +133,18 @@ public final class A3Events {
                         return 1;
                     })));
 
-            dispatcher.register(literal("tech")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("tech")
                     .executes(ctx -> {
-                        ServerWorld sw = ctx.getSource().getWorld();
-                        for (String line : A3Tech.get(sw).list()) ctx.getSource().sendMessage(Text.literal(line));
-                        return 1;
+                        try {
+                            ServerCommandSource src = ctx.getSource();
+                            ServerWorld sw = src.getWorld();
+                            if (sw == null) sw = src.getServer().getWorld(net.minecraft.world.World.OVERWORLD);
+                            for (String line : A3Tech.get(sw).list()) src.sendMessage(Text.literal(line));
+                            return 1;
+                        } catch (Throwable t) {
+                            t.printStackTrace();
+                            throw t;
+                        }
                     })
                     .then(literal("unlock")
                             .then(argument("id", IntegerArgumentType.integer(0, A3Tech.COUNT - 1))
@@ -153,7 +160,7 @@ public final class A3Events {
                                         return 1;
                                     }))));
 
-            dispatcher.register(literal("a3")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("a3")
                     .then(literal("recipes").executes(ctx -> {
                         for (A3Recipes.AssemblyRecipe r : A3Recipes.ASSEMBLY) {
                             StringBuilder in = new StringBuilder();

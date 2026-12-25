@@ -53,13 +53,13 @@ public final class SteamPowerEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("steam")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("steam")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== 1.2 Beta 1 build64a · 蒸汽动力闭环 ==="), false);
                     p.sendMessage(Text.literal("§7流程 §f锅炉(燃料→蒸汽) → 蒸汽管道 → 轮机(蒸汽→电) → 冷凝器(蒸汽→水)"), false);
-                    p.sendMessage(Text.literal("§7/steam status §f- 脚下设备状态"), false);
-                    p.sendMessage(Text.literal("§7/steam inject <n> §f- 给脚下设备注入蒸汽（调试）"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain steam status §f- 脚下设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain steam inject <n> §f- 给脚下设备注入蒸汽（调试）"), false);
                     p.sendMessage(Text.literal("§7右击锅炉 §f- 加煤/炭/原木燃料；右击其他设备看状态"), false);
                     return 1;
                 }))

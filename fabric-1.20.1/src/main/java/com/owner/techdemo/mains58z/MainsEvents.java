@@ -136,13 +136,13 @@ public final class MainsEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(literal("mains")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("mains")
                 .executes(ctx -> {
                     ServerCommandSource src = ctx.getSource();
                     send(src, "§b=== 市电系统 · build 58z ===");
-                    send(src, "§7/mains status §f- 附近回路状态（电压/电流/功率/电源/负载）");
-                    send(src, "§7/mains nodes  §f- 回路方块统计");
-                    send(src, "§7/mains reset  §f- 复位附近跳闸的断路器");
+                    send(src, "§7/starcoremain mains status §f- 附近回路状态（电压/电流/功率/电源/负载）");
+                    send(src, "§7/starcoremain mains nodes  §f- 回路方块统计");
+                    send(src, "§7/starcoremain mains reset  §f- 复位附近跳闸的断路器");
                     send(src, "§7右键各设备 §f- 查看读数/开关（潜行右键电表·配电箱清零）");
                     return 1;
                 })
@@ -150,7 +150,7 @@ public final class MainsEvents {
                     ServerCommandSource src = ctx.getSource();
                     BlockPos p = findNearestMains(src);
                     if (p == null) { send(src, "§c附近 8 格内没有市电设备"); return 0; }
-                    MainsGrid.Grid g = MainsGrid.at(src.getWorld(), p);
+                    MainsGrid.Grid g = MainsGrid.at(worldOf(src), p);
                     send(src, "§b=== 回路状态 ===");
                     send(src, "§7母线电压 §f" + fmt(g.busVoltage) + " V §7· 电流 §f" + fmt(g.current) + " A §7· 功率 §f" + fmt(g.powerW) + " W");
                     send(src, "§7供电能力 §f" + fmt(g.supplyA) + " A §7· 负载需求 §f" + fmt(g.demandA) + " A §7· 电源 " + g.sourceCount + " · 负载 " + g.loadCount);
@@ -162,10 +162,10 @@ public final class MainsEvents {
                     ServerCommandSource src = ctx.getSource();
                     BlockPos p = findNearestMains(src);
                     if (p == null) { send(src, "§c附近 8 格内没有市电设备"); return 0; }
-                    MainsGrid.Grid g = MainsGrid.at(src.getWorld(), p);
+                    MainsGrid.Grid g = MainsGrid.at(worldOf(src), p);
                     Map<Block, Integer> counts = new HashMap<>();
                     for (BlockPos n : g.nodes) {
-                        Block b = src.getWorld().getBlockState(n).getBlock();
+                        Block b = worldOf(src).getBlockState(n).getBlock();
                         counts.merge(b, 1, Integer::sum);
                     }
                     StringBuilder sb = new StringBuilder("§b回路方块 " + g.nodes.size() + " 个: ");
@@ -179,10 +179,10 @@ public final class MainsEvents {
                     ServerCommandSource src = ctx.getSource();
                     BlockPos p = findNearestMains(src);
                     if (p == null) { send(src, "§c附近 8 格内没有市电设备"); return 0; }
-                    MainsGrid.Grid g = MainsGrid.at(src.getWorld(), p);
+                    MainsGrid.Grid g = MainsGrid.at(worldOf(src), p);
                     int n = 0;
                     for (BlockPos bp : g.breakers) {
-                        if (src.getWorld().getBlockEntity(bp) instanceof BreakerBlockEntity br && br.isTripped()) {
+                        if (worldOf(src).getBlockEntity(bp) instanceof BreakerBlockEntity br && br.isTripped()) {
                             br.reset();
                             n++;
                         }
@@ -210,8 +210,13 @@ public final class MainsEvents {
         else if (g.sourceCount == 0) msg(player, "§7无电源（请放置交流发电机并加燃料，或用逆变器接红石）");
     }
 
+    private static ServerWorld worldOf(ServerCommandSource src) {
+        ServerWorld w = src.getWorld();
+        return w != null ? w : src.getServer().getWorld(net.minecraft.world.World.OVERWORLD);
+    }
+
     private static BlockPos findNearestMains(ServerCommandSource src) {
-        ServerWorld world = src.getWorld();
+        ServerWorld world = worldOf(src);
         BlockPos c = BlockPos.ofFloored(src.getPosition());
         BlockPos best = null;
         double bestD = Double.MAX_VALUE;

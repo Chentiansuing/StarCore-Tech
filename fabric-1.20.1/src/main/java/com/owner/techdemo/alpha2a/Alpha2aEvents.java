@@ -15,15 +15,15 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha2aEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("grid")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("grid")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Alpha2 build15a: 智能电网 ==="), false);
-                    p.sendMessage(Text.literal("§7/grid status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/grid ratio <n> §f- 变压器变比"), false);
-                    p.sendMessage(Text.literal("§7/grid channels <n> §f- 分配器通道"), false);
-                    p.sendMessage(Text.literal("§7/grid limit <n> §f- 断路器阈值"), false);
-                    p.sendMessage(Text.literal("§7/grid reset §f- 复位断路器/电表"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain grid status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain grid ratio <n> §f- 变压器变比"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain grid channels <n> §f- 分配器通道"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain grid limit <n> §f- 断路器阈值"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain grid reset §f- 复位断路器/电表"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {

@@ -111,11 +111,11 @@ public final class Fluid220bEvents {
         });
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
-            dispatcher.register(literal("fluid")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("fluid")
                 .executes(ctx -> {
                     ServerCommandSource src = ctx.getSource();
                     send(src, "§b=== 流体与蒸汽系统 · build 220b ===");
-                    send(src, "§7/fluid status §f- 附近流体管网（流体/峰值压力/存量/节点）");
+                    send(src, "§7/starcoremain fluid status §f- 附近流体管网（流体/峰值压力/存量/节点）");
                     send(src, "§7右键设备 §f- 读数/开关/装桶；潜行右键开关机");
                     return 1;
                 })

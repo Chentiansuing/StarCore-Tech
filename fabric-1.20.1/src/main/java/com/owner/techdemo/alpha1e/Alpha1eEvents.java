@@ -15,16 +15,16 @@ import static net.minecraft.server.command.CommandManager.literal;
 public final class Alpha1eEvents {
     public static void register() {
         CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            d.register(literal("control")
+            com.owner.techdemo.command.StarCoreMainCommands.add(literal("control")
                 .then(literal("help").executes(c -> {
                     PlayerEntity p = c.getSource().getPlayerOrThrow();
                     p.sendMessage(Text.literal("§b=== Build 203a: 精密控制 ==="), false);
-                    p.sendMessage(Text.literal("§7/control status §f- 当前设备状态"), false);
-                    p.sendMessage(Text.literal("§7/control threshold <n> §f- 阈值开关阈值"), false);
-                    p.sendMessage(Text.literal("§7/control step <n> §f- 序列器步长(ticks)"), false);
-                    p.sendMessage(Text.literal("§7/control pattern <n> §f- 序列器位图"), false);
-                    p.sendMessage(Text.literal("§7/control interval <n> §f- 流量阀间隔"), false);
-                    p.sendMessage(Text.literal("§7/control period <n> §f- 循环周期"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain control status §f- 当前设备状态"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain control threshold <n> §f- 阈值开关阈值"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain control step <n> §f- 序列器步长(ticks)"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain control pattern <n> §f- 序列器位图"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain control interval <n> §f- 流量阀间隔"), false);
+                    p.sendMessage(Text.literal("§7/starcoremain control period <n> §f- 循环周期"), false);
                     return 1;
                 }))
                 .then(literal("status").executes(c -> {
