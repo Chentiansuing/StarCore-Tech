@@ -1,0 +1,150 @@
+package com.owner.techdemo.a3industry;
+
+import com.owner.techdemo.econ177a.EconLedger;
+import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.server.world.ServerWorld;
+import net.minecraft.text.Text;
+import net.minecraft.world.PersistentState;
+
+import java.util.Arrays;
+
+/**
+ * 1.3 Alpha 3 — StarCore Tech 独有科技树（世界级持久化）。
+ *
+ * 与旧版 1.2 「研究台」完全独立：本科技树是 1.3 四网工业化进程的专属分支，
+ * 以「研究点 RP」+「企业币」双重门控，RP 只能由研究装置真实消耗市电生成，
+ * 不可凭空获得；装配配方与载具总装严格校验前置科技。
+ */
+public final class A3Tech extends PersistentState {
+
+    public static final String KEY = "starcoretech_a3_tech";
+    public static final int COUNT = 8;
+
+    public static final String[] IDS = {
+            "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
+            "a3i_antigrav", "a3i_avionics", "a3i_fusioncell", "a3i_quantum"
+    };
+    public static final String[] NAMES = {
+            "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
+            "反重力升力场", "惯性导航与飞控", "微型聚变电芯", "量子总装总线"
+    };
+    public static final String[] DESCS = {
+            "解锁精密伺服、电控模块与车架装配台",
+            "解锁高压内燃机组与地面汽车总装",
+            "解锁电驱总成与大扭矩磁耦合传动",
+            "解锁航空合金板与飞机机身装配",
+            "解锁升力场与涡轮风扇推进",
+            "解锁惯性导航仪与自动姿态稳定",
+            "解锁聚变电芯与载具高续航供能",
+            "解锁总装龙门与飞机最终交付"
+    };
+    public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80 };
+    public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400 };
+    public static final int[][] REQUIRES = {
+            {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6}
+    };
+
+    public double rp;
+    public final boolean[] unlocked = new boolean[COUNT];
+    public double researchKwh;   // 研究装置累计耗电（kWh）
+    public int unlockCount;
+
+    public static A3Tech get(ServerWorld world) {
+        return world.getPersistentStateManager().getOrCreate(A3Tech::fromNbt, A3Tech::new, KEY);
+    }
+
+    public static A3Tech fromNbt(NbtCompound nbt) {
+        A3Tech t = new A3Tech();
+        t.rp = nbt.getDouble("rp");
+        t.researchKwh = nbt.getDouble("researchKwh");
+        t.unlockCount = nbt.getInt("unlockCount");
+        for (int i = 0; i < COUNT; i++) {
+            t.unlocked[i] = nbt.getBoolean("tech_" + i);
+        }
+        return t;
+    }
+
+    @Override
+    public NbtCompound writeNbt(NbtCompound nbt) {
+        nbt.putDouble("rp", rp);
+        nbt.putDouble("researchKwh", researchKwh);
+        nbt.putInt("unlockCount", unlockCount);
+        for (int i = 0; i < COUNT; i++) nbt.putBoolean("tech_" + i, unlocked[i]);
+        return nbt;
+    }
+
+    /** 研究装置消耗真实市电后累积 RP。 */
+    public void addRp(double amount, double kwhSpent) {
+        if (amount <= 0) return;
+        rp += amount;
+        researchKwh += Math.max(0, kwhSpent);
+        markDirty();
+    }
+
+    public boolean has(int idx) {
+        return idx >= 0 && idx < COUNT && unlocked[idx];
+    }
+
+    public boolean has(String id) {
+        int idx = idIndex(id);
+        return idx >= 0 && has(idx);
+    }
+
+    public static int idIndex(String id) {
+        for (int i = 0; i < COUNT; i++) if (IDS[i].equals(id)) return i;
+        return -1;
+    }
+
+    /** 是否所有前置科技已解锁。 */
+    public boolean prereqsMet(int idx) {
+        if (idx < 0 || idx >= COUNT) return false;
+        for (int p : REQUIRES[idx]) if (!unlocked[p]) return false;
+        return true;
+    }
+
+    /** 真实扣除 RP 与企业币解锁科技；返回消息给玩家。 */
+    public String unlock(ServerWorld world, int idx, PlayerEntity player) {
+        if (idx < 0 || idx >= COUNT) return "§c未知科技编号";
+        if (unlocked[idx]) return "§7该科技已解锁：§f" + NAMES[idx];
+        if (!prereqsMet(idx)) {
+            StringBuilder req = new StringBuilder();
+            for (int p : REQUIRES[idx]) req.append(NAMES[p]).append(" ");
+            return "§c前置科技未解锁：§f" + req;
+        }
+        if (rp < RP_COST[idx]) return "§c研究点不足：§f" + Units.fmt(rp) + " / " + RP_COST[idx] + " RP";
+        EconLedger ledger = EconLedger.get(world);
+        if (ledger.balance(player.getUuid()) < COIN_COST[idx]) {
+            return "§c企业币不足：§f" + ledger.balance(player.getUuid()) + " / " + COIN_COST[idx] + " 币";
+        }
+        rp -= RP_COST[idx];
+        ledger.withdraw(player.getUuid(), COIN_COST[idx]);
+        unlocked[idx] = true;
+        unlockCount++;
+        markDirty();
+        ledger.markDirty();
+        return "§a科技解锁成功：§f" + NAMES[idx] + " §a(" + (idx + 1) + "/" + COUNT + ")";
+    }
+
+    public String[] list() {
+        String[] out = new String[COUNT + 2];
+        out[0] = "§b=== StarCore Tech 独有科技树 §7| §f" + Units.fmt(rp) + " RP §7| 已解锁 §f" + unlockCount + "/" + COUNT;
+        for (int i = 0; i < COUNT; i++) {
+            String mark = unlocked[i] ? "§a✔" : prereqsMet(i) ? "§e○" : "§c✖";
+            String req = REQUIRES[i].length == 0 ? "无"
+                    : String.join("+", Arrays.stream(REQUIRES[i]).mapToObj(k -> NAMES[k]).toArray(String[]::new));
+            out[i + 1] = mark + " §e" + i + " §f" + NAMES[i]
+                    + " §7| " + RP_COST[i] + " RP + " + COIN_COST[i] + " 币 §7| 前置 " + req
+                    + " §8| " + DESCS[i];
+        }
+        out[COUNT + 1] = "§7/tech unlock <编号> §f- 解锁科技（需站在研究装置旁供电积累 RP）";
+        return out;
+    }
+
+    public Text statusText() {
+        return Text.literal("§b[独有科技] §f" + unlockCount + "/" + COUNT
+                + " 已解锁 §7| §f" + Units.fmt(rp) + " RP §7| 研究耗电 §f" + Units.kwh(researchKwh));
+    }
+
+    private A3Tech() {}
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "BCB",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "B": {
+      "item": "starcoretech:a2f_bus_module"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a3i_avionics_assembler",
+    "count": 1
+  }
+}

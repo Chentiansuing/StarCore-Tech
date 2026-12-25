@@ -261,6 +261,13 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.alpha2factory.Alpha2FactoryItems.register();
         com.owner.techdemo.alpha2factory.Alpha2FactoryEvents.register();
 
+        // 1.3 Alpha 3: 统一 SI 计量单位 / 独有科技树 / 可驾驶飞机汽车 / 装配流水线 / 实用机器
+        com.owner.techdemo.a3industry.A3Blocks.register();
+        com.owner.techdemo.a3industry.A3BlockEntities.register();
+        com.owner.techdemo.a3industry.A3Items.register();
+        com.owner.techdemo.a3industry.A3Entities.register();
+        com.owner.techdemo.a3industry.A3Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

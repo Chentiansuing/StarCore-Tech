@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SMS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a3i_centrifuge",
+    "count": 1
+  }
+}

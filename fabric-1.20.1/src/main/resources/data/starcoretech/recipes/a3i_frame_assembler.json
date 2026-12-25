@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "CBC",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "B": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a3i_frame_assembler",
+    "count": 1
+  }
+}

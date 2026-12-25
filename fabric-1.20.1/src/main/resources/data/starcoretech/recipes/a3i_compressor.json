@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "CMC",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a3i_compressor",
+    "count": 1
+  }
+}

@@ -2,7 +2,9 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-alpha2**（2026-12-24）——**Alpha 2 正式收官 · 四网联调与工厂总控**：8 方块（**工厂总线 / 生产调度器 / 四网遥测台 / 优先继电器 / 出货仓 / 订单终端 / 自动结算台 / 安全联锁器**）+ 3 部件 + 11 配方；`FactoryGrid` 按面 BFS 建工厂域并采样市电/流体/热工/经济四网，`FactoryStock` 世界级库存账本；按动态行情驱动产线配额经优先继电器真实改变市电导通，出货仓吸收产物自动售货、订单从库存真实扣货并结算、结算台按活跃产线从国库发工资，超温/超压/欠压/跳闸触发安全联锁；`/factory status|stock|orders`。783 方块/955 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+**最新构建：v1.3-alpha3**（2026-12-25）——**统一计量单位、独有科技与载具装配工业**：`Units` 统一 SI/IEC 量纲（V/A/W/kW/MW/J/kJ/kWh/Pa/kPa/°C/N·m/RPM/m·s⁻¹/km·h⁻¹/mB/L/kg）；8 项独有科技树 `A3Tech`（研究装置真实耗 8 kW 市电产 RP，RP + 企业币双重门控）；**可驾驶汽车与飞机实体**（900 kg / 450 N·m / 118 kW 汽车，650 kg / 10 m² 翼面积 / 180 kW 飞机，真实驱动力、升力 L=0.5ρv²SC_L、失速、电芯 kWh 消耗与 SI 仪表，右键点火钥匙生成）；4 级装配流水线（车架/动力总成/航电/总装龙门，10 条真配方）+ 6 实用机器（自动采掘/收割/分拣/压缩/离心/载具充电）+ 3 动力计量（扭矩传动轴/测功发电机/多单位仪表）；`/units`、`/tech`、`/a3`。797 方块/973 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
+
+**上一构建：v1.3-alpha2**（2026-12-24）——**Alpha 2 正式收官 · 四网联调与工厂总控**：8 方块（**工厂总线 / 生产调度器 / 四网遥测台 / 优先继电器 / 出货仓 / 订单终端 / 自动结算台 / 安全联锁器**）+ 3 部件 + 11 配方；`FactoryGrid` 按面 BFS 建工厂域并采样市电/流体/热工/经济四网，`FactoryStock` 世界级库存账本；按动态行情驱动产线配额经优先继电器真实改变市电导通，出货仓吸收产物自动售货、订单从库存真实扣货并结算、结算台按活跃产线从国库发工资，超温/超压/欠压/跳闸触发安全联锁；`/factory status|stock|orders`。783 方块/955 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
 **上一构建：v1.3-alpha-m2-interim-alpha3-301a**（2026-12-24）——**热工冶金与化工精炼系统（Alpha Milestone 2）**：12 方块（**导热管 / 热闸阀 / 蓄热器 / 高温计 / 电弧炉 / 感应炉 / 热交换器 / 热电发电机 / 淬火炉 / 合金精炼炉 / 化工反应釜 / 蒸馏塔**）+ 4 部件 + 3 新材料；`ThermalGrid` 按面求解温度场与真实 kJ 蓄热（热源注热 / 加工抽热，能量守恒），电弧炉 16A·1350°C、感应炉 12A·1050°C，热交换器水+150 kJ→高压蒸汽直连蒸汽轮机，热电发电机 220V·6A 并网；`/thermal status`。775 方块/944 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
@@ -24,11 +26,11 @@
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-alpha2`。783 方块/物品 + 955 配方。
+当前源码版本：`1.3-alpha3`。797 方块/物品 + 973 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-alpha2**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha2
+最新构建 **v1.3-alpha3**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha3
 
 **必需前置 SMTP Server API Addon 1.1-alpha3**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha3
 
@@ -36,7 +38,7 @@
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha2.jar` |
+| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha3.jar` |
 | Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha3.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
@@ -48,7 +50,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-alpha2`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-alpha3`　硬前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 
