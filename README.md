@@ -20,7 +20,7 @@
 
 **历史原型：v1.3-prototype2**（2026-12-20）——绿石扩展 + 9 类机械真功能化 + 量子计算系统（已修复 conveyor 重复注册崩溃）。
 
-**前置库（必需）：SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)，当前 `1.1-alpha3`：P 键配置 GUI + 多邮箱预设 + 邮件队列/模板/回调 + 纯 Java 自测）。**必须先装它才能启动 1.3。**
+**前置库（必需）：SMTP Server API Addon**（独立仓库 [Chentiansuing/SMTP-Server-API-Addon](https://github.com/Chentiansuing/SMTP-Server-API-Addon)，当前 `1.1-beta1`：P 键配置 GUI + 多邮箱预设 + EHLO/AUTH 协商与 OAuth2 + 富邮件/模板/批量回调 + 严格 JSON 原子落盘队列 + 失败分类与取消 API + 58 项纯 Java 自测）。**必须先装它才能启动 1.3。**
 
 **历史稳定版：v1.2.1**（2026-12-20 正式发布，性能深化 + 配置菜单 + 联系作者）。v1.2.0 完整走过 `demo → alpha → beta → rc → 正式`。
 
@@ -32,14 +32,14 @@
 
 最新构建 **v1.3-alpha3**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha3
 
-**必需前置 SMTP Server API Addon 1.1-alpha3**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-alpha3
+**必需前置 SMTP Server API Addon 1.1-beta1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1
 
 历史正式版 **v1.2.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.2.1
 
 | 版本 | jar |
 |---|---|
 | Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha3.jar` |
-| Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-alpha3.jar` |
+| Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
 依赖：Fabric Loader 0.15.11+ / Fabric API / **SMTP Server API Addon ≥1.0.0（硬前置）**。O 键打开配置菜单。绿石命令 `/greenstone`、1.3 机械命令 `/p13`。
