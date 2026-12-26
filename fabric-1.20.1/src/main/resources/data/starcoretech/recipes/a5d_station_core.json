@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "TCT",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "C": {
+      "item": "starcoretech:a3i_fusion_cell"
+    },
+    "S": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_station_core",
+    "count": 1
+  }
+}

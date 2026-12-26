@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "LCL",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "L": {
+      "item": "starcoretech:a5d_deuterium_cell"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_tritium_cell",
+    "count": 4
+  }
+}

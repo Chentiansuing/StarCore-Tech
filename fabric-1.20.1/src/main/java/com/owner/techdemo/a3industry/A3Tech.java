@@ -19,17 +19,19 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 12; // Alpha 3 首发 8 项 + Alpha 4 航天分支 4 项
+    public static final int COUNT = 16; // Alpha 3 首发 8 项 + Alpha 4 航天 4 项 + Alpha 5 深空 4 项
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
             "a3i_antigrav", "a3i_avionics", "a3i_fusioncell", "a3i_quantum",
-            "a4s_cryo", "a4s_propulsion", "a4s_guidance", "a4s_orbital"
+            "a4s_cryo", "a4s_propulsion", "a4s_guidance", "a4s_orbital",
+            "a5d_fusion", "a5d_isotope", "a5d_lifesupport", "a5d_deepspace"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
             "反重力升力场", "惯性导航与飞控", "微型聚变电芯", "量子总装总线",
-            "低温推进与深冷储存", "拉瓦尔喷管与液体火箭发动机", "惯性制导与轨道入轨控制", "卫星平台与轨道工业"
+            "低温推进与深冷储存", "拉瓦尔喷管与液体火箭发动机", "惯性制导与轨道入轨控制", "卫星平台与轨道工业",
+            "磁约束 D-T 聚变堆", "重水分离与同位素增殖", "闭环生命维持与深空通信", "离子推进与深空探测"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -43,13 +45,18 @@ public final class A3Tech extends PersistentState {
             "Alpha 4：解锁低温制冷机、推进剂储罐与液氧/液氢",
             "Alpha 4：解锁涡轮泵、拉瓦尔喷管与液体火箭总装",
             "Alpha 4：解锁制导计算机、发射台与入轨控制",
-            "Alpha 4：解锁卫星平台、测控天线与轨道载荷"
+            "Alpha 4：解锁卫星平台、测控天线与轨道载荷",
+            "Alpha 5：解锁托卡马克聚变堆、超导带材与 220 V 并网发电",
+            "Alpha 5：解锁同位素分离塔、氘/氚/氦-3 燃料棒与重水流体网",
+            "Alpha 5：解锁闭环生命维持、X 波段深空通信阵列与太空电梯锚塔",
+            "Alpha 5：解锁离子推进探测器、深空任务控制台与轨道船坞"
     };
-    public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220 };
-    public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000 };
+    public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220, 280, 260, 340, 420 };
+    public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000, 18000, 16000, 22000, 30000 };
     public static final int[][] REQUIRES = {
             {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
-            {3, 6}, {8, 1}, {9, 5}, {10, 7}
+            {3, 6}, {8, 1}, {9, 5}, {10, 7},
+            {11, 6}, {12, 11}, {12, 13}, {14, 13}
     };
 
     public double rp;

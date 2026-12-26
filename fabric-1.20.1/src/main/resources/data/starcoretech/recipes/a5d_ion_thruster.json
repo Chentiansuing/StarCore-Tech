@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X X",
+    "CSC",
+    " N "
+  ],
+  "key": {
+    "X": {
+      "item": "starcoretech:a5d_superconductor"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "N": {
+      "item": "starcoretech:a4s_nozzle"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_ion_thruster",
+    "count": 1
+  }
+}

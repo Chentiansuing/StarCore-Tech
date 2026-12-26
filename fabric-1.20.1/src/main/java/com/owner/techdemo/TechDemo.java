@@ -275,6 +275,13 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a4space.A4Entities.register();
         com.owner.techdemo.a4space.A4Events.register();
 
+        // 1.3 Alpha 5: 深空与聚变工业（托卡马克 / 同位素 / 生命维持 / 深空通信 / 太空电梯 / 离子探测器）
+        com.owner.techdemo.a5deepspace.A5Blocks.register();
+        com.owner.techdemo.a5deepspace.A5BlockEntities.register();
+        com.owner.techdemo.a5deepspace.A5Items.register();
+        com.owner.techdemo.a5deepspace.A5Entities.register();
+        com.owner.techdemo.a5deepspace.A5Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

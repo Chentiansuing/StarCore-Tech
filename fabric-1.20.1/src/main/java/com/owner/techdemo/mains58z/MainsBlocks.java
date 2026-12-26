@@ -79,7 +79,9 @@ public final class MainsBlocks {
         return b == GENERATOR || b == SOCKET || b == PLUG || b == CABLE || b == METER || b == BREAKER
                 || b == DISTBOX || b == TRANSFORMER || b == STABILIZER || b == INVERTER
                 || b == BATTERY || b == LAMP || b == HEATER
-                || com.owner.techdemo.mains113a.Mains113aBlocks.isMains(b);
+                || com.owner.techdemo.mains113a.Mains113aBlocks.isMains(b)
+                || com.owner.techdemo.a4space.A4Blocks.isA4(b) // 1.3 Alpha 4 航天设备接入市电求解器
+                || com.owner.techdemo.a5deepspace.A5Blocks.isA5(b); // 1.3 Alpha 5 深空/聚变设备接入市电求解器
     }
 
     /** 交流发电机 */

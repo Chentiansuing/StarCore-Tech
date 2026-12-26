@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "CGC",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "starcoretech:f220b_cooler"
+    },
+    "C": {
+      "item": "starcoretech:f220b_seal"
+    },
+    "G": {
+      "item": "starcoretech:f220b_gauge_glass"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_life_support",
+    "count": 1
+  }
+}

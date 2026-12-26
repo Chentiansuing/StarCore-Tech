@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "starcoretech:item/a5d_ion_thruster"
+  }
+}

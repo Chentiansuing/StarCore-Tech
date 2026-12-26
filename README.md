@@ -2,7 +2,9 @@
 
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 
-**最新构建：v1.3-alpha4.1**（2026-12-26）——**统一命令入口 `/starcoremain` 与航天轨道工业**：全项目 45 组命令收拢进唯一总入口 `/starcoremain`，同名命令树递归合并，后续新功能统一往此处挂载；`OrbitalMechanics` 全 SI 轨道力学（v=√(μ/r)、T=2π√(r³/μ)、齐奥尔科夫斯基 Δv=Isp·g0·ln(m0/mf)、F=ṁ·Isp·g0、重力转弯与气动阻力）；**可驾驶液体火箭实体**（干重 12 t / 推进剂 30 t / 海平面推力 760 kN，真实质量流逐 tick 扣推进剂，160 km 且 ≥95% 圆轨道速度自动入轨部署卫星）；**开普勒轨道卫星**（遥测中继/对地遥感/微重力实验三种载荷，耗电产数据，地面站兑现 RP/企业币）；12 方块（发射台/推进剂储罐/低温制冷机/火箭总装架/地面测控天线/任务控制台/太阳能阵列/轨道中继器/对地遥感仪/微重力实验舱/轨道升降机锚站/卫星追踪屏）+ 10 物品 + 22 配方；推进剂储罐接流体网、低温制冷机抽热网、太阳能阵列并网、载荷合同走经济账本；科技树 8 → 12 项；`/starcoremain help|list|search|version|modules|space|tech|units|mains|fluid|thermal|econ|factory|...`。809 方块/995 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
+**最新构建：v1.3-alpha5**（2026-12-26）——**深空探测与聚变能源工业**：`DeepSpaceMechanics` 全 SI 深空力学（霍曼转移 Δv 与飞行时间、地球同步轨道 r=(μT²/4π²)^(1/3)、太空电梯缆绳比强度 σ/ρ ≥ μ(1/R−1/(R+h)) ≈ 47.4 MJ/kg、D-T 聚变 17.6 MeV/反应 ≈ 471.7 MWh/mol、光行时 t=d/c、人均 O₂ 0.84 kg/d）；**D-T 聚变托卡马克**（12 kW 点火 → 8 氘棒 + 8 氚棒/循环，42% 热电 220 V 并网、58% 排热入热网）、**同位素分离塔**（重水流体网→氘/氚/氦-3）、**闭环生命维持**（O₂/水流体网 + 代谢热入热网）、**深空通信阵列**（X 波段 8.4 GHz 自由空间链路 + 光速往返握手排队）、**太空电梯锚塔**（重力势积分扣电 + 60 MJ/kg 缆绳超载保护）、轨道船坞/探测器总装台/空间站核心/小行星对接舱/任务控制台 + 超导线圈/辐射屏蔽板，共 12 方块 + 8 物品 + 20 配方；**离子推进深空探测器**（F=0.24 N、Isp=3000 s、ṁ=8.16 mg/s、P=5.88 kW，氙与电能逐 tick 真实消耗，抵达后产数据按光行时回传）；`A3Tech` 12 → 16 项；`/starcoremain deepspace hohmann|fusion|delay|recipes|probes|status`。821 方块/1015 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
+
+**上一构建：v1.3-alpha4.1**（2026-12-26）——**统一命令入口 `/starcoremain` 与航天轨道工业**：全项目 45 组命令收拢进唯一总入口 `/starcoremain`，同名命令树递归合并，后续新功能统一往此处挂载；`OrbitalMechanics` 全 SI 轨道力学（v=√(μ/r)、T=2π√(r³/μ)、齐奥尔科夫斯基 Δv=Isp·g0·ln(m0/mf)、F=ṁ·Isp·g0、重力转弯与气动阻力）；**可驾驶液体火箭实体**（干重 12 t / 推进剂 30 t / 海平面推力 760 kN，真实质量流逐 tick 扣推进剂，160 km 且 ≥95% 圆轨道速度自动入轨部署卫星）；**开普勒轨道卫星**（遥测中继/对地遥感/微重力实验三种载荷，耗电产数据，地面站兑现 RP/企业币）；12 方块（发射台/推进剂储罐/低温制冷机/火箭总装架/地面测控天线/任务控制台/太阳能阵列/轨道中继器/对地遥感仪/微重力实验舱/轨道升降机锚站/卫星追踪屏）+ 10 物品 + 22 配方；推进剂储罐接流体网、低温制冷机抽热网、太阳能阵列并网、载荷合同走经济账本；科技树 8 → 12 项；`/starcoremain help|list|search|version|modules|space|tech|units|mains|fluid|thermal|econ|factory|...`。809 方块/995 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
 
 **上一构建：v1.3-alpha3**（2026-12-25）——**统一计量单位、独有科技与载具装配工业**：`Units` 统一 SI/IEC 量纲（V/A/W/kW/MW/J/kJ/kWh/Pa/kPa/°C/N·m/RPM/m·s⁻¹/km·h⁻¹/mB/L/kg）；8 项独有科技树 `A3Tech`（研究装置真实耗 8 kW 市电产 RP，RP + 企业币双重门控）；**可驾驶汽车与飞机实体**（900 kg / 450 N·m / 118 kW 汽车，650 kg / 10 m² 翼面积 / 180 kW 飞机，真实驱动力、升力 L=0.5ρv²SC_L、失速、电芯 kWh 消耗与 SI 仪表，右键点火钥匙生成）；4 级装配流水线（车架/动力总成/航电/总装龙门，10 条真配方）+ 6 实用机器（自动采掘/收割/分拣/压缩/离心/载具充电）+ 3 动力计量（扭矩传动轴/测功发电机/多单位仪表）；`/units`、`/tech`、`/a3`。797 方块/973 配方。**⚠️ 缺少硬前置 SMTP Server API Addon 会崩溃拒绝启动。**
 
@@ -28,11 +30,13 @@
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-alpha4.1`。809 方块/物品 + 995 配方。
+当前源码版本：`1.3-alpha5`。821 方块/物品 + 1015 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-alpha4.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha4.1
+最新构建 **v1.3-alpha5**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha5
+
+上一构建 **v1.3-alpha4.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha4.1
 
 **必需前置 SMTP Server API Addon 1.1-beta1**（不装会崩溃）：https://github.com/Chentiansuing/SMTP-Server-API-Addon/releases/tag/v1.1-beta1
 
@@ -40,7 +44,8 @@
 
 | 版本 | jar |
 |---|---|
-| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar` |
+| Minecraft 1.20.1（最新构建） | `starcore-tech-fabric-1.20.1-1.3-alpha5.jar` |
+| Minecraft 1.20.1（上一构建） | `starcore-tech-fabric-1.20.1-1.3-alpha4.1.jar` |
 | Minecraft 1.20.1（必需前置库） | `smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar` |
 | Minecraft 1.20.1（历史正式） | `starcore-tech-fabric-1.20.1-1.2.1.jar` |
 
@@ -52,7 +57,7 @@
 |---|---|---|---|---|
 | `fabric-1.20.1/` | 1.20.1 | Fabric | 17 | fabric-loom 1.9 + Yarn `1.20.1+build.10` |
 
-模组 ID：`starcoretech`　最新构建：`1.3-alpha4.1`　内嵌前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
+模组 ID：`starcoretech`　最新构建：`1.3-alpha5`　内嵌前置（独立仓库）：`smtpserverapiaddon ≥1.0.0`　历史正式：`1.2.1`
 
 ## 开发进度
 

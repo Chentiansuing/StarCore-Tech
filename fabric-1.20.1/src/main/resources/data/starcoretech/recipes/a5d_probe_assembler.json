@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "CSC",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:a3i_aviation_alloy"
+    },
+    "C": {
+      "item": "starcoretech:a4s_guidance_core"
+    },
+    "S": {
+      "item": "starcoretech:a5d_superconductor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_probe_assembler",
+    "count": 1
+  }
+}

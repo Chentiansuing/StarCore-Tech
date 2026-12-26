@@ -64,6 +64,7 @@ public final class CommandRegistry {
         register("farm", "农业", "智能农场管理", "/starcoremain farm status", "");
         register("redstone", "红石", "红石逻辑与随机器控制", "/starcoremain redstone status", "");
         register("space", "太空", "太空纪元系统", "/starcoremain space status", "");
+        register("deepspace", "深空", "深空探测与聚变能源：霍曼转移、D-T 聚变、光行时与探测器", "/starcoremain deepspace", "");
         register("compute", "计算", "计算机/处理器状态", "/starcoremain compute status", "");
         register("network", "网络", "网络存储与节点管理", "/starcoremain network status", "");
         // Alpha2 系列

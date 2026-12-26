@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CSC",
+    "TFT",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "starcoretech:a5d_fusion_coil"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "T": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "F": {
+      "item": "starcoretech:a3i_fusion_cell"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_fusion_reactor",
+    "count": 1
+  }
+}

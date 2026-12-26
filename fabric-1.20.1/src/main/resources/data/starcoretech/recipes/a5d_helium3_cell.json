@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CTC",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "starcoretech:a5d_tritium_cell"
+    },
+    "T": {
+      "item": "starcoretech:a5d_superconductor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a5d_helium3_cell",
+    "count": 4
+  }
+}
