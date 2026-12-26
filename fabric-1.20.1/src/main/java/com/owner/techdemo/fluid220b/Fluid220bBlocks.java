@@ -75,7 +75,12 @@ public final class Fluid220bBlocks {
                 || b == DISPENSER
                 || b == com.owner.techdemo.a4space.A4Blocks.PROPELLANT_TANK // 1.3 Alpha 4 推进剂储罐
                 || b == com.owner.techdemo.a5deepspace.A5Blocks.ISOTOPE_SEPARATOR // 1.3 Alpha 5 同位素分离塔
-                || b == com.owner.techdemo.a5deepspace.A5Blocks.LIFE_SUPPORT; // 1.3 Alpha 5 闭环生命维持
+                || b == com.owner.techdemo.a5deepspace.A5Blocks.LIFE_SUPPORT // 1.3 Alpha 5 闭环生命维持
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.LITHOGRAPHY // 1.3 Alpha 6 超纯水
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.ETCHER // 工艺气体
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.DEPOSITION // 工艺气体
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.CMP // 超纯水
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.COOLING_MANIFOLD; // 液冷工质
     }
 
     public static final class TankBlock extends MachineBlock<TankBlockEntity> {

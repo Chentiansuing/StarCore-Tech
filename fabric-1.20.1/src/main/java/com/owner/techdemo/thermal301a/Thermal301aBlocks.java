@@ -76,7 +76,11 @@ public final class Thermal301aBlocks {
                 || b == THERMOELECTRIC || b == QUENCH_FURNACE || b == REFINERY
                 || b == CHEMICAL_REACTOR || b == DISTILLATION_TOWER
                 || b == com.owner.techdemo.a4space.A4Blocks.CRYO_COOLER // 1.3 Alpha 4 低温制冷机
-                || b == com.owner.techdemo.a5deepspace.A5Blocks.FUSION_REACTOR; // 1.3 Alpha 5 聚变托卡马克
+                || b == com.owner.techdemo.a5deepspace.A5Blocks.FUSION_REACTOR // 1.3 Alpha 5 聚变托卡马克
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.WAFER_FURNACE // 1.3 Alpha 6 晶圆热处理
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.CHIP_PACKAGER // 封装排热
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.HPC_RACK // 超算排热
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.COOLING_MANIFOLD; // 液冷抽热
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

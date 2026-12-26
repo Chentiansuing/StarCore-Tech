@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " Q ",
+    "SFS",
+    " Q "
+  ],
+  "key": {
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    },
+    "F": {
+      "item": "starcoretech:f220b_filter"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a6s_ulpa_filter",
+    "count": 2
+  }
+}

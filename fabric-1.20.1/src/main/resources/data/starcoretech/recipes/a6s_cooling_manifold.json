@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "SCS",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:f220b_seal"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "starcoretech:f220b_cooler"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a6s_cooling_manifold",
+    "count": 1
+  }
+}

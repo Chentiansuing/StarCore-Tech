@@ -282,6 +282,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a5deepspace.A5Entities.register();
         com.owner.techdemo.a5deepspace.A5Events.register();
 
+        // 1.3 Alpha 6: 半导体与超算工业（EUV 光刻 / 洁净室 / 晶圆工序链 / 先进封装 / 液冷超算）
+        com.owner.techdemo.a6semiconductor.A6Blocks.register();
+        com.owner.techdemo.a6semiconductor.A6BlockEntities.register();
+        com.owner.techdemo.a6semiconductor.A6Items.register();
+        com.owner.techdemo.a6semiconductor.A6Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

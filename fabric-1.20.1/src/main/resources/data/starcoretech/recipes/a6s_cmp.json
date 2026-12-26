@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " W ",
+    "SQS",
+    "TTT"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a6s_cmp",
+    "count": 1
+  }
+}

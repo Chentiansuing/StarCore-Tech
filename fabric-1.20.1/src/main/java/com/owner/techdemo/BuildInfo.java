@@ -1,7 +1,7 @@
 package com.owner.techdemo;
 
 /**
- * 1.3-alpha5 — 版本信息单一真相源（BuildInfo）。
+ * 1.3-alpha6 — 版本信息单一真相源（BuildInfo）。
  *
  * 所有运行时显示的版本号（命令、日志、GUI）都从此类读取，
  * 避免散落硬编码导致发布时漏改。发布新版本只需改：
@@ -11,10 +11,10 @@ package com.owner.techdemo;
 public final class BuildInfo {
 
     /** 完整版本字符串（与 fabric.mod.json 的 version 一致） */
-    public static final String VERSION = "1.3-alpha5";
+    public static final String VERSION = "1.3-alpha6";
 
     /** 阶段中文名：Demo / Alpha / Beta / Beta 1.1 / RC / 正式 / 预发布 / 原型 / 预Alpha */
-    public static final String PHASE = "Alpha 5 · 深空探测与聚变能源工业";
+    public static final String PHASE = "Alpha 6 · 半导体与超算工业";
 
     /** 目标 Minecraft 版本 */
     public static final String MC_VERSION = "1.20.1";
@@ -23,8 +23,8 @@ public final class BuildInfo {
     public static final String BRANCH = "Future-Platform";
 
     /** 内容规模（rc 稳定化统计，用于 /starcore info） */
-    public static final int BLOCKS = 821;
-    public static final int RECIPES = 1015;
+    public static final int BLOCKS = 833;
+    public static final int RECIPES = 1032;
     public static final int LANGUAGES = 8;
 
     /** 带前缀的完整显示串 */

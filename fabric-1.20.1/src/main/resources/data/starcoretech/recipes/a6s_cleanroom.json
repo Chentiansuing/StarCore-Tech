@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "Q Q",
+    "FHF",
+    "QSQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "F": {
+      "item": "starcoretech:a6s_ulpa_filter"
+    },
+    "H": {
+      "item": "starcoretech:f220b_seal"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a6s_cleanroom",
+    "count": 1
+  }
+}

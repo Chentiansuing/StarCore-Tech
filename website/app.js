@@ -1,14 +1,15 @@
 (function () {
   "use strict";
 
-  // 命令节点来自 1.3-alpha5 源码中 StarCoreMainCommands.add(literal(...)) 的真实注册
+  // 命令节点来自 1.3-alpha6 源码中 StarCoreMainCommands.add(literal(...)) 的真实注册
   var COMMANDS = [
     ["starcoremain", "核心", "唯一命令总入口（help/list/search/stats/version/modules）"],
     ["starcore", "核心", "模组信息与版本"],
     ["github", "核心", "项目地址"],
     ["space", "航天", "轨道力学 / 火箭 / 卫星 / 配方"],
     ["deepspace", "深空", "霍曼转移 / D-T 聚变 / 光行时 / 探测器"],
-    ["tech", "科技", "16 项独有科技树与解锁"],
+    ["semiconductor", "半导体", "EUV 光刻 / 泊松良率 / 芯片功耗 / 液冷 / Amdahl 集群"],
+    ["tech", "科技", "20 项独有科技树与解锁"],
     ["units", "计量", "SI/IEC 单位与实时读数"],
     ["mains", "电网", "市电回路状态 / 节点 / 复位"],
     ["fluid", "流体", "流体与蒸汽管网状态"],

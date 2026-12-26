@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "CTC",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a6s_hpc_rack",
+    "count": 1
+  }
+}

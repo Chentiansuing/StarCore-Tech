@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    "CQC",
+    " S "
+  ],
+  "key": {
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:a6s_die_tester",
+    "count": 1
+  }
+}
