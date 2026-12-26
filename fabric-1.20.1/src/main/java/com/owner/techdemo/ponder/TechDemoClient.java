@@ -75,6 +75,14 @@ public class TechDemoClient implements ClientModInitializer {
             }
             if (mc.player == null || mc.world == null || mc.currentScreen != null) { holdTicks = 0; return; }
 
+            // 键位冲突守卫：旧 options.txt 若仍把 Ponder 绑在 W（前进），
+            // 绝不让长按思索吞掉前进输入；此时直接跳过 Ponder 逻辑，等玩家改回 U 生效。
+            if (PONDER_KEY.getBoundKeyTranslationKey().equals(mc.options.forwardKey.getBoundKeyTranslationKey())) {
+                holdTicks = 0;
+                lastTargetKey = "";
+                return;
+            }
+
             // 解析当前"可思索"目标：仅手持模组物品
             String target = resolveTarget(mc);
             if (target == null) { holdTicks = 0; lastTargetKey = ""; return; }
