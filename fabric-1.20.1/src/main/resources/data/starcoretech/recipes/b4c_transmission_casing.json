@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PFP",
+    "P P",
+    "PFP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    },
+    "F": {
+      "item": "starcoretech:b4t_torque_flange"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4c_transmission_casing",
+    "count": 2
+  }
+}

@@ -300,6 +300,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.b2twin.B2Items.register();
         com.owner.techdemo.b2twin.B2Events.register();
 
+        // 1.3 Beta 4: 机械传动与热工动力
+        com.owner.techdemo.b4transmission.B4Blocks.register();
+        com.owner.techdemo.b4transmission.B4BlockEntities.register();
+        com.owner.techdemo.b4transmission.B4Items.register();
+        com.owner.techdemo.b4transmission.B4Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

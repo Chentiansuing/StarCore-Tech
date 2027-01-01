@@ -85,7 +85,8 @@ public final class Thermal301aBlocks {
                 || b == com.owner.techdemo.b1integration.B1Blocks.CDU_UNIT // Beta 1 CDU 抽热
                 || b == com.owner.techdemo.b1integration.B1Blocks.HEAT_RECOVERY // Beta 1 余热回收
                 || b == com.owner.techdemo.b2twin.B2Blocks.THERMAL_CAMERA // Beta 2 红外热像辐射换热
-                || b == com.owner.techdemo.b2twin.B2Blocks.PID_CONTROLLER; // Beta 2 PID 闭环温控
+                || b == com.owner.techdemo.b2twin.B2Blocks.PID_CONTROLLER // Beta 2 PID 闭环温控
+                || com.owner.techdemo.b4transmission.B4Blocks.isB4Thermal(b); // Beta 4 蒸汽轮机/传动排热
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

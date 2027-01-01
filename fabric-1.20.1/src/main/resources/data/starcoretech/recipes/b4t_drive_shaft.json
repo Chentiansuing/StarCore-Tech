@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "SHS",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "starcoretech:b4t_ball_bearing"
+    },
+    "S": {
+      "item": "starcoretech:b4t_steel_shaft"
+    },
+    "H": {
+      "item": "starcoretech:b4c_transmission_casing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_drive_shaft",
+    "count": 1
+  }
+}

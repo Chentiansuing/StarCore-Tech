@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b4c_glass_casing_bottom",
+    "up": "starcoretech:block/b4c_glass_casing_top",
+    "north": "starcoretech:block/b4c_glass_casing_side",
+    "south": "starcoretech:block/b4c_glass_casing",
+    "west": "starcoretech:block/b4c_glass_casing_side",
+    "east": "starcoretech:block/b4c_glass_casing_side"
+  }
+}

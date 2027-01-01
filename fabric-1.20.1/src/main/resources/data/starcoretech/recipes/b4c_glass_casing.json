@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PgP",
+    "P P",
+    "PgP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    },
+    "g": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4c_glass_casing",
+    "count": 2
+  }
+}

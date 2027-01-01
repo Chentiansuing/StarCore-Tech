@@ -83,7 +83,8 @@ public final class Fluid220bBlocks {
                 || b == com.owner.techdemo.a6semiconductor.A6Blocks.COOLING_MANIFOLD // 液冷工质
                 || b == com.owner.techdemo.b1integration.B1Blocks.CNC_MACHINE // Beta 1 CNC 冷却液
                 || b == com.owner.techdemo.b1integration.B1Blocks.CDU_UNIT // Beta 1 CDU 冷却液
-                || b == com.owner.techdemo.b2twin.B2Blocks.OIL_ANALYZER; // Beta 2 油液铁谱采样
+                || b == com.owner.techdemo.b2twin.B2Blocks.OIL_ANALYZER // Beta 2 油液铁谱采样
+                || com.owner.techdemo.b4transmission.B4Blocks.isB4Fluid(b); // Beta 4 蒸汽轮机/轴承冷却液
     }
 
     public static final class TankBlock extends MachineBlock<TankBlockEntity> {

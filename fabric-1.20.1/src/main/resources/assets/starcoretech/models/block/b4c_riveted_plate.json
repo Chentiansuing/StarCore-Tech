@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b4c_riveted_plate_bottom",
+    "up": "starcoretech:block/b4c_riveted_plate_top",
+    "north": "starcoretech:block/b4c_riveted_plate_side",
+    "south": "starcoretech:block/b4c_riveted_plate",
+    "west": "starcoretech:block/b4c_riveted_plate_side",
+    "east": "starcoretech:block/b4c_riveted_plate_side"
+  }
+}

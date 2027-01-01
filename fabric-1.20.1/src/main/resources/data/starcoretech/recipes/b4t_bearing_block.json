@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SBS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "B": {
+      "item": "starcoretech:b4t_ball_bearing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_bearing_block",
+    "count": 1
+  }
+}

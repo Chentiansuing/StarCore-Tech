@@ -19,7 +19,7 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 28; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4
+    public static final int COUNT = 32; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
@@ -28,7 +28,8 @@ public final class A3Tech extends PersistentState {
             "a5d_fusion", "a5d_isotope", "a5d_lifesupport", "a5d_deepspace",
             "a6s_litho", "a6s_cleanroom", "a6s_fab", "a6s_hpc",
             "b1i_mes", "b1i_automation", "b1i_hpc_sched", "b1i_energy_loop",
-            "b2t_sensing", "b2t_twin", "b2t_spc", "b2t_opcua"
+            "b2t_sensing", "b2t_twin", "b2t_spc", "b2t_opcua",
+            "b4t_shaft", "b4t_gearbox", "b4t_steam", "b4t_casing"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
@@ -36,7 +37,9 @@ public final class A3Tech extends PersistentState {
             "低温推进与深冷储存", "拉瓦尔喷管与液体火箭发动机", "惯性制导与轨道入轨控制", "卫星平台与轨道工业",
             "磁约束 D-T 聚变堆", "重水分离与同位素增殖", "闭环生命维持与深空通信", "离子推进与深空探测",
             "EUV 光刻与多重曝光", "ISO 洁净室与缺陷控制", "晶圆工序链与先进封装", "液冷超算与高速互连",
-            "MES 制造执行与 OEE 闭环", "OHT/AGV 与 CNC 自动化产线", "M/M/c 集群调度与液冷 CDU", "卡诺余热回收与全厂能源路由"
+            "MES 制造执行与 OEE 闭环", "OHT/AGV 与 CNC 自动化产线", "M/M/c 集群调度与液冷 CDU", "卡诺余热回收与全厂能源路由",
+            "振动频谱与红外热像监测", "数字孪生与威布尔预测性维护", "EOQ 备件与六西格玛 SPC", "OPC UA 实时网关",
+            "精密轴系与重载轴承", "齿轮箱与行星减速传动", "蒸汽轮机与动力热力单位", "传动机壳与工业美学"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -66,20 +69,27 @@ public final class A3Tech extends PersistentState {
             "Beta 2：解锁振动监测、红外热像、轴承频谱、超声探伤与油液铁谱",
             "Beta 2：解锁数字孪生主控、卡尔曼估计、PID 闭环与威布尔预测性维护",
             "Beta 2：解锁 EOQ 备件立体库、批次追溯与六西格玛 SPC 过程能力",
-            "Beta 2：解锁 OPC UA 确定性实时网关与全厂订单结算"
+            "Beta 2：解锁 OPC UA 确定性实时网关与全厂订单结算",
+            "Beta 4：解锁精密钢轴、主传动轴、V 带/滚子链与重载轴承座",
+            "Beta 4：解锁齿轮副、行星减速机、摩擦离合器、飞轮与测功机",
+            "Beta 4：解锁蒸汽轮机、离心调速器与动力/热力 SI 单位体系",
+            "Beta 4：解锁传动机壳、齿轮机壳与全套机壳装饰方块"
     };
     public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220, 280, 260, 340, 420,
-            520, 560, 640, 760, 900, 1050, 1200, 1400, 1600, 1800, 2000, 2200 };
+            520, 560, 640, 760, 900, 1050, 1200, 1400, 1600, 1800, 2000, 2200,
+            2400, 2600, 2800, 3000 };
     public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000,
             18000, 16000, 22000, 30000, 38000, 42000, 50000, 65000, 80000, 95000, 110000, 130000,
-            150000, 170000, 190000, 210000 };
+            150000, 170000, 190000, 210000,
+            230000, 250000, 270000, 300000 };
     public static final int[][] REQUIRES = {
             {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
             {3, 6}, {8, 1}, {9, 5}, {10, 7},
             {11, 6}, {12, 11}, {12, 13}, {14, 13},
             {15, 7}, {16}, {17}, {18, 7},
             {19, 18}, {20}, {20, 19}, {22, 21},
-            {23, 20}, {24, 22}, {24, 23}, {26, 25}
+            {23, 20}, {24, 22}, {24, 23}, {26, 25},
+            {0}, {28}, {29, 8}, {29}
     };
 
     public double rp;

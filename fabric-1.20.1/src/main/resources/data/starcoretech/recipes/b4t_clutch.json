@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "SGS",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "starcoretech:b4t_friction_disc"
+    },
+    "S": {
+      "item": "starcoretech:b4t_steel_shaft"
+    },
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_clutch",
+    "count": 1
+  }
+}

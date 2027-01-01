@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "SFS",
+    " F "
+  ],
+  "key": {
+    "F": {
+      "item": "starcoretech:b4t_torque_flange"
+    },
+    "S": {
+      "item": "starcoretech:b4t_steel_shaft"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_coupling",
+    "count": 1
+  }
+}

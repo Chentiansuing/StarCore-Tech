@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b4t_chain_drive_bottom",
+    "up": "starcoretech:block/b4t_chain_drive_top",
+    "north": "starcoretech:block/b4t_chain_drive_side",
+    "south": "starcoretech:block/b4t_chain_drive",
+    "west": "starcoretech:block/b4t_chain_drive_side",
+    "east": "starcoretech:block/b4t_chain_drive_side"
+  }
+}

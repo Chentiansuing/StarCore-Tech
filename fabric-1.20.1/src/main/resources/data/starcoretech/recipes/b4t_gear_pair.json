@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "C": {
+      "item": "starcoretech:b4c_gear_casing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_gear_pair",
+    "count": 1
+  }
+}

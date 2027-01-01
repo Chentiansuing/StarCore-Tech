@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ASA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "S": {
+      "item": "starcoretech:b4t_steel_shaft"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_flywheel",
+    "count": 1
+  }
+}

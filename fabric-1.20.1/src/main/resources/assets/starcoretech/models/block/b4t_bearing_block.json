@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b4t_bearing_block_bottom",
+    "up": "starcoretech:block/b4t_bearing_block_top",
+    "north": "starcoretech:block/b4t_bearing_block_side",
+    "south": "starcoretech:block/b4t_bearing_block",
+    "west": "starcoretech:block/b4t_bearing_block_side",
+    "east": "starcoretech:block/b4t_bearing_block_side"
+  }
+}

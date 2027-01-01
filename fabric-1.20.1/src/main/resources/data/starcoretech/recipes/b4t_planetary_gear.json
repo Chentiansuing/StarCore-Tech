@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GFG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "F": {
+      "item": "starcoretech:b4t_torque_flange"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b4t_planetary_gear",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b4t_coupling_bottom",
+    "up": "starcoretech:block/b4t_coupling_top",
+    "north": "starcoretech:block/b4t_coupling_side",
+    "south": "starcoretech:block/b4t_coupling",
+    "west": "starcoretech:block/b4t_coupling_side",
+    "east": "starcoretech:block/b4t_coupling_side"
+  }
+}
