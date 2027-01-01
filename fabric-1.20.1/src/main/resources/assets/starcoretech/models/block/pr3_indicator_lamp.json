@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr3_indicator_lamp_bottom",
+    "up": "starcoretech:block/pr3_indicator_lamp_top",
+    "north": "starcoretech:block/pr3_indicator_lamp_side",
+    "south": "starcoretech:block/pr3_indicator_lamp",
+    "west": "starcoretech:block/pr3_indicator_lamp_side",
+    "east": "starcoretech:block/pr3_indicator_lamp_side"
+  }
+}

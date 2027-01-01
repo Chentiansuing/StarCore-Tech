@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5c_stripper_bottom",
+    "up": "starcoretech:block/pr5c_stripper_top",
+    "north": "starcoretech:block/pr5c_stripper_side",
+    "south": "starcoretech:block/pr5c_stripper",
+    "west": "starcoretech:block/pr5c_stripper_side",
+    "east": "starcoretech:block/pr5c_stripper_side"
+  }
+}

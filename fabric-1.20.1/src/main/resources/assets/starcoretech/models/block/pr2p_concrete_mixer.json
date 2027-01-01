@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2p_concrete_mixer_bottom",
+    "up": "starcoretech:block/pr2p_concrete_mixer_top",
+    "north": "starcoretech:block/pr2p_concrete_mixer_side",
+    "south": "starcoretech:block/pr2p_concrete_mixer",
+    "west": "starcoretech:block/pr2p_concrete_mixer_side",
+    "east": "starcoretech:block/pr2p_concrete_mixer_side"
+  }
+}

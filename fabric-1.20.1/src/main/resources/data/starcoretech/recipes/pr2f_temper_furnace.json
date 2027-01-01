@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "SRS",
+    "CCC"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "minecraft:stone"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_temper_furnace",
+    "count": 1
+  }
+}

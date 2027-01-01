@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "pr4_state=idle": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    },
+    "pr4_state=running": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    },
+    "pr4_state=starved": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    },
+    "pr4_state=overload": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    },
+    "pr4_state=overheat": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    },
+    "pr4_state=offline": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    },
+    "pr4_state=maintenance": {
+      "model": "starcoretech:block/pr4_gs_alu"
+    }
+  }
+}

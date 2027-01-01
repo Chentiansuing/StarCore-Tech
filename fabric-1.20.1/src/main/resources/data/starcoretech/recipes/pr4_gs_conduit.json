@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    " G ",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_conduit",
+    "count": 4
+  }
+}

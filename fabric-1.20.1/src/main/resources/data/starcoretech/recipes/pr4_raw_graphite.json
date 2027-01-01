@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SOS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "O": {
+      "item": "starcoretech:pr4_ore_graphite"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_raw_graphite",
+    "count": 2
+  }
+}

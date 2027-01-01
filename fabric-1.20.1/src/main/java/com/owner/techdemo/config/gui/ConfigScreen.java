@@ -81,6 +81,16 @@ public class ConfigScreen extends Screen {
             Alpha1Config.save();
             MinecraftClient.getInstance().setScreen(null);
         }).dimensions(px + 200, y + 6, 140, 20).build());
+
+        // 1.3 Prerelease 1: 游戏内教程（替代 Ponder）
+        addDrawableChild(ButtonWidget.builder(Text.literal("§b📖 游戏内教程"), b ->
+                MinecraftClient.getInstance().setScreen(new com.owner.techdemo.tutorial.SctTutorialScreen()))
+                .dimensions(px + 20, py + PANEL_H - 30, 160, 20).build());
+
+        // 1.3 正式版: 关于模组页
+        addDrawableChild(ButtonWidget.builder(Text.literal("§eℹ 关于模组"), b ->
+                MinecraftClient.getInstance().setScreen(new com.owner.techdemo.client.SctAboutScreen()))
+                .dimensions(px + 200, py + PANEL_H - 30, 140, 20).build());
     }
 
     @Override

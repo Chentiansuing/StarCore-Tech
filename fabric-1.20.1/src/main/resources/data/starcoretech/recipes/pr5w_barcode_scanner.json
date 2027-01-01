@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "TGT",
+    "PTP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    },
+    "T": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr5w_barcode_scanner",
+    "count": 1
+  }
+}

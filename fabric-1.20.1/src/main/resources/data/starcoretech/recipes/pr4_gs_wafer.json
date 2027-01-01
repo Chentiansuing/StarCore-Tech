@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GSG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_wafer",
+    "count": 2
+  }
+}

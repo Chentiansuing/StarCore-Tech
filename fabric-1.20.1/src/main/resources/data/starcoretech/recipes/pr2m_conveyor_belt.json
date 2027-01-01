@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_conveyor_belt",
+    "count": 3
+  }
+}

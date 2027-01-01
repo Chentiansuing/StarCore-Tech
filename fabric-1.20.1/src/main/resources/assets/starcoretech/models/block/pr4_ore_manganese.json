@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_ore_manganese_bottom",
+    "up": "starcoretech:block/pr4_ore_manganese_top",
+    "north": "starcoretech:block/pr4_ore_manganese_side",
+    "south": "starcoretech:block/pr4_ore_manganese",
+    "west": "starcoretech:block/pr4_ore_manganese_side",
+    "east": "starcoretech:block/pr4_ore_manganese_side"
+  }
+}

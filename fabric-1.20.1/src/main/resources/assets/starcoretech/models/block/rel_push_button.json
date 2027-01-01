@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_push_button_bottom",
+    "up": "starcoretech:block/rel_push_button_top",
+    "north": "starcoretech:block/rel_push_button_side",
+    "south": "starcoretech:block/rel_push_button",
+    "west": "starcoretech:block/rel_push_button_side",
+    "east": "starcoretech:block/rel_push_button_side"
+  }
+}

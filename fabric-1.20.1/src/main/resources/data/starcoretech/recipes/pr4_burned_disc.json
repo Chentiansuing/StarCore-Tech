@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DRD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "starcoretech:pr4_blank_cd"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_burned_disc",
+    "count": 2
+  }
+}

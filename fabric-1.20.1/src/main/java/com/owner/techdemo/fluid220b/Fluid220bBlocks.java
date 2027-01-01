@@ -84,7 +84,13 @@ public final class Fluid220bBlocks {
                 || b == com.owner.techdemo.b1integration.B1Blocks.CNC_MACHINE // Beta 1 CNC 冷却液
                 || b == com.owner.techdemo.b1integration.B1Blocks.CDU_UNIT // Beta 1 CDU 冷却液
                 || b == com.owner.techdemo.b2twin.B2Blocks.OIL_ANALYZER // Beta 2 油液铁谱采样
-                || com.owner.techdemo.b4transmission.B4Blocks.isB4Fluid(b); // Beta 4 蒸汽轮机/轴承冷却液
+                || com.owner.techdemo.b4transmission.B4Blocks.isB4Fluid(b) // Beta 4 蒸汽轮机/轴承冷却液
+                || com.owner.techdemo.pr2industry.Pr2Blocks.isPr2Fluid(b) // Prerelease 2 洗选/淬火/冷却水
+                || com.owner.techdemo.pr3kinetics.Pr3Blocks.isPr3Fluid(b)
+                || com.owner.techdemo.pr4media.Pr4Blocks.isPr4Fluid(b)
+                || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Fluid(b)
+                || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Fluid(b)
+                || com.owner.techdemo.relswitch.RelBlocks.isRelFluid(b); // 1.3 正式版 液位/流量
     }
 
     public static final class TankBlock extends MachineBlock<TankBlockEntity> {

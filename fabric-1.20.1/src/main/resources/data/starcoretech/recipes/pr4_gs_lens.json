@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GVG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "V": {
+      "item": "starcoretech:pr4_gs_lens_blank"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_lens",
+    "count": 1
+  }
+}

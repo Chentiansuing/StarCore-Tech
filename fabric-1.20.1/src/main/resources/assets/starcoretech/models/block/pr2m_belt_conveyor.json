@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2m_belt_conveyor_bottom",
+    "up": "starcoretech:block/pr2m_belt_conveyor_top",
+    "north": "starcoretech:block/pr2m_belt_conveyor_side",
+    "south": "starcoretech:block/pr2m_belt_conveyor",
+    "west": "starcoretech:block/pr2m_belt_conveyor_side",
+    "east": "starcoretech:block/pr2m_belt_conveyor_side"
+  }
+}

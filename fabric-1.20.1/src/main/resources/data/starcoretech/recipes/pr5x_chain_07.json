@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:pr4_raw_rare_earth"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_catalyst",
+    "count": 2
+  }
+}

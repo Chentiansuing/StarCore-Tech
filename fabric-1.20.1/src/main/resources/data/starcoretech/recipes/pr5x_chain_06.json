@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:pr4_raw_bauxite"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_alumina",
+    "count": 2
+  }
+}

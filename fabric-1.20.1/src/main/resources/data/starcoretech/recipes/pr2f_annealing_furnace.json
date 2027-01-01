@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "S S",
+    "AAA"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "minecraft:stone"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_annealing_furnace",
+    "count": 1
+  }
+}

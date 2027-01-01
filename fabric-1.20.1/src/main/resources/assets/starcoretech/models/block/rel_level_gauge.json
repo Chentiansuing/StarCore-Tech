@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_level_gauge_bottom",
+    "up": "starcoretech:block/rel_level_gauge_top",
+    "north": "starcoretech:block/rel_level_gauge_side",
+    "south": "starcoretech:block/rel_level_gauge",
+    "west": "starcoretech:block/rel_level_gauge_side",
+    "east": "starcoretech:block/rel_level_gauge_side"
+  }
+}

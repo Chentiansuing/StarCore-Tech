@@ -37,14 +37,8 @@ public class BoostedProcessorBlockEntity extends BlockEntity {
 
     /** 扫描相邻升级站，读取加成 */
     private void scanUpgrades(World world, BlockPos pos) {
+        // 1.3 Prerelease 3：升级卡与升级站已移除，处理器按基础额定功率运行
         appliedSpeed = 0; appliedEnergy = 0;
-        for (int dx=-2; dx<=2; dx++) for (int dz=-2; dz<=2; dz++) {
-            BlockEntity be = world.getBlockEntity(pos.add(dx, 0, dz));
-            if (be instanceof com.owner.techdemo.beta1.entity.UpgradeBlockEntity u) {
-                appliedSpeed += u.getSpeedBoost();
-                appliedEnergy += u.getEnergyBoost();
-            }
-        }
     }
 
     public static void tick(World world, BlockPos pos, BlockState state, BoostedProcessorBlockEntity be) {

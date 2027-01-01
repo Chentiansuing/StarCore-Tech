@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "SBS",
+    " F "
+  ],
+  "key": {
+    "F": {
+      "item": "starcoretech:pr2f_blast_furnace"
+    },
+    "S": {
+      "item": "starcoretech:pr2f_steel_billet"
+    },
+    "B": {
+      "item": "starcoretech:pr2f_slab_reheat_furnace"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_heated_billet",
+    "count": 2
+  }
+}

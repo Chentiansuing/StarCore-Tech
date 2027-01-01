@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_knife_switch_bottom",
+    "up": "starcoretech:block/rel_knife_switch_top",
+    "north": "starcoretech:block/rel_knife_switch_side",
+    "south": "starcoretech:block/rel_knife_switch",
+    "west": "starcoretech:block/rel_knife_switch_side",
+    "east": "starcoretech:block/rel_knife_switch_side"
+  }
+}

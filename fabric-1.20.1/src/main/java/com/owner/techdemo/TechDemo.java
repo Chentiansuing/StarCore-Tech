@@ -26,6 +26,7 @@ public class TechDemo implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        com.owner.techdemo.client.RegistrationProgress.mark("核心方块与物品");
         // Demo 1: 核心方块 / 物品
         Registry.register(Registries.BLOCK, id("tech_core"), TECH_CORE);
         Registry.register(Registries.ITEM, id("tech_core"), new BlockItem(TECH_CORE, new Item.Settings()));
@@ -37,23 +38,27 @@ public class TechDemo implements ModInitializer {
         // Demo 2 + 3: 方块实体类型
         ModBlockEntities.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Pre-Alpha 基础机械");
         // Pre-Alpha 1: 方块 / 物品 / 方块实体 / 事件
         com.owner.techdemo.pa1.PA1Blocks.register();
         com.owner.techdemo.pa1.PA1BlockEntities.register();
         com.owner.techdemo.pa1.PA1Items.register();
         com.owner.techdemo.pa1.PA1Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Alpha 1 电力与传动");
         // Alpha 1: 电力/传动/工具/载具/GUI/配置/命令/多语言
         com.owner.techdemo.alpha1.Alpha1Blocks.register();
         com.owner.techdemo.alpha1.Alpha1BlockEntities.register();
         com.owner.techdemo.alpha1.Alpha1Items.register();
         com.owner.techdemo.alpha1.Alpha1Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Alpha 2 网络与传送带");
         // Alpha 2: 网络系统 / 电脑 / 可建造机械 / 传送带
         com.owner.techdemo.alpha2.Alpha2Blocks.register();
         com.owner.techdemo.alpha2.Alpha2BlockEntities.register();
         com.owner.techdemo.alpha2.Alpha2Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Alpha 3 组合机械");
         // Alpha 3: 组合机械 / 自动轨道 / 大量功能方块
         com.owner.techdemo.alpha3.Alpha3Blocks.register();
         com.owner.techdemo.alpha3.Alpha3BlockEntities.register();
@@ -268,6 +273,7 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a3industry.A3Entities.register();
         com.owner.techdemo.a3industry.A3Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Alpha 4 航天与轨道工业");
         // 1.3 Alpha 4: 航天与轨道工业（发射台 / 推进剂 / 低温制冷 / 测控天线 / 火箭与卫星）
         com.owner.techdemo.a4space.A4Blocks.register();
         com.owner.techdemo.a4space.A4BlockEntities.register();
@@ -275,6 +281,7 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a4space.A4Entities.register();
         com.owner.techdemo.a4space.A4Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Alpha 5 深空与聚变工业");
         // 1.3 Alpha 5: 深空与聚变工业（托卡马克 / 同位素 / 生命维持 / 深空通信 / 太空电梯 / 离子探测器）
         com.owner.techdemo.a5deepspace.A5Blocks.register();
         com.owner.techdemo.a5deepspace.A5BlockEntities.register();
@@ -282,30 +289,79 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a5deepspace.A5Entities.register();
         com.owner.techdemo.a5deepspace.A5Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Alpha 6 半导体与超算工业");
         // 1.3 Alpha 6: 半导体与超算工业（EUV 光刻 / 洁净室 / 晶圆工序链 / 先进封装 / 液冷超算）
         com.owner.techdemo.a6semiconductor.A6Blocks.register();
         com.owner.techdemo.a6semiconductor.A6BlockEntities.register();
         com.owner.techdemo.a6semiconductor.A6Items.register();
         com.owner.techdemo.a6semiconductor.A6Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Beta 1 全域工业闭环");
         // 1.3 Beta 1: 全域工业闭环（MES / OHT / AGV / 机械臂 / CNC / 视觉质检 / AS/RS / 集群调度 / CDU / 余热回收）
         com.owner.techdemo.b1integration.B1Blocks.register();
         com.owner.techdemo.b1integration.B1BlockEntities.register();
         com.owner.techdemo.b1integration.B1Items.register();
         com.owner.techdemo.b1integration.B1Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Beta 2 预测性维护");
         // 1.3 Beta 2: 预测性维护与数字孪生（威布尔可靠性 / 振动频谱 / 卡尔曼滤波 / PID / EOQ / SPC）
         com.owner.techdemo.b2twin.B2Blocks.register();
         com.owner.techdemo.b2twin.B2BlockEntities.register();
         com.owner.techdemo.b2twin.B2Items.register();
         com.owner.techdemo.b2twin.B2Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Beta 4 机械传动与热工动力");
         // 1.3 Beta 4: 机械传动与热工动力
         com.owner.techdemo.b4transmission.B4Blocks.register();
         com.owner.techdemo.b4transmission.B4BlockEntities.register();
         com.owner.techdemo.b4transmission.B4Items.register();
         com.owner.techdemo.b4transmission.B4Events.register();
 
+        com.owner.techdemo.client.RegistrationProgress.mark("Prerelease 2 矿山采选与重工业");
+        // 1.3 Prerelease 2: 矿山采选 / 冶金轧制 / 厂房物流（纯科技重工业闭环）
+        com.owner.techdemo.pr2industry.Pr2Blocks.register();
+        com.owner.techdemo.pr2industry.Pr2BlockEntities.register();
+        com.owner.techdemo.pr2industry.Pr2Items.register();
+        com.owner.techdemo.pr2industry.Pr2Events.register();
+
+        com.owner.techdemo.client.RegistrationProgress.mark("Prerelease 3 实用机械与车间套件");
+        // 1.3 Prerelease 3: Create 风格实用机械套件（52 方块）
+        com.owner.techdemo.pr3kinetics.Pr3Blocks.register();
+        com.owner.techdemo.pr3kinetics.Pr3BlockEntities.register();
+        com.owner.techdemo.pr3kinetics.Pr3Events.register();
+
+        com.owner.techdemo.client.RegistrationProgress.mark("Prerelease 4 影像数据与绿石增强");
+        // 1.3 Prerelease 4: 影像 / 光盘 / 公式计算 / 运行状态 / 矿石 / 绿石增强
+        com.owner.techdemo.pr4media.Pr4Blocks.register();
+        com.owner.techdemo.pr4media.Pr4BlockEntities.register();
+        com.owner.techdemo.pr4media.Pr4Items.register();
+        com.owner.techdemo.pr4media.Pr4Events.register();
+
+        com.owner.techdemo.client.RegistrationProgress.mark("Prerelease 5 化工/仓储/输配电");
+        // 1.3 Prerelease 5: 化工单元 / 仓储物流 / 输配电与动力
+        com.owner.techdemo.pr5utility.Pr5Blocks.register();
+        com.owner.techdemo.pr5utility.Pr5BlockEntities.register();
+        com.owner.techdemo.pr5utility.Pr5Items.register();
+        com.owner.techdemo.pr5utility.Pr5Events.register();
+
+        com.owner.techdemo.client.RegistrationProgress.mark("Prerelease 6 完整化学与 SSAA 集成");
+
+        // 1.3 Prerelease 6: 完整化学 / 元素周期表 / 矿石筛网 / 打印机 / SSAA 深度集成 / 待办
+        com.owner.techdemo.pr6chem.Pr6Blocks.register();
+        com.owner.techdemo.pr6chem.Pr6BlockEntities.register();
+        com.owner.techdemo.pr6chem.Pr6Items.register();
+        com.owner.techdemo.pr6chem.Pr6Events.register();
+
+        // 1.3 正式版: 拉闸器 / 开关保护 / 大量交互
+        com.owner.techdemo.relswitch.RelBlocks.register();
+        com.owner.techdemo.relswitch.RelBlockEntities.register();
+        com.owner.techdemo.relswitch.RelItems.register();
+        com.owner.techdemo.relswitch.RelEvents.register();
+
+        // 1.3 Prerelease 1: 游戏内教程（替代已移除的 Ponder）
+        com.owner.techdemo.tutorial.SctTutorial.register();
+
+        com.owner.techdemo.client.RegistrationProgress.mark("创造模式分类与本地化");
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);
@@ -335,6 +391,7 @@ public class TechDemo implements ModInitializer {
             });
         });
 
+        com.owner.techdemo.client.RegistrationProgress.mark("命令总入口 /starcoremain");
         // 1.3 Alpha 4.1: 唯一命令总入口 /starcoremain（必须在所有模块命令注册之后安装）
         com.owner.techdemo.command.StarCoreMainCommands.install();
 

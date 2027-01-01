@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MIM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:raw_iron"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_iron_ore_concentrate",
+    "count": 2
+  }
+}

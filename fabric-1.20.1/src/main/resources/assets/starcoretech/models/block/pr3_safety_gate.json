@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr3_safety_gate_bottom",
+    "up": "starcoretech:block/pr3_safety_gate_top",
+    "north": "starcoretech:block/pr3_safety_gate_side",
+    "south": "starcoretech:block/pr3_safety_gate",
+    "west": "starcoretech:block/pr3_safety_gate_side",
+    "east": "starcoretech:block/pr3_safety_gate_side"
+  }
+}

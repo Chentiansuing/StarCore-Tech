@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "SSS",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "S": {
+      "item": "starcoretech:pr2f_heated_billet"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_hot_rolled_plate",
+    "count": 2
+  }
+}

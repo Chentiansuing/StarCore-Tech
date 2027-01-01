@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_disc_labeler_bottom",
+    "up": "starcoretech:block/pr4_disc_labeler_top",
+    "north": "starcoretech:block/pr4_disc_labeler_side",
+    "south": "starcoretech:block/pr4_disc_labeler",
+    "west": "starcoretech:block/pr4_disc_labeler_side",
+    "east": "starcoretech:block/pr4_disc_labeler_side"
+  }
+}

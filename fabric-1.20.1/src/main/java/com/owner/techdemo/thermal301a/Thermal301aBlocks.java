@@ -86,7 +86,13 @@ public final class Thermal301aBlocks {
                 || b == com.owner.techdemo.b1integration.B1Blocks.HEAT_RECOVERY // Beta 1 余热回收
                 || b == com.owner.techdemo.b2twin.B2Blocks.THERMAL_CAMERA // Beta 2 红外热像辐射换热
                 || b == com.owner.techdemo.b2twin.B2Blocks.PID_CONTROLLER // Beta 2 PID 闭环温控
-                || com.owner.techdemo.b4transmission.B4Blocks.isB4Thermal(b); // Beta 4 蒸汽轮机/传动排热
+                || com.owner.techdemo.b4transmission.B4Blocks.isB4Thermal(b) // Beta 4 蒸汽轮机/传动排热
+                || com.owner.techdemo.pr2industry.Pr2Blocks.isPr2Thermal(b) // Prerelease 2 炉窑/轧机排热
+                || com.owner.techdemo.pr3kinetics.Pr3Blocks.isPr3Thermal(b)
+                || com.owner.techdemo.pr4media.Pr4Blocks.isPr4Thermal(b)
+                || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Thermal(b)
+                || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Thermal(b)
+                || com.owner.techdemo.relswitch.RelBlocks.isRelThermal(b); // 1.3 正式版 触头/温继排热
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

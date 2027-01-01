@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "AHA",
+    "PAP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "H": {
+      "item": "starcoretech:f220b_heat_core"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr5w_conveyor_merge",
+    "count": 1
+  }
+}

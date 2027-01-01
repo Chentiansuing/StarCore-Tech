@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SDS",
+    "DAD",
+    "SDS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr6_distiller",
+    "count": 1
+  }
+}

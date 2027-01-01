@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "SRS",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:pr2m_conveyor_belt"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "R": {
+      "item": "starcoretech:pr2m_bearing_roller"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_belt_conveyor",
+    "count": 2
+  }
+}

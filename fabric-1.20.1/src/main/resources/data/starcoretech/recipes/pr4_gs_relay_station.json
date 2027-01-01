@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GSG",
+    "AAA"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_relay_station",
+    "count": 1
+  }
+}

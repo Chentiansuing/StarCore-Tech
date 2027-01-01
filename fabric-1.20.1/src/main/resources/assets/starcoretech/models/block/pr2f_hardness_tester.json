@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2f_hardness_tester_bottom",
+    "up": "starcoretech:block/pr2f_hardness_tester_top",
+    "north": "starcoretech:block/pr2f_hardness_tester_side",
+    "south": "starcoretech:block/pr2f_hardness_tester",
+    "west": "starcoretech:block/pr2f_hardness_tester_side",
+    "east": "starcoretech:block/pr2f_hardness_tester_side"
+  }
+}

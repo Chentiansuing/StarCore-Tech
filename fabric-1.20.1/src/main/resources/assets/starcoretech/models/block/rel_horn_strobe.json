@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_horn_strobe_bottom",
+    "up": "starcoretech:block/rel_horn_strobe_top",
+    "north": "starcoretech:block/rel_horn_strobe_side",
+    "south": "starcoretech:block/rel_horn_strobe",
+    "west": "starcoretech:block/rel_horn_strobe_side",
+    "east": "starcoretech:block/rel_horn_strobe_side"
+  }
+}

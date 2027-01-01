@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_crushing_wheel",
+    "count": 1
+  }
+}

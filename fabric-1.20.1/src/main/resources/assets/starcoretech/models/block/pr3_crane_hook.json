@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr3_crane_hook_bottom",
+    "up": "starcoretech:block/pr3_crane_hook_top",
+    "north": "starcoretech:block/pr3_crane_hook_side",
+    "south": "starcoretech:block/pr3_crane_hook",
+    "west": "starcoretech:block/pr3_crane_hook_side",
+    "east": "starcoretech:block/pr3_crane_hook_side"
+  }
+}

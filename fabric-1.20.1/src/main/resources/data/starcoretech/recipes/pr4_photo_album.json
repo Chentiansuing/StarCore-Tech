@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "LPL",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "P": {
+      "item": "starcoretech:pr4_photo_paper"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_photo_album",
+    "count": 1
+  }
+}

@@ -85,7 +85,13 @@ public final class MainsBlocks {
                 || com.owner.techdemo.a6semiconductor.A6Blocks.isA6(b) // 1.3 Alpha 6 半导体/超算设备接入市电求解器
                 || com.owner.techdemo.b1integration.B1Blocks.isB1(b) // 1.3 Beta 1 工业闭环设备接入市电求解器
                 || com.owner.techdemo.b2twin.B2Blocks.isB2(b) // 1.3 Beta 2 数字孪生设备接入市电求解器
-                || com.owner.techdemo.b4transmission.B4Blocks.isB4(b); // 1.3 Beta 4 机械传动设备接入市电求解器
+                || com.owner.techdemo.b4transmission.B4Blocks.isB4(b) // 1.3 Beta 4 机械传动设备接入市电求解器
+                || com.owner.techdemo.pr2industry.Pr2Blocks.isPr2(b) // 1.3 Prerelease 2 重工业设备接入市电
+                || com.owner.techdemo.pr3kinetics.Pr3Blocks.isPr3(b)
+                || com.owner.techdemo.pr4media.Pr4Blocks.isPr4Mains(b)
+                || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Mains(b)
+                || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Mains(b)
+                || com.owner.techdemo.relswitch.RelBlocks.isRelMains(b); // 1.3 正式版 拉闸器/开关
     }
 
     /** 交流发电机 */

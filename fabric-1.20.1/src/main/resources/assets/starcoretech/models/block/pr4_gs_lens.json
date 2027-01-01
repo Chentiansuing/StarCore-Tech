@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_gs_lens_bottom",
+    "up": "starcoretech:block/pr4_gs_lens_top",
+    "north": "starcoretech:block/pr4_gs_lens_side",
+    "south": "starcoretech:block/pr4_gs_lens",
+    "west": "starcoretech:block/pr4_gs_lens_side",
+    "east": "starcoretech:block/pr4_gs_lens_side"
+  }
+}

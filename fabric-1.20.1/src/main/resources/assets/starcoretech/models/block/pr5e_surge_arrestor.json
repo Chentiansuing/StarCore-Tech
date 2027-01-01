@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5e_surge_arrestor_bottom",
+    "up": "starcoretech:block/pr5e_surge_arrestor_top",
+    "north": "starcoretech:block/pr5e_surge_arrestor_side",
+    "south": "starcoretech:block/pr5e_surge_arrestor",
+    "west": "starcoretech:block/pr5e_surge_arrestor_side",
+    "east": "starcoretech:block/pr5e_surge_arrestor_side"
+  }
+}

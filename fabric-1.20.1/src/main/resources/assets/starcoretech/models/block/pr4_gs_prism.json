@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_gs_prism_bottom",
+    "up": "starcoretech:block/pr4_gs_prism_top",
+    "north": "starcoretech:block/pr4_gs_prism_side",
+    "south": "starcoretech:block/pr4_gs_prism",
+    "west": "starcoretech:block/pr4_gs_prism_side",
+    "east": "starcoretech:block/pr4_gs_prism_side"
+  }
+}

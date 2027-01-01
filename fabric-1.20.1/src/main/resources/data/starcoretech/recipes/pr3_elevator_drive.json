@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "SCS",
+    "BBB"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "B": {
+      "item": "starcoretech:b4t_ball_bearing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_elevator_drive",
+    "count": 1
+  }
+}

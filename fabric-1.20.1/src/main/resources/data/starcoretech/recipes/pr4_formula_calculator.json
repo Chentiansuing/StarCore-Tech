@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFF",
+    "FCF",
+    "SSS"
+  ],
+  "key": {
+    "F": {
+      "item": "starcoretech:pr4_calculator_chip"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_formula_calculator",
+    "count": 1
+  }
+}

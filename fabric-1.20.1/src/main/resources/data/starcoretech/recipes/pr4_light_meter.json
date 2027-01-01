@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "SRS",
+    " S "
+  ],
+  "key": {
+    "E": {
+      "item": "starcoretech:pr4_camera_lens"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_light_meter",
+    "count": 1
+  }
+}

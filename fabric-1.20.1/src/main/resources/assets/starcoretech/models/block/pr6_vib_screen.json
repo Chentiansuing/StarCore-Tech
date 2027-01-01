@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_vib_screen_bottom",
+    "up": "starcoretech:block/pr6_vib_screen_top",
+    "north": "starcoretech:block/pr6_vib_screen_side",
+    "south": "starcoretech:block/pr6_vib_screen",
+    "west": "starcoretech:block/pr6_vib_screen_side",
+    "east": "starcoretech:block/pr6_vib_screen_side"
+  }
+}

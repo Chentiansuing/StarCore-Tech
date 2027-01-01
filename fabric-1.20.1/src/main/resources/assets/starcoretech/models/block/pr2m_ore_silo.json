@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2m_ore_silo_bottom",
+    "up": "starcoretech:block/pr2m_ore_silo_top",
+    "north": "starcoretech:block/pr2m_ore_silo_side",
+    "south": "starcoretech:block/pr2m_ore_silo",
+    "west": "starcoretech:block/pr2m_ore_silo_side",
+    "east": "starcoretech:block/pr2m_ore_silo_side"
+  }
+}

@@ -23,7 +23,7 @@ public final class Achievements {
         add("network_master", "网络大师", "数据网络达到 10 节点", "starcoretech:network_core");
         add("recipe_master", "配方大师", "累计加工 100 件物品", "starcoretech:crusher_mk2");
         add("robot_builder", "机械工程师", "自动建造器建造 10 格", "starcoretech:auto_builder");
-        add("ponderer", "思索者", "打开 Ponder 教程", "starcoretech:ponder");
+        add("tutorial_reader", "入门学徒", "阅读游戏内教程", "starcoretech:tech_core");
         add("rail_baron", "铁路大亨", "矿车经过检测轨道", "starcoretech:detector_rail");
         add("beta_tester", "Beta 测试员", "加入 Future-Platform", "starcoretech:tech_core");
         // Beta 3 新增：核电 + 公司

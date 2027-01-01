@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SRS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:pr2f_hot_rolled_plate"
+    },
+    "R": {
+      "item": "starcoretech:pr2m_bearing_roller"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_cold_rolled_coil",
+    "count": 2
+  }
+}

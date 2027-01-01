@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "SGS",
+    "AAA"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_cone_crusher",
+    "count": 1
+  }
+}

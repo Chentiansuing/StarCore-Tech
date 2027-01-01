@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SFS",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "starcoretech:b4c_vent_casing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_dust_collector",
+    "count": 1
+  }
+}

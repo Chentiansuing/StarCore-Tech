@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "OKO",
+    " O "
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:gold_ingot"
+    },
+    "K": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr6i_reaction_kit",
+    "count": 2
+  }
+}

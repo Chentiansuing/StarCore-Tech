@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "SFS",
+    "CCC"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "minecraft:stone"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_blast_furnace",
+    "count": 1
+  }
+}

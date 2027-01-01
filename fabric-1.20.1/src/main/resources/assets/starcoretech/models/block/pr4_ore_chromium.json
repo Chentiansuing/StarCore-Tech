@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_ore_chromium_bottom",
+    "up": "starcoretech:block/pr4_ore_chromium_top",
+    "north": "starcoretech:block/pr4_ore_chromium_side",
+    "south": "starcoretech:block/pr4_ore_chromium",
+    "west": "starcoretech:block/pr4_ore_chromium_side",
+    "east": "starcoretech:block/pr4_ore_chromium_side"
+  }
+}

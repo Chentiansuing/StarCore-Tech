@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "SRS",
+    " S "
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:note_block"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_doorbell_intercom",
+    "count": 1
+  }
+}

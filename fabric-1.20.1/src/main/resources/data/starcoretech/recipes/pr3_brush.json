@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_brush",
+    "count": 1
+  }
+}

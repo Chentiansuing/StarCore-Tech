@@ -44,7 +44,7 @@ for v in versions:
     for name in sorted(textures - blockstates - referenced):
         if name not in ("corp_coin","uranium_ore_item","enriched_uranium","fuel_rod_item","corp_seal",
                         "corp_contract","corp_badge","corp_stock","corp_bond","corp_briefcase",
-                        "speed_upgrade","energy_upgrade","range_upgrade","portal_key","nanite",
+                        "portal_key","nanite",
                         "corp_pen","corp_notebook","corp_folder","corp_stamp","corp_ink",
                         "cable_item","gear_item_a1","lock_item","rail","tech_core",
                         "toy_nuke","printed_document","aluminum_ingot","eco_fertilizer_item","github_card",

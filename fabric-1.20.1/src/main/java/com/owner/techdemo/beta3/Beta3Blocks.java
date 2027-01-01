@@ -28,13 +28,9 @@ public final class Beta3Blocks {
     public static final Block FUEL_ROD = simple(6F, MapColor.LIME);
     public static final Block RADIATION_DETECTOR = simple(3F, MapColor.YELLOW);
 
-    // 公司系列 80 种
+    // 公司系列 40 种（Prerelease 3 已清理 40 个无用办公/装饰建筑方块）
     public static final Block CORP_TERMINAL = new CorpTerminal();
     private static final String[] CORP_NAMES = {
-        // 办公类 16
-        "corp_desk", "corp_chair", "corp_cabinet", "corp_bookshelf", "corp_clock", "corp_whiteboard",
-        "corp_printer", "corp_scanner", "corp_shredder", "corp_stapler", "corp_lamp", "corp_carpet",
-        "corp_partition", "corp_plant", "corp_water_cooler", "corp_nameplate",
         // 财务类 16
         "corp_vault", "corp_atm", "corp_cash_register", "corp_safe", "corp_coin_stacker", "corp_teller_window",
         "corp_ledger", "corp_calculator", "corp_audit_terminal", "corp_exchange_machine", "corp_tax_office",
@@ -43,14 +39,9 @@ public final class Beta3Blocks {
         "corp_shipping_crate", "corp_loading_dock", "corp_forklift_dock", "corp_warehouse_rack", "corp_barcode_scanner",
         "corp_conveyor_hub", "corp_sorting_machine", "corp_package_wrapper", "corp_delivery_terminal", "corp_cargo_lift",
         "corp_dock_marker", "corp_freight_elevator", "corp_storage_pod", "corp_logistics_beacon", "corp_manifest_writer", "corp_sealing_machine",
-        // 管理类 16
-        "corp_boss_office", "corp_meeting_table", "corp_projector", "corp_hr_terminal", "corp_scheduler",
-        "corp_performance_board", "corp_intercom", "corp_access_control", "corp_keycard_reader", "corp_surveillance_camera",
-        "corp_security_desk", "corp_announcement_system", "corp_conference_room", "corp_executive_chair", "corp_strategy_map", "corp_ceo_terminal",
-        // 装饰类 16
-        "corp_logo_block", "corp_neon_sign", "corp_floor_tile", "corp_ceiling_light", "corp_glass_wall",
-        "corp_marble_column", "corp_reception_desk", "corp_lounge_sofa", "corp_coffee_machine", "corp_vending_machine",
-        "corp_billboard", "corp_banner", "corp_potted_plant", "corp_fountain", "corp_statue", "corp_roof_beacon",
+        // 管理类 8（保留功能终端）
+        "corp_projector", "corp_hr_terminal", "corp_scheduler", "corp_intercom",
+        "corp_access_control", "corp_keycard_reader", "corp_surveillance_camera", "corp_ceo_terminal"
     };
     // 公司物品（代币等，非方块）单独在 Beta3Items
     public static final java.util.List<Block> CORP_BLOCKS = new java.util.ArrayList<>();

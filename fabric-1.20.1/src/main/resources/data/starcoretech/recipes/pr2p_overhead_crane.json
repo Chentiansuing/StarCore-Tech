@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    " S ",
+    "S S"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:pr2p_steel_cable"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2p_overhead_crane",
+    "count": 1
+  }
+}

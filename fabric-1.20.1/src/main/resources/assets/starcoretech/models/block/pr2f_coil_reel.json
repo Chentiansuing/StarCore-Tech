@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2f_coil_reel_bottom",
+    "up": "starcoretech:block/pr2f_coil_reel_top",
+    "north": "starcoretech:block/pr2f_coil_reel_side",
+    "south": "starcoretech:block/pr2f_coil_reel",
+    "west": "starcoretech:block/pr2f_coil_reel_side",
+    "east": "starcoretech:block/pr2f_coil_reel_side"
+  }
+}

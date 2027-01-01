@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr3_rope_winch_bottom",
+    "up": "starcoretech:block/pr3_rope_winch_top",
+    "north": "starcoretech:block/pr3_rope_winch_side",
+    "south": "starcoretech:block/pr3_rope_winch",
+    "west": "starcoretech:block/pr3_rope_winch_side",
+    "east": "starcoretech:block/pr3_rope_winch_side"
+  }
+}

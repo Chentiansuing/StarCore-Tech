@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CGC",
+    "GKG",
+    "CGC"
+  ],
+  "key": {
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "K": {
+      "item": "starcoretech:pr4_gs_core"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_module",
+    "count": 1
+  }
+}

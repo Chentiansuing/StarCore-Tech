@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_phase_loss_bottom",
+    "up": "starcoretech:block/rel_phase_loss_top",
+    "north": "starcoretech:block/rel_phase_loss_side",
+    "south": "starcoretech:block/rel_phase_loss",
+    "west": "starcoretech:block/rel_phase_loss_side",
+    "east": "starcoretech:block/rel_phase_loss_side"
+  }
+}

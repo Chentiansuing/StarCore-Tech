@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "SBS",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "B": {
+      "item": "starcoretech:b4t_ball_bearing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_coil_reel",
+    "count": 1
+  }
+}

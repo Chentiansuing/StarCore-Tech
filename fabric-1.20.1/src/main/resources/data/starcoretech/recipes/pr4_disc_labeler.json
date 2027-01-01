@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "SDS",
+    "SSS"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "D": {
+      "item": "starcoretech:pr4_blank_cd"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_disc_labeler",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "SFS",
+    "SSS"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "starcoretech:pr4_calculator_chip"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_formula_printer",
+    "count": 1
+  }
+}

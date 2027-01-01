@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GVG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "V": {
+      "item": "starcoretech:pr4_gs_wafer"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_lens_blank",
+    "count": 2
+  }
+}

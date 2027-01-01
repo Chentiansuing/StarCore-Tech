@@ -25,14 +25,9 @@ import com.owner.techdemo.block.MachineBlock;
 import com.owner.techdemo.nano1.Nano1BlockEntities;
 import com.owner.techdemo.nano1.entity.NanoAssemblerBlockEntity;
 import com.owner.techdemo.nano1.entity.NanoControllerBlockEntity;
-import com.owner.techdemo.nano1.entity.NanoDisassemblerBlockEntity;
-import com.owner.techdemo.nano1.entity.NanoFabricatorBlockEntity;
-import com.owner.techdemo.nano1.entity.NanoInjectorBlockEntity;
 import com.owner.techdemo.nano1.entity.NanoPurifierBlockEntity;
-import com.owner.techdemo.nano1.entity.NanoReplicatorBlockEntity;
 import com.owner.techdemo.nano1.entity.NanoScannerBlockEntity;
 import com.owner.techdemo.nano1.entity.NanoStorageBlockEntity;
-import com.owner.techdemo.nano1.entity.NanoSynthesizerBlockEntity;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
@@ -51,19 +46,12 @@ import org.jetbrains.annotations.Nullable;
 
 public final class Nano1Blocks {
     public static final net.minecraft.block.Block NANO_ASSEMBLER = new NanoAssemblerBlock();
-    public static final net.minecraft.block.Block NANO_DISASSEMBLER = new NanoDisassemblerBlock();
-    public static final net.minecraft.block.Block NANO_FABRICATOR = new NanoFabricatorBlock();
-    public static final net.minecraft.block.Block NANO_REPLICATOR = new NanoReplicatorBlock();
     public static final net.minecraft.block.Block NANO_SCANNER = new NanoScannerBlock();
-    public static final net.minecraft.block.Block NANO_INJECTOR = new NanoInjectorBlock();
     public static final net.minecraft.block.Block NANO_PURIFIER = new NanoPurifierBlock();
-    public static final net.minecraft.block.Block NANO_SYNTHESIZER = new NanoSynthesizerBlock();
     public static final net.minecraft.block.Block NANO_STORAGE = new NanoStorageBlock();
     public static final net.minecraft.block.Block NANO_CONTROLLER = new NanoControllerBlock();
-    public static final net.minecraft.block.Block NANO_CATALYST = Nano1Blocks.simple(7.0f, net.minecraft.block.MapColor.PURPLE);
     public static final net.minecraft.block.Block NANO_FILTER = Nano1Blocks.simple(6.0f, net.minecraft.block.MapColor.LIME);
     public static final net.minecraft.block.Block NANO_PRECISION_TIP = Nano1Blocks.simple(8.0f, net.minecraft.block.MapColor.CYAN);
-    public static final net.minecraft.block.Block NANO_MOLECULAR_BOND = Nano1Blocks.simple(9.0f, net.minecraft.block.MapColor.LIGHT_BLUE);
 
     private static net.minecraft.block.Block simple(float h, net.minecraft.block.MapColor c) {
         return new net.minecraft.block.Block((net.minecraft.block.AbstractBlock.Settings)FabricBlockSettings.create().hardness(h).resistance(h * 2.0f).mapColor(c));
@@ -71,19 +59,12 @@ public final class Nano1Blocks {
 
     public static void register() {
         Nano1Blocks.reg("nano_assembler", NANO_ASSEMBLER);
-        Nano1Blocks.reg("nano_disassembler", NANO_DISASSEMBLER);
-        Nano1Blocks.reg("nano_fabricator", NANO_FABRICATOR);
-        Nano1Blocks.reg("nano_replicator", NANO_REPLICATOR);
         Nano1Blocks.reg("nano_scanner", NANO_SCANNER);
-        Nano1Blocks.reg("nano_injector", NANO_INJECTOR);
         Nano1Blocks.reg("nano_purifier", NANO_PURIFIER);
-        Nano1Blocks.reg("nano_synthesizer", NANO_SYNTHESIZER);
         Nano1Blocks.reg("nano_storage", NANO_STORAGE);
         Nano1Blocks.reg("nano_controller", NANO_CONTROLLER);
-        Nano1Blocks.reg("nano_catalyst", NANO_CATALYST);
         Nano1Blocks.reg("nano_filter", NANO_FILTER);
         Nano1Blocks.reg("nano_precision_tip", NANO_PRECISION_TIP);
-        Nano1Blocks.reg("nano_molecular_bond", NANO_MOLECULAR_BOND);
     }
 
     private static void reg(String id, net.minecraft.block.Block block) {
@@ -117,74 +98,8 @@ public final class Nano1Blocks {
         }
     }
 
-    public static final class NanoDisassemblerBlock
-    extends MachineBlock<NanoDisassemblerBlockEntity> {
-        public NanoDisassemblerBlock() {
-            super(FabricBlockSettings.create().hardness(9.0f).luminance(11).mapColor(net.minecraft.block.MapColor.PURPLE));
-        }
 
-        @Nullable
-        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
-            return new NanoDisassemblerBlockEntity(p, s);
-        }
 
-        @Override
-        protected net.minecraft.block.entity.BlockEntityType<NanoDisassemblerBlockEntity> getBlockEntityType() {
-            return Nano1BlockEntities.NANO_DISASSEMBLER;
-        }
-
-        @Override
-        @Nullable
-        protected net.minecraft.block.entity.BlockEntityTicker<NanoDisassemblerBlockEntity> getServerTicker() {
-            return NanoDisassemblerBlockEntity::tick;
-        }
-    }
-
-    public static final class NanoFabricatorBlock
-    extends MachineBlock<NanoFabricatorBlockEntity> {
-        public NanoFabricatorBlock() {
-            super(FabricBlockSettings.create().hardness(11.0f).luminance(14).mapColor(net.minecraft.block.MapColor.LIGHT_BLUE));
-        }
-
-        @Nullable
-        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
-            return new NanoFabricatorBlockEntity(p, s);
-        }
-
-        @Override
-        protected net.minecraft.block.entity.BlockEntityType<NanoFabricatorBlockEntity> getBlockEntityType() {
-            return Nano1BlockEntities.NANO_FABRICATOR;
-        }
-
-        @Override
-        @Nullable
-        protected net.minecraft.block.entity.BlockEntityTicker<NanoFabricatorBlockEntity> getServerTicker() {
-            return NanoFabricatorBlockEntity::tick;
-        }
-    }
-
-    public static final class NanoReplicatorBlock
-    extends MachineBlock<NanoReplicatorBlockEntity> {
-        public NanoReplicatorBlock() {
-            super(FabricBlockSettings.create().hardness(13.0f).luminance(15).mapColor(net.minecraft.block.MapColor.MAGENTA));
-        }
-
-        @Nullable
-        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
-            return new NanoReplicatorBlockEntity(p, s);
-        }
-
-        @Override
-        protected net.minecraft.block.entity.BlockEntityType<NanoReplicatorBlockEntity> getBlockEntityType() {
-            return Nano1BlockEntities.NANO_REPLICATOR;
-        }
-
-        @Override
-        @Nullable
-        protected net.minecraft.block.entity.BlockEntityTicker<NanoReplicatorBlockEntity> getServerTicker() {
-            return NanoReplicatorBlockEntity::tick;
-        }
-    }
 
     public static final class NanoScannerBlock
     extends MachineBlock<NanoScannerBlockEntity> {
@@ -209,28 +124,6 @@ public final class Nano1Blocks {
         }
     }
 
-    public static final class NanoInjectorBlock
-    extends MachineBlock<NanoInjectorBlockEntity> {
-        public NanoInjectorBlock() {
-            super(FabricBlockSettings.create().hardness(8.0f).luminance(10).mapColor(net.minecraft.block.MapColor.ORANGE));
-        }
-
-        @Nullable
-        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
-            return new NanoInjectorBlockEntity(p, s);
-        }
-
-        @Override
-        protected net.minecraft.block.entity.BlockEntityType<NanoInjectorBlockEntity> getBlockEntityType() {
-            return Nano1BlockEntities.NANO_INJECTOR;
-        }
-
-        @Override
-        @Nullable
-        protected net.minecraft.block.entity.BlockEntityTicker<NanoInjectorBlockEntity> getServerTicker() {
-            return NanoInjectorBlockEntity::tick;
-        }
-    }
 
     public static final class NanoPurifierBlock
     extends MachineBlock<NanoPurifierBlockEntity> {
@@ -255,28 +148,6 @@ public final class Nano1Blocks {
         }
     }
 
-    public static final class NanoSynthesizerBlock
-    extends MachineBlock<NanoSynthesizerBlockEntity> {
-        public NanoSynthesizerBlock() {
-            super(FabricBlockSettings.create().hardness(10.0f).luminance(13).mapColor(net.minecraft.block.MapColor.BLUE));
-        }
-
-        @Nullable
-        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
-            return new NanoSynthesizerBlockEntity(p, s);
-        }
-
-        @Override
-        protected net.minecraft.block.entity.BlockEntityType<NanoSynthesizerBlockEntity> getBlockEntityType() {
-            return Nano1BlockEntities.NANO_SYNTHESIZER;
-        }
-
-        @Override
-        @Nullable
-        protected net.minecraft.block.entity.BlockEntityTicker<NanoSynthesizerBlockEntity> getServerTicker() {
-            return NanoSynthesizerBlockEntity::tick;
-        }
-    }
 
     public static final class NanoStorageBlock
     extends MachineBlock<NanoStorageBlockEntity> {

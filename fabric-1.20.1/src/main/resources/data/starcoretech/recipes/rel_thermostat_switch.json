@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "AKA",
+    "PAP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "K": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "item": "starcoretech:rel_thermostat_switch",
+    "count": 1
+  }
+}

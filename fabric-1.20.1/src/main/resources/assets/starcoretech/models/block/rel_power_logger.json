@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_power_logger_bottom",
+    "up": "starcoretech:block/rel_power_logger_top",
+    "north": "starcoretech:block/rel_power_logger_side",
+    "south": "starcoretech:block/rel_power_logger",
+    "west": "starcoretech:block/rel_power_logger_side",
+    "east": "starcoretech:block/rel_power_logger_side"
+  }
+}

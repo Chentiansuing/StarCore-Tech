@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "SFS",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:coal"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "minecraft:stone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_hot_blast_stove",
+    "count": 1
+  }
+}

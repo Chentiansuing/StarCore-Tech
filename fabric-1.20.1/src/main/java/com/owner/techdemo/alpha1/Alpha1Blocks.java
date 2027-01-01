@@ -39,7 +39,6 @@ public final class Alpha1Blocks {
     public static final Block WINDMILL_FAN = new Machine("windmill_fan", MapColor.WHITE, 5);
 
     // 工具/载具/特殊
-    public static final Block PONDER = new PonderBlock();
     public static final Block CART = new Machine("cart", MapColor.BROWN, 0);
     public static final Block SNOWPLOW = new SnowplowBlock();
     public static final Block EXCAVATOR = new Machine("excavator", MapColor.STONE_GRAY, 6);
@@ -58,7 +57,7 @@ public final class Alpha1Blocks {
         reg("steel_cable", STEEL_CABLE); reg("connector", CONNECTOR);
         reg("large_gear", LARGE_GEAR); reg("power_axle", POWER_AXLE); reg("crusher_wheel", CRUSHER_WHEEL);
         reg("water_wheel", WATER_WHEEL); reg("windmill_fan", WINDMILL_FAN);
-        reg("ponder", PONDER); reg("cart", CART); reg("snowplow", SNOWPLOW);
+        reg("cart", CART); reg("snowplow", SNOWPLOW);
         reg("excavator", EXCAVATOR); reg("vacuum_hopper", VACUUM_HOPPER);
         reg("fast_redstone", FAST_REDSTONE); reg("oil_drum", OIL_DRUM); reg("npc_worker", NPC_WORKER);
     }
@@ -104,11 +103,6 @@ public final class Alpha1Blocks {
     /** 齿轮/传动轴/粉碎轮 - 相邻机械连通计数 */
     public static final class GearBlock extends Block {
         public GearBlock() { super(FabricBlockSettings.create().hardness(4F).mapColor(MapColor.IRON_GRAY)); }
-    }
-
-    /** 思索 - 右击给经验（在 Alpha1Events 处理） */
-    public static final class PonderBlock extends Block {
-        public PonderBlock() { super(FabricBlockSettings.create().hardness(2F).luminance(6).mapColor(MapColor.PURPLE)); }
     }
 
     /** 清雪车 - ticker 清雪 */

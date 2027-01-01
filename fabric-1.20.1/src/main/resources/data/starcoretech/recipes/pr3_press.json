@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "SPS",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_press",
+    "count": 1
+  }
+}

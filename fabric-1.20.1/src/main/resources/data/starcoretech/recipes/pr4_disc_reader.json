@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "SCS",
+    "SSS"
+  ],
+  "key": {
+    "L": {
+      "item": "starcoretech:pr4_camera_lens"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_disc_reader",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2f_hot_blast_stove_bottom",
+    "up": "starcoretech:block/pr2f_hot_blast_stove_top",
+    "north": "starcoretech:block/pr2f_hot_blast_stove_side",
+    "south": "starcoretech:block/pr2f_hot_blast_stove",
+    "west": "starcoretech:block/pr2f_hot_blast_stove_side",
+    "east": "starcoretech:block/pr2f_hot_blast_stove_side"
+  }
+}

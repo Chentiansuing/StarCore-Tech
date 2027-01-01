@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_blueprint_plotter_bottom",
+    "up": "starcoretech:block/pr6_blueprint_plotter_top",
+    "north": "starcoretech:block/pr6_blueprint_plotter_side",
+    "south": "starcoretech:block/pr6_blueprint_plotter",
+    "west": "starcoretech:block/pr6_blueprint_plotter_side",
+    "east": "starcoretech:block/pr6_blueprint_plotter_side"
+  }
+}

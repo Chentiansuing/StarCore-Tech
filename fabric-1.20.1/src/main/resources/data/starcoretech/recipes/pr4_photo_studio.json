@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lantern"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_photo_studio",
+    "count": 1
+  }
+}

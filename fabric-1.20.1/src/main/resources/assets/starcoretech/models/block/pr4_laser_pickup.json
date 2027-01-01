@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_laser_pickup_bottom",
+    "up": "starcoretech:block/pr4_laser_pickup_top",
+    "north": "starcoretech:block/pr4_laser_pickup_side",
+    "south": "starcoretech:block/pr4_laser_pickup",
+    "west": "starcoretech:block/pr4_laser_pickup_side",
+    "east": "starcoretech:block/pr4_laser_pickup_side"
+  }
+}

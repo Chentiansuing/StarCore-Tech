@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5w_rfid_gate_bottom",
+    "up": "starcoretech:block/pr5w_rfid_gate_top",
+    "north": "starcoretech:block/pr5w_rfid_gate_side",
+    "south": "starcoretech:block/pr5w_rfid_gate",
+    "west": "starcoretech:block/pr5w_rfid_gate_side",
+    "east": "starcoretech:block/pr5w_rfid_gate_side"
+  }
+}

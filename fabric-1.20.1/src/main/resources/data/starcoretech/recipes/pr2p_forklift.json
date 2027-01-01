@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SGS",
+    "P P"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "P": {
+      "item": "starcoretech:pr2p_pallet"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2p_forklift",
+    "count": 1
+  }
+}

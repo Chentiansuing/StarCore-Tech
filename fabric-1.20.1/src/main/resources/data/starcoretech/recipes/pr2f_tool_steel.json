@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "ASC",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "S": {
+      "item": "starcoretech:pr2f_cold_rolled_coil"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_tool_steel",
+    "count": 2
+  }
+}

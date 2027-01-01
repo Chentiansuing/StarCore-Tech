@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "SGS",
+    "AAA"
+  ],
+  "key": {
+    "B": {
+      "item": "starcoretech:b4t_ball_bearing"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_finishing_mill",
+    "count": 1
+  }
+}

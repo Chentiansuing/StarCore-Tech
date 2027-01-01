@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5e_capacitor_bank_bottom",
+    "up": "starcoretech:block/pr5e_capacitor_bank_top",
+    "north": "starcoretech:block/pr5e_capacitor_bank_side",
+    "south": "starcoretech:block/pr5e_capacitor_bank",
+    "west": "starcoretech:block/pr5e_capacitor_bank_side",
+    "east": "starcoretech:block/pr5e_capacitor_bank_side"
+  }
+}

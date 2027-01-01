@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "LWL",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:bucket"
+    },
+    "W": {
+      "item": "minecraft:stone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr5i_blueprint",
+    "count": 2
+  }
+}

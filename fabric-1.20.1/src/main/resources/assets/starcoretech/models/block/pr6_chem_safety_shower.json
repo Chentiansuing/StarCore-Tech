@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_chem_safety_shower_bottom",
+    "up": "starcoretech:block/pr6_chem_safety_shower_top",
+    "north": "starcoretech:block/pr6_chem_safety_shower_side",
+    "south": "starcoretech:block/pr6_chem_safety_shower",
+    "west": "starcoretech:block/pr6_chem_safety_shower_side",
+    "east": "starcoretech:block/pr6_chem_safety_shower_side"
+  }
+}

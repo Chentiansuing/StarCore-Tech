@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_gas_generator_bottom",
+    "up": "starcoretech:block/pr6_gas_generator_top",
+    "north": "starcoretech:block/pr6_gas_generator_side",
+    "south": "starcoretech:block/pr6_gas_generator",
+    "west": "starcoretech:block/pr6_gas_generator_side",
+    "east": "starcoretech:block/pr6_gas_generator_side"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    " P ",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "P": {
+      "item": "starcoretech:pr2m_conveyor_belt"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_vibrating_screen",
+    "count": 1
+  }
+}

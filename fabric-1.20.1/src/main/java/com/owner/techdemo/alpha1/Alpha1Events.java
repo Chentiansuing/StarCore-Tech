@@ -57,19 +57,6 @@ public final class Alpha1Events {
                         openGui(p, Text.literal("StarCore 终端"));
                         return 1;
                     }))
-                    // Ponder 思索系统（对标 Create）：/starcore ponder [方块名]，无参数打开索引
-                    .then(literal("ponder").executes(ctx -> {
-                        PlayerEntity p = ctx.getSource().getPlayerOrThrow();
-                        p.useBook(com.owner.techdemo.ponder.PonderIndex.create(), net.minecraft.util.Hand.MAIN_HAND);
-                        ctx.getSource().sendMessage(Text.literal("§b[思索] 已打开 Ponder 索引 — 手持模组物品或看向方块长按 U 查看 3D 教程"));
-                        return 1;
-                    })
-                    .then(argument("target", com.mojang.brigadier.arguments.StringArgumentType.string()).executes(ctx -> {
-                        PlayerEntity p = ctx.getSource().getPlayerOrThrow();
-                        String target = com.mojang.brigadier.arguments.StringArgumentType.getString(ctx, "target");
-                        p.useBook(com.owner.techdemo.ponder.PonderRegistry.bookFor(target), net.minecraft.util.Hand.MAIN_HAND);
-                        return 1;
-                    })))
                     // build191a: 统一命令系统（数据驱动帮助/搜索/统计）
                     .then(com.owner.techdemo.command.UnifiedCommands.helpNode())
                     .then(com.owner.techdemo.command.UnifiedCommands.listNode())
@@ -89,7 +76,7 @@ public final class Alpha1Events {
             }
         });
 
-        // === 物品右击：唱片播放 / 齿轮传动提示 / 思索 ===
+        // === 物品右击：唱片播放 / 齿轮传动提示 ===
         UseItemCallback.EVENT.register((player, world, hand) -> {
             ItemStack stack = player.getStackInHand(hand);
             if (stack.isEmpty() || world.isClient) return TypedActionResult.pass(stack);
@@ -100,18 +87,13 @@ public final class Alpha1Events {
             return TypedActionResult.pass(stack);
         });
 
-        // === 方块右击：齿轮网络 / GUI / 思索索引（对标 Create Ponder） ===
+        // === 方块右击：齿轮网络 / GUI ===
         UseBlockCallback.EVENT.register((player, world, hand, hit) -> {
             BlockEntity be = world.getBlockEntity(hit.getBlockPos());
             if (world.isClient) return ActionResult.PASS;
             net.minecraft.block.BlockState st = world.getBlockState(hit.getBlockPos());
             if (st.isOf(Alpha1Blocks.LARGE_GEAR) || st.isOf(Alpha1Blocks.POWER_AXLE) || st.isOf(Alpha1Blocks.CRUSHER_WHEEL)) {
                 Alpha1Logic.reportGear(world, hit.getBlockPos(), player);
-                return ActionResult.SUCCESS;
-            }
-            if (st.isOf(Alpha1Blocks.PONDER)) {
-                // 对标机械动力 Create 的 Ponder：右击打开思索索引手册
-                player.useBook(com.owner.techdemo.ponder.PonderIndex.create(), hand);
                 return ActionResult.SUCCESS;
             }
             if (be instanceof MachineBlockEntity mb) {

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_salt_grading_bottom",
+    "up": "starcoretech:block/pr6_salt_grading_top",
+    "north": "starcoretech:block/pr6_salt_grading_side",
+    "south": "starcoretech:block/pr6_salt_grading",
+    "west": "starcoretech:block/pr6_salt_grading_side",
+    "east": "starcoretech:block/pr6_salt_grading_side"
+  }
+}

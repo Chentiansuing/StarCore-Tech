@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr3_zipline_bottom",
+    "up": "starcoretech:block/pr3_zipline_top",
+    "north": "starcoretech:block/pr3_zipline_side",
+    "south": "starcoretech:block/pr3_zipline",
+    "west": "starcoretech:block/pr3_zipline_side",
+    "east": "starcoretech:block/pr3_zipline_side"
+  }
+}

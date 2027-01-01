@@ -80,9 +80,6 @@ public final class Beta1Events {
                         } else if (be instanceof PortalCoreBlockEntity portal) {
                             p.sendMessage(Text.literal("§b[传送门] §f" + (portal.isActive() ? "激活" : "未激活")
                                     + " | 已传送 " + portal.getTeleports() + " | 目标 " + portal.getTarget()), false);
-                        } else if (be instanceof UpgradeBlockEntity u) {
-                            p.sendMessage(Text.literal("§b[升级站] §f速度+" + u.getSpeedBoost()
-                                    + " 能量+" + u.getEnergyBoost() + " 范围+" + u.getRangeBoost()), false);
                         } else {
                             p.sendMessage(Text.literal("§7准星指向 Beta 机器"), false);
                         }
@@ -96,13 +93,6 @@ public final class Beta1Events {
             if (world.isClient) return ActionResult.PASS;
             BlockEntity be = world.getBlockEntity(hit.getBlockPos());
             net.minecraft.block.BlockState st = world.getBlockState(hit.getBlockPos());
-
-            if (be instanceof UpgradeBlockEntity u) {
-                player.openHandledScreen(new SimpleNamedScreenHandlerFactory(
-                        (syncId, inv, p) -> GenericContainerScreenHandler.createGeneric9x3(syncId, inv, u.getUpgrades()),
-                        Text.literal("§b升级站")));
-                return ActionResult.SUCCESS;
-            }
             if (be instanceof QuantumStorageBlockEntity q) {
                 player.openHandledScreen(new SimpleNamedScreenHandlerFactory(
                         (syncId, inv, p) -> GenericContainerScreenHandler.createGeneric9x6(syncId, inv, q.getInventory()),
@@ -120,17 +110,11 @@ public final class Beta1Events {
             return ActionResult.PASS;
         });
 
-        // 升级卡右击提示
         UseItemCallback.EVENT.register((player, world, hand) -> {
             if (world.isClient) return TypedActionResult.pass(player.getStackInHand(hand));
             ItemStack stack = player.getStackInHand(hand);
             if (stack.isOf(Beta1Items.PORTAL_KEY)) {
                 player.sendMessage(Text.literal("§b[传送门钥匙] §f右击传送门核心设置目标 /beta portal"), false);
-                return TypedActionResult.success(stack);
-            }
-            if (stack.isOf(Beta1Items.SPEED_UPGRADE) || stack.isOf(Beta1Items.ENERGY_UPGRADE)
-                    || stack.isOf(Beta1Items.RANGE_UPGRADE)) {
-                player.sendMessage(Text.literal("§6[升级卡] §f放入升级站生效"), false);
                 return TypedActionResult.success(stack);
             }
             return TypedActionResult.pass(stack);

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_cable_termination_bottom",
+    "up": "starcoretech:block/rel_cable_termination_top",
+    "north": "starcoretech:block/rel_cable_termination_side",
+    "south": "starcoretech:block/rel_cable_termination",
+    "west": "starcoretech:block/rel_cable_termination_side",
+    "east": "starcoretech:block/rel_cable_termination_side"
+  }
+}

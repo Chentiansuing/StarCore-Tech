@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:b4c_casing_panel"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_europallet",
+    "count": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr3_sound_sensor_bottom",
+    "up": "starcoretech:block/pr3_sound_sensor_top",
+    "north": "starcoretech:block/pr3_sound_sensor_side",
+    "south": "starcoretech:block/pr3_sound_sensor",
+    "west": "starcoretech:block/pr3_sound_sensor_side",
+    "east": "starcoretech:block/pr3_sound_sensor_side"
+  }
+}

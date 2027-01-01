@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SRS",
+    "BBB"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "R": {
+      "item": "starcoretech:pr2m_bearing_roller"
+    },
+    "B": {
+      "item": "starcoretech:b4t_ball_bearing"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2f_continuous_caster",
+    "count": 1
+  }
+}

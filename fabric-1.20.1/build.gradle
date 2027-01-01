@@ -23,17 +23,42 @@ dependencies {
     // Beta 3: MixinExtras (Fabric Loader 0.15+ ships the same version)
     implementation(annotationProcessor("io.github.llamalad7:mixinextras-fabric:0.3.5"))
 
+    // 1.3 Prerelease 6: 深度调用 SSAA API；仅编译期可见，运行时由 Jar-In-Jar 内嵌提供
+    compileOnly files("libs/smtp-server-api-addon-fabric-1.20.1-1.1-beta2.jar")
 }
 
 // Jar-in-Jar: 内嵌 SMTP Server API Addon（已 remap 的生产 jar）。
 // SSAA 独立仓库仍保留，继续作为其它模组的前置库发布；SCT 内嵌后玩家无需单独安装。
-def embeddedSsaa = file("libs/smtp-server-api-addon-fabric-1.20.1-1.1-beta1.jar")
+def embeddedSsaa = file("libs/smtp-server-api-addon-fabric-1.20.1-1.1-beta2.jar")
 tasks.register('embedSsaaJar', Copy) {
     from embeddedSsaa
     into layout.buildDirectory.dir("resources/main/META-INF/jars")
 }
 tasks.named('processResources') { finalizedBy 'embedSsaaJar' }
 tasks.named('jar') { dependsOn 'embedSsaaJar' }
+
+// 1.1-beta2: 保证最终 jar 只保留 fabric.mod.json 声明的 JiJ，清除历史构建残留的旧版前置包。
+tasks.named('remapJar') {
+    doLast {
+        def out = archiveFile.get().asFile
+        def declared = new groovy.json.JsonSlurper().parseText(
+                file('src/main/resources/fabric.mod.json').text).jars.collect { it.file as String }
+        def copy = new java.io.File(out.parentFile, out.name + '.clean')
+        new java.util.zip.ZipFile(out).withCloseable { zin ->
+            new java.util.zip.ZipOutputStream(new java.io.FileOutputStream(copy)).withCloseable { zout ->
+                zin.entries().each { e ->
+                    if (e.name.startsWith('META-INF/jars/') && e.name.endsWith('.jar')
+                            && !declared.contains(e.name)) return
+                    zout.putNextEntry(new java.util.zip.ZipEntry(e))
+                    if (!e.isDirectory()) zout.write(zin.getInputStream(e).bytes)
+                    zout.closeEntry()
+                }
+            }
+        }
+        java.nio.file.Files.move(copy.toPath(), out.toPath(),
+                java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+    }
+}
 tasks.matching { it.name in ['runServer', 'runClient', 'galleryClient'] }.configureEach {
     dependsOn 'embedSsaaJar'
 }

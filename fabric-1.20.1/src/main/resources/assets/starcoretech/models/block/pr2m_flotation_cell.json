@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2m_flotation_cell_bottom",
+    "up": "starcoretech:block/pr2m_flotation_cell_top",
+    "north": "starcoretech:block/pr2m_flotation_cell_side",
+    "south": "starcoretech:block/pr2m_flotation_cell",
+    "west": "starcoretech:block/pr2m_flotation_cell_side",
+    "east": "starcoretech:block/pr2m_flotation_cell_side"
+  }
+}

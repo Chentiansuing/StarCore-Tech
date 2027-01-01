@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "E": {
+      "item": "starcoretech:pr4_camera_lens"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "C": {
+      "item": "starcoretech:b4c_casing_panel"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_photo_camera",
+    "count": 1
+  }
+}

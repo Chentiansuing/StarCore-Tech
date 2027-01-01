@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_surge_box_bottom",
+    "up": "starcoretech:block/rel_surge_box_top",
+    "north": "starcoretech:block/rel_surge_box_side",
+    "south": "starcoretech:block/rel_surge_box",
+    "west": "starcoretech:block/rel_surge_box_side",
+    "east": "starcoretech:block/rel_surge_box_side"
+  }
+}

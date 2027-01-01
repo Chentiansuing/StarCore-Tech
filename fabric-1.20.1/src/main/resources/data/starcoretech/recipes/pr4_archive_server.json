@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "SDS",
+    "SSS"
+  ],
+  "key": {
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "D": {
+      "item": "starcoretech:pr4_blank_cd"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_archive_server",
+    "count": 1
+  }
+}

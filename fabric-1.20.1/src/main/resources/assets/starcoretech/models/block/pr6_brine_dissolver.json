@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_brine_dissolver_bottom",
+    "up": "starcoretech:block/pr6_brine_dissolver_top",
+    "north": "starcoretech:block/pr6_brine_dissolver_side",
+    "south": "starcoretech:block/pr6_brine_dissolver",
+    "west": "starcoretech:block/pr6_brine_dissolver_side",
+    "east": "starcoretech:block/pr6_brine_dissolver_side"
+  }
+}

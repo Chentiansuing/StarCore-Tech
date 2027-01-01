@@ -21,7 +21,6 @@ public final class Beta1Blocks {
     // 平台核心功能
     public static final Block PORTAL_CORE = new PortalCore();
     public static final Block PORTAL_FRAME = simple(8F, MapColor.CYAN);
-    public static final Block UPGRADE_STATION = new UpgradeStation();
     public static final Block QUANTUM_STORAGE = new QuantumStorage();
     public static final Block AUTO_MINER = new AutoMiner();
 
@@ -52,7 +51,7 @@ public final class Beta1Blocks {
 
     public static void register() {
         reg("portal_core", PORTAL_CORE); reg("portal_frame", PORTAL_FRAME);
-        reg("upgrade_station", UPGRADE_STATION); reg("quantum_storage", QUANTUM_STORAGE);
+        reg("quantum_storage", QUANTUM_STORAGE);
         reg("auto_miner", AUTO_MINER); reg("matter_converter", MATTER_CONVERTER);
         reg("time_accelerator", TIME_ACCELERATOR); reg("network_relay", NETWORK_RELAY);
         reg("hologram_projector", HOLOGRAM_PROJECTOR); reg("redstone_programmer", REDSTONE_PROGRAMMER);
@@ -75,12 +74,6 @@ public final class Beta1Blocks {
         @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new PortalCoreBlockEntity(p,s); }
         @Override protected BlockEntityType<PortalCoreBlockEntity> getBlockEntityType() { return Beta1BlockEntities.PORTAL_CORE; }
         @Nullable @Override protected BlockEntityTicker<PortalCoreBlockEntity> getServerTicker() { return PortalCoreBlockEntity::tick; }
-    }
-    public static final class UpgradeStation extends MachineBlock<UpgradeBlockEntity> {
-        public UpgradeStation() { super(FabricBlockSettings.create().hardness(5F).luminance(6).mapColor(MapColor.GOLD)); }
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new UpgradeBlockEntity(p,s); }
-        @Override protected BlockEntityType<UpgradeBlockEntity> getBlockEntityType() { return Beta1BlockEntities.UPGRADE_STATION; }
-        @Nullable @Override protected BlockEntityTicker<UpgradeBlockEntity> getServerTicker() { return null; }
     }
     public static final class QuantumStorage extends MachineBlock<QuantumStorageBlockEntity> {
         public QuantumStorage() { super(FabricBlockSettings.create().hardness(8F).luminance(8).mapColor(MapColor.PURPLE)); }

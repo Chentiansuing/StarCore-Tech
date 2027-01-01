@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  S",
+    " RR",
+    "S  "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "R": {
+      "item": "starcoretech:pr3_rope"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_zipline",
+    "count": 2
+  }
+}

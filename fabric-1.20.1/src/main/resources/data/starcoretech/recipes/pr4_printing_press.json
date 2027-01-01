@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "SPS",
+    "AAA"
+  ],
+  "key": {
+    "I": {
+      "item": "starcoretech:pr4_photo_ink"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "P": {
+      "item": "starcoretech:pr4_photo_paper"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_printing_press",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_dropout_fuse_bottom",
+    "up": "starcoretech:block/rel_dropout_fuse_top",
+    "north": "starcoretech:block/rel_dropout_fuse_side",
+    "south": "starcoretech:block/rel_dropout_fuse",
+    "west": "starcoretech:block/rel_dropout_fuse_side",
+    "east": "starcoretech:block/rel_dropout_fuse_side"
+  }
+}

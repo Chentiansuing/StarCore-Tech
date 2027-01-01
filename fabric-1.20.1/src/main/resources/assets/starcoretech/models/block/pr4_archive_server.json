@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_archive_server_bottom",
+    "up": "starcoretech:block/pr4_archive_server_top",
+    "north": "starcoretech:block/pr4_archive_server_side",
+    "south": "starcoretech:block/pr4_archive_server",
+    "west": "starcoretech:block/pr4_archive_server_side",
+    "east": "starcoretech:block/pr4_archive_server_side"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "D": {
+      "item": "starcoretech:pr4_blank_cd"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_optical_drive_rack",
+    "count": 1
+  }
+}

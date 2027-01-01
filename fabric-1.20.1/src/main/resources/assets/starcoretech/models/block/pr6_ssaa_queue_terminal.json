@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_ssaa_queue_terminal_bottom",
+    "up": "starcoretech:block/pr6_ssaa_queue_terminal_top",
+    "north": "starcoretech:block/pr6_ssaa_queue_terminal_side",
+    "south": "starcoretech:block/pr6_ssaa_queue_terminal",
+    "west": "starcoretech:block/pr6_ssaa_queue_terminal_side",
+    "east": "starcoretech:block/pr6_ssaa_queue_terminal_side"
+  }
+}

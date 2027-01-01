@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "SGS",
+    "P P"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "P": {
+      "item": "starcoretech:pr2m_conveyor_belt"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_bucket_excavator",
+    "count": 1
+  }
+}

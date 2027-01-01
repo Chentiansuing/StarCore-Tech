@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "rel_state=open,rel_mode=0": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=open,rel_mode=1": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=open,rel_mode=2": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=open,rel_mode=3": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=closed,rel_mode=0": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=closed,rel_mode=1": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=closed,rel_mode=2": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=closed,rel_mode=3": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=tripped,rel_mode=0": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=tripped,rel_mode=1": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=tripped,rel_mode=2": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=tripped,rel_mode=3": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=test,rel_mode=0": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=test,rel_mode=1": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=test,rel_mode=2": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=test,rel_mode=3": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=locked,rel_mode=0": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=locked,rel_mode=1": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=locked,rel_mode=2": {
+      "model": "starcoretech:block/rel_power_logger"
+    },
+    "rel_state=locked,rel_mode=3": {
+      "model": "starcoretech:block/rel_power_logger"
+    }
+  }
+}

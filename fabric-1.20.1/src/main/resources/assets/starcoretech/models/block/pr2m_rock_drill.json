@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2m_rock_drill_bottom",
+    "up": "starcoretech:block/pr2m_rock_drill_top",
+    "north": "starcoretech:block/pr2m_rock_drill_side",
+    "south": "starcoretech:block/pr2m_rock_drill",
+    "west": "starcoretech:block/pr2m_rock_drill_side",
+    "east": "starcoretech:block/pr2m_rock_drill_side"
+  }
+}

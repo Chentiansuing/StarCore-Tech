@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PIP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:pr4_photo_paper"
+    },
+    "I": {
+      "item": "starcoretech:pr4_photo_ink"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_photo_negative",
+    "count": 4
+  }
+}

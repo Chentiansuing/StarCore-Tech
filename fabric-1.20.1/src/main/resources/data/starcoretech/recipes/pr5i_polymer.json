@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "APA",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr5i_polymer",
+    "count": 2
+  }
+}

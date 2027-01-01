@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2f_annealing_furnace_bottom",
+    "up": "starcoretech:block/pr2f_annealing_furnace_top",
+    "north": "starcoretech:block/pr2f_annealing_furnace_side",
+    "south": "starcoretech:block/pr2f_annealing_furnace",
+    "west": "starcoretech:block/pr2f_annealing_furnace_side",
+    "east": "starcoretech:block/pr2f_annealing_furnace_side"
+  }
+}

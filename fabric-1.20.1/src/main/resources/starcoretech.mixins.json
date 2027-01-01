@@ -5,7 +5,9 @@
   "mixins": [
     "CorpDropMixin"
   ],
-  "client": [],
+  "client": [
+    "TitleScreenMixin"
+  ],
   "server": [],
   "injectors": {
     "defaultRequire": 1

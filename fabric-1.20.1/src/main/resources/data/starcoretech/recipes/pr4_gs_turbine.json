@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GSG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "S": {
+      "item": "starcoretech:b4t_steel_shaft"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_turbine",
+    "count": 1
+  }
+}

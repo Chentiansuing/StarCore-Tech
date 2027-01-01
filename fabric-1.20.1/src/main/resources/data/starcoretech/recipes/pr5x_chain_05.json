@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:pr4_raw_lithium"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_lithium_salt",
+    "count": 2
+  }
+}

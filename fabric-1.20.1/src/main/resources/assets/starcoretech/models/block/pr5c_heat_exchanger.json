@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5c_heat_exchanger_bottom",
+    "up": "starcoretech:block/pr5c_heat_exchanger_top",
+    "north": "starcoretech:block/pr5c_heat_exchanger_side",
+    "south": "starcoretech:block/pr5c_heat_exchanger",
+    "west": "starcoretech:block/pr5c_heat_exchanger_side",
+    "east": "starcoretech:block/pr5c_heat_exchanger_side"
+  }
+}

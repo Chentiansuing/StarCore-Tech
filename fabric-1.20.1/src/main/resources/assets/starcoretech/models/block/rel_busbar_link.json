@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_busbar_link_bottom",
+    "up": "starcoretech:block/rel_busbar_link_top",
+    "north": "starcoretech:block/rel_busbar_link_side",
+    "south": "starcoretech:block/rel_busbar_link",
+    "west": "starcoretech:block/rel_busbar_link_side",
+    "east": "starcoretech:block/rel_busbar_link_side"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SGS",
+    "P P"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "G": {
+      "item": "starcoretech:b4t_helical_gear"
+    },
+    "P": {
+      "item": "starcoretech:pr2m_conveyor_belt"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr2m_rock_drill",
+    "count": 1
+  }
+}

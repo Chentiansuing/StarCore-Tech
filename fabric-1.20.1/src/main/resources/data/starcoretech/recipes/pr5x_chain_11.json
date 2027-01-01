@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:pr4_raw_quartz"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_silicon_steel",
+    "count": 2
+  }
+}

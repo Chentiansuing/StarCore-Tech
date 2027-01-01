@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    " R ",
+    "R R"
+  ],
+  "key": {
+    "R": {
+      "item": "starcoretech:pr3_rope"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr3_rope_ladder",
+    "count": 2
+  }
+}

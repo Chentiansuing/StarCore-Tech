@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5c_jacket_reactor_bottom",
+    "up": "starcoretech:block/pr5c_jacket_reactor_top",
+    "north": "starcoretech:block/pr5c_jacket_reactor_side",
+    "south": "starcoretech:block/pr5c_jacket_reactor",
+    "west": "starcoretech:block/pr5c_jacket_reactor_side",
+    "east": "starcoretech:block/pr5c_jacket_reactor_side"
+  }
+}

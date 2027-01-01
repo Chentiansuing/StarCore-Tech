@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2p_fire_suppression_bottom",
+    "up": "starcoretech:block/pr2p_fire_suppression_top",
+    "north": "starcoretech:block/pr2p_fire_suppression_side",
+    "south": "starcoretech:block/pr2p_fire_suppression",
+    "west": "starcoretech:block/pr2p_fire_suppression_side",
+    "east": "starcoretech:block/pr2p_fire_suppression_side"
+  }
+}

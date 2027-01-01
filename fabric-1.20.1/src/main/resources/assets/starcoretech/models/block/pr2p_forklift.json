@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2p_forklift_bottom",
+    "up": "starcoretech:block/pr2p_forklift_top",
+    "north": "starcoretech:block/pr2p_forklift_side",
+    "south": "starcoretech:block/pr2p_forklift",
+    "west": "starcoretech:block/pr2p_forklift_side",
+    "east": "starcoretech:block/pr2p_forklift_side"
+  }
+}

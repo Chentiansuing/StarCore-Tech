@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr6_salt_centrifuge_bottom",
+    "up": "starcoretech:block/pr6_salt_centrifuge_top",
+    "north": "starcoretech:block/pr6_salt_centrifuge_side",
+    "south": "starcoretech:block/pr6_salt_centrifuge",
+    "west": "starcoretech:block/pr6_salt_centrifuge_side",
+    "east": "starcoretech:block/pr6_salt_centrifuge_side"
+  }
+}

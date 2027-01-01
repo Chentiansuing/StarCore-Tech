@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_disc_reader_bottom",
+    "up": "starcoretech:block/pr4_disc_reader_top",
+    "north": "starcoretech:block/pr4_disc_reader_side",
+    "south": "starcoretech:block/pr4_disc_reader",
+    "west": "starcoretech:block/pr4_disc_reader_side",
+    "east": "starcoretech:block/pr4_disc_reader_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:pr4_raw_rocksalt"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_salt_slurry",
+    "count": 2
+  }
+}

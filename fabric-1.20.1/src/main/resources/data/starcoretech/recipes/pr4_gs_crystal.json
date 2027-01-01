@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GVG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "V": {
+      "item": "starcoretech:pr4_gs_core"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_gs_crystal",
+    "count": 1
+  }
+}

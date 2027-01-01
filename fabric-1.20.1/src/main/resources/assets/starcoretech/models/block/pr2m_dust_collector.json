@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2m_dust_collector_bottom",
+    "up": "starcoretech:block/pr2m_dust_collector_top",
+    "north": "starcoretech:block/pr2m_dust_collector_side",
+    "south": "starcoretech:block/pr2m_dust_collector",
+    "west": "starcoretech:block/pr2m_dust_collector_side",
+    "east": "starcoretech:block/pr2m_dust_collector_side"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SPS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "P": {
+      "item": "starcoretech:b4c_casing_panel"
+    }
+  },
+  "result": {
+    "item": "starcoretech:rel_switchgear_drawer",
+    "count": 1
+  }
+}

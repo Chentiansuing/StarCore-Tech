@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_rotary_selector_bottom",
+    "up": "starcoretech:block/rel_rotary_selector_top",
+    "north": "starcoretech:block/rel_rotary_selector_side",
+    "south": "starcoretech:block/rel_rotary_selector",
+    "west": "starcoretech:block/rel_rotary_selector_side",
+    "east": "starcoretech:block/rel_rotary_selector_side"
+  }
+}

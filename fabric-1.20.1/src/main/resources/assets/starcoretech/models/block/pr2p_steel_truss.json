@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2p_steel_truss_bottom",
+    "up": "starcoretech:block/pr2p_steel_truss_top",
+    "north": "starcoretech:block/pr2p_steel_truss_side",
+    "south": "starcoretech:block/pr2p_steel_truss",
+    "west": "starcoretech:block/pr2p_steel_truss_side",
+    "east": "starcoretech:block/pr2p_steel_truss_side"
+  }
+}

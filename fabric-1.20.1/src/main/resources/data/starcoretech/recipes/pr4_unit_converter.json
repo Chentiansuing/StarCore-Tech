@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GSG",
+    "SFS",
+    "GSG"
+  ],
+  "key": {
+    "G": {
+      "item": "starcoretech:greenstone_ingot"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "starcoretech:pr4_calculator_chip"
+    }
+  },
+  "result": {
+    "item": "starcoretech:pr4_unit_converter",
+    "count": 1
+  }
+}

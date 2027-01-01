@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2p_gantry_crane_bottom",
+    "up": "starcoretech:block/pr2p_gantry_crane_top",
+    "north": "starcoretech:block/pr2p_gantry_crane_side",
+    "south": "starcoretech:block/pr2p_gantry_crane",
+    "west": "starcoretech:block/pr2p_gantry_crane_side",
+    "east": "starcoretech:block/pr2p_gantry_crane_side"
+  }
+}

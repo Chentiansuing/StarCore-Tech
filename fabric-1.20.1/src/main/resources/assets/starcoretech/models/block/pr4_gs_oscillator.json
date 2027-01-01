@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr4_gs_oscillator_bottom",
+    "up": "starcoretech:block/pr4_gs_oscillator_top",
+    "north": "starcoretech:block/pr4_gs_oscillator_side",
+    "south": "starcoretech:block/pr4_gs_oscillator",
+    "west": "starcoretech:block/pr4_gs_oscillator_side",
+    "east": "starcoretech:block/pr4_gs_oscillator_side"
+  }
+}

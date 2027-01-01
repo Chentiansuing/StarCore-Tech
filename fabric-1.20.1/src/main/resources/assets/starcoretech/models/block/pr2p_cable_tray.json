@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr2p_cable_tray_bottom",
+    "up": "starcoretech:block/pr2p_cable_tray_top",
+    "north": "starcoretech:block/pr2p_cable_tray_side",
+    "south": "starcoretech:block/pr2p_cable_tray",
+    "west": "starcoretech:block/pr2p_cable_tray_side",
+    "east": "starcoretech:block/pr2p_cable_tray_side"
+  }
+}

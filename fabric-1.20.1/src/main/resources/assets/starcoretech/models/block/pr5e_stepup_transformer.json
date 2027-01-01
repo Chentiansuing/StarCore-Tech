@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/pr5e_stepup_transformer_bottom",
+    "up": "starcoretech:block/pr5e_stepup_transformer_top",
+    "north": "starcoretech:block/pr5e_stepup_transformer_side",
+    "south": "starcoretech:block/pr5e_stepup_transformer",
+    "west": "starcoretech:block/pr5e_stepup_transformer_side",
+    "east": "starcoretech:block/pr5e_stepup_transformer_side"
+  }
+}

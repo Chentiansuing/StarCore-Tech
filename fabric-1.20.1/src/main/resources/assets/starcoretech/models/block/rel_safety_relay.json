@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/rel_safety_relay_bottom",
+    "up": "starcoretech:block/rel_safety_relay_top",
+    "north": "starcoretech:block/rel_safety_relay_side",
+    "south": "starcoretech:block/rel_safety_relay",
+    "west": "starcoretech:block/rel_safety_relay_side",
+    "east": "starcoretech:block/rel_safety_relay_side"
+  }
+}

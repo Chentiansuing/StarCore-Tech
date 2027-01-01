@@ -60,6 +60,15 @@ public final class StarCoreMainCommands {
             main.addChild(UnifiedCommands.statsNode().build());
             main.addChild(UnifiedCommands.versionNode().build());
             main.addChild(UnifiedCommands.modulesNode().build());
+            main.addChild(literal("about").executes(ctx -> {
+                ctx.getSource().sendMessage(Text.literal("§b=== StarCore Tech · WCCE — We Create and Cover Everything ==="));
+                ctx.getSource().sendMessage(Text.literal("§f版本 §a" + com.owner.techdemo.BuildInfo.display()));
+                ctx.getSource().sendMessage(Text.literal("§f纯科技 · 零魔法 / 零奇幻 / 零玄学 · 全部机制与数值基于真实工程原理与 SI 单位"));
+                ctx.getSource().sendMessage(Text.literal("§f前置 §eSSAA 1.1-beta2（Jar-In-Jar 内嵌，缺失即崩溃）| 许可 Apache-2.0 / EULA 2"));
+                ctx.getSource().sendMessage(Text.literal("§f快捷键 §7O 配置 · H 教程 · Y 元素周期表 · T 待办清单 · B 关于模组页"));
+                ctx.getSource().sendMessage(Text.literal("§f联系作者 §7abcdefgabcdefg2026@yeah.net"));
+                return 1;
+            }).build());
             for (LiteralCommandNode<ServerCommandSource> node : NODES.values()) {
                 if (main.getChild(node.getName()) == null) main.addChild(node);
                 else merge(main.getChild(node.getName()), node);

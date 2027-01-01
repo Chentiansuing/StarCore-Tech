@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "starcoretech:pr4_raw_potash"
+    }
+  ],
+  "result": {
+    "item": "starcoretech:pr5i_ammonia",
+    "count": 2
+  }
+}
