@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/hydraulic_piston"
+    "down": "starcoretech:block/hydraulic_piston_top",
+    "up": "starcoretech:block/hydraulic_piston_top",
+    "north": "starcoretech:block/hydraulic_piston_side",
+    "south": "starcoretech:block/hydraulic_piston",
+    "west": "starcoretech:block/hydraulic_piston_side",
+    "east": "starcoretech:block/hydraulic_piston_side"
   }
 }

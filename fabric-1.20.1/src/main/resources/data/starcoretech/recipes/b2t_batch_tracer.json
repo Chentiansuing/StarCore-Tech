@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "FEF",
+    "SSS"
+  ],
+  "key": {
+    "R": {
+      "item": "starcoretech:b2t_rfid_reader"
+    },
+    "F": {
+      "item": "starcoretech:b1i_fiber_patch"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_batch_tracer",
+    "count": 1
+  }
+}

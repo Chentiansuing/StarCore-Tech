@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/void_extractor"
+    "down": "starcoretech:block/void_extractor_top",
+    "up": "starcoretech:block/void_extractor_top",
+    "north": "starcoretech:block/void_extractor_side",
+    "south": "starcoretech:block/void_extractor",
+    "west": "starcoretech:block/void_extractor_side",
+    "east": "starcoretech:block/void_extractor_side"
   }
 }

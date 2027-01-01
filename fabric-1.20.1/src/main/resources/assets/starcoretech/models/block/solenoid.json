@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/solenoid"
+    "down": "starcoretech:block/solenoid_top",
+    "up": "starcoretech:block/solenoid_top",
+    "north": "starcoretech:block/solenoid_side",
+    "south": "starcoretech:block/solenoid",
+    "west": "starcoretech:block/solenoid_side",
+    "east": "starcoretech:block/solenoid_side"
   }
 }

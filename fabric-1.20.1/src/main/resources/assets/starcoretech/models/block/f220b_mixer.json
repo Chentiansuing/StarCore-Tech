@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/f220b_mixer"
+    "down": "starcoretech:block/f220b_mixer_top",
+    "up": "starcoretech:block/f220b_mixer_top",
+    "north": "starcoretech:block/f220b_mixer_side",
+    "south": "starcoretech:block/f220b_mixer",
+    "west": "starcoretech:block/f220b_mixer_side",
+    "east": "starcoretech:block/f220b_mixer_side"
   }
 }

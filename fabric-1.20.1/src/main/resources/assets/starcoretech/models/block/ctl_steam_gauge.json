@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ctl_steam_gauge"
+    "down": "starcoretech:block/ctl_steam_gauge_top",
+    "up": "starcoretech:block/ctl_steam_gauge_top",
+    "north": "starcoretech:block/ctl_steam_gauge_side",
+    "south": "starcoretech:block/ctl_steam_gauge",
+    "west": "starcoretech:block/ctl_steam_gauge_side",
+    "east": "starcoretech:block/ctl_steam_gauge_side"
   }
 }

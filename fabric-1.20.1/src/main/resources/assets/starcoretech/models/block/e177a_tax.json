@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/e177a_tax"
+    "down": "starcoretech:block/e177a_tax_top",
+    "up": "starcoretech:block/e177a_tax_top",
+    "north": "starcoretech:block/e177a_tax_side",
+    "south": "starcoretech:block/e177a_tax",
+    "west": "starcoretech:block/e177a_tax_side",
+    "east": "starcoretech:block/e177a_tax_side"
   }
 }

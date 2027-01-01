@@ -1,58 +1,90 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.util.math.Direction
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.wep.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
+import com.owner.techdemo.steampower.ISteamHandler;
 import com.owner.techdemo.wep.WepBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
+import net.minecraft.world.World;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
-import net.minecraft.world.World;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build254a — 能量转换器。无线能量网络设备，真实逻辑+NBT。
- */
-public class ConverterBlockEntity extends BlockEntity {
-
+public class ConverterBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     private int energy = 0;
     private int converted = 0;
     public static final int CAPACITY = 8000;
 
-    public ConverterBlockEntity(BlockPos pos, BlockState state) {
+    public ConverterBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(WepBlockEntities.CONVERTER, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public int getEnergy(){return energy;} public int getConverted(){return converted;}
-    public int extractEnergy(int a,boolean s){int x=Math.min(a,energy);if(!s){energy-=x;markDirty();}return x;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, ConverterBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public int getEnergy() {
+        return this.energy;
+    }
 
-        // 转换器：把蒸汽接口能量转成电能输出（跨系统）
-        for (Direction d : Direction.values()) {
-            BlockEntity n = world.getBlockEntity(pos.offset(d));
-            if (n instanceof com.owner.techdemo.steampower.ISteamHandler s && s.getSteam() >= 20) {
-                s.extractSteam(20, false);
-                be.energy = Math.min(8000, be.energy + 80); be.converted += 80; be.markDirty();
-                break;
-            }
+    public int getConverted() {
+        return this.converted;
+    }
+
+    public int extractEnergy(int a, boolean s) {
+        int x = Math.min(a, this.energy);
+        if (!s) {
+            this.energy -= x;
+            this.markDirty();
         }
-        be.cycles++;
+        return x;
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, ConverterBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        for (net.minecraft.util.math.Direction d : net.minecraft.util.math.Direction.values()) {
+            ISteamHandler s;
+            net.minecraft.block.entity.BlockEntity n = world.getBlockEntity(pos.offset(d));
+            if (!(n instanceof ISteamHandler) || (s = (ISteamHandler)n).getSteam() < 20) continue;
+            s.extractSteam(20, false);
+            be.energy = Math.min(8000, be.energy + 80);
+            be.converted += 80;
+            be.markDirty();
+            break;
+        }
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putInt("energy", energy); nbt.putInt("conv", converted);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putInt("energy", this.energy);
+        nbt.putInt("conv", this.converted);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        energy = nbt.getInt("energy"); converted = nbt.getInt("conv");
+        this.cycles = nbt.getInt("cycles");
+        this.energy = nbt.getInt("energy");
+        this.converted = nbt.getInt("conv");
     }
 }
+

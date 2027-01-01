@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_servo_gear"
+    "down": "starcoretech:block/pa1x_servo_gear_top",
+    "up": "starcoretech:block/pa1x_servo_gear_top",
+    "north": "starcoretech:block/pa1x_servo_gear_side",
+    "south": "starcoretech:block/pa1x_servo_gear",
+    "west": "starcoretech:block/pa1x_servo_gear_side",
+    "east": "starcoretech:block/pa1x_servo_gear_side"
   }
 }

@@ -25,8 +25,23 @@ for v in versions:
         if f"block.starcoretech.{name}" not in zh: issues["missing_zh"].append(name)
         if f"block.starcoretech.{name}" not in en: issues["missing_en"].append(name)
 
-    # 孤儿纹理（无 blockstate）
-    for name in sorted(textures - blockstates):
+    # 收集所有模型实际引用的纹理（支持 cube / cube_all / item 等）
+    referenced = set()
+    for sub in ("models/block", "models/item"):
+        mdir = os.path.join(assets, sub)
+        if not os.path.isdir(mdir): continue
+        for fn in os.listdir(mdir):
+            if not fn.endswith(".json"): continue
+            try:
+                tx = json.load(open(os.path.join(mdir, fn), encoding="utf-8")).get("textures", {})
+            except Exception:
+                continue
+            for val in tx.values():
+                if isinstance(val, str) and "#" not in val:
+                    referenced.add(val.split("/")[-1])
+
+    # 孤儿纹理（无 blockstate 且未被任何模型引用）
+    for name in sorted(textures - blockstates - referenced):
         if name not in ("corp_coin","uranium_ore_item","enriched_uranium","fuel_rod_item","corp_seal",
                         "corp_contract","corp_badge","corp_stock","corp_bond","corp_briefcase",
                         "speed_upgrade","energy_upgrade","range_upgrade","portal_key","nanite",

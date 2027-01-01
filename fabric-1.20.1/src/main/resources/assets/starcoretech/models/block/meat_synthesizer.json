@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/meat_synthesizer"
+    "down": "starcoretech:block/meat_synthesizer_top",
+    "up": "starcoretech:block/meat_synthesizer_top",
+    "north": "starcoretech:block/meat_synthesizer_side",
+    "south": "starcoretech:block/meat_synthesizer",
+    "west": "starcoretech:block/meat_synthesizer_side",
+    "east": "starcoretech:block/meat_synthesizer_side"
   }
 }

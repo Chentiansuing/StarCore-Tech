@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/m113a_contactor"
+    "down": "starcoretech:block/m113a_contactor_top",
+    "up": "starcoretech:block/m113a_contactor_top",
+    "north": "starcoretech:block/m113a_contactor_side",
+    "south": "starcoretech:block/m113a_contactor",
+    "west": "starcoretech:block/m113a_contactor_side",
+    "east": "starcoretech:block/m113a_contactor_side"
   }
 }

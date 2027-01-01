@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/redstone_wire_block"
+    "down": "starcoretech:block/redstone_wire_block_top",
+    "up": "starcoretech:block/redstone_wire_block_top",
+    "north": "starcoretech:block/redstone_wire_block_side",
+    "south": "starcoretech:block/redstone_wire_block",
+    "west": "starcoretech:block/redstone_wire_block_side",
+    "east": "starcoretech:block/redstone_wire_block_side"
   }
 }

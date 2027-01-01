@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/logi_buffer"
+    "down": "starcoretech:block/logi_buffer_top",
+    "up": "starcoretech:block/logi_buffer_top",
+    "north": "starcoretech:block/logi_buffer_side",
+    "south": "starcoretech:block/logi_buffer",
+    "west": "starcoretech:block/logi_buffer_side",
+    "east": "starcoretech:block/logi_buffer_side"
   }
 }

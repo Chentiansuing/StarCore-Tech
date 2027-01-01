@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a4s_earth_observer"
+    "down": "starcoretech:block/a4s_earth_observer_top",
+    "up": "starcoretech:block/a4s_earth_observer_top",
+    "north": "starcoretech:block/a4s_earth_observer_side",
+    "south": "starcoretech:block/a4s_earth_observer",
+    "west": "starcoretech:block/a4s_earth_observer_side",
+    "east": "starcoretech:block/a4s_earth_observer_side"
   }
 }

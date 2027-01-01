@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/signal_converter"
+    "down": "starcoretech:block/signal_converter_top",
+    "up": "starcoretech:block/signal_converter_top",
+    "north": "starcoretech:block/signal_converter_side",
+    "south": "starcoretech:block/signal_converter",
+    "west": "starcoretech:block/signal_converter_side",
+    "east": "starcoretech:block/signal_converter_side"
   }
 }

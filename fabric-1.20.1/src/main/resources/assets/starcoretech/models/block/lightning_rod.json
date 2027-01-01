@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lightning_rod"
+    "down": "starcoretech:block/lightning_rod_top",
+    "up": "starcoretech:block/lightning_rod_top",
+    "north": "starcoretech:block/lightning_rod_side",
+    "south": "starcoretech:block/lightning_rod",
+    "west": "starcoretech:block/lightning_rod_side",
+    "east": "starcoretech:block/lightning_rod_side"
   }
 }

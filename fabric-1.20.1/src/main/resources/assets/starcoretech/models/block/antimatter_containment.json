@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/antimatter_containment"
+    "down": "starcoretech:block/antimatter_containment_top",
+    "up": "starcoretech:block/antimatter_containment_top",
+    "north": "starcoretech:block/antimatter_containment_side",
+    "south": "starcoretech:block/antimatter_containment",
+    "west": "starcoretech:block/antimatter_containment_side",
+    "east": "starcoretech:block/antimatter_containment_side"
   }
 }

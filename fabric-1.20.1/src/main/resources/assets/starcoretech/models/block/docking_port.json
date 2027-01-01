@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/docking_port"
+    "down": "starcoretech:block/docking_port_top",
+    "up": "starcoretech:block/docking_port_top",
+    "north": "starcoretech:block/docking_port_side",
+    "south": "starcoretech:block/docking_port",
+    "west": "starcoretech:block/docking_port_side",
+    "east": "starcoretech:block/docking_port_side"
   }
 }

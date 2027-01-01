@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_atm"
+    "down": "starcoretech:block/corp_atm_top",
+    "up": "starcoretech:block/corp_atm_top",
+    "north": "starcoretech:block/corp_atm_side",
+    "south": "starcoretech:block/corp_atm",
+    "west": "starcoretech:block/corp_atm_side",
+    "east": "starcoretech:block/corp_atm_side"
   }
 }

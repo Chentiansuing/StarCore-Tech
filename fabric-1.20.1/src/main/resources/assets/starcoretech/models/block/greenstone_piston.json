@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/greenstone_piston"
+    "down": "starcoretech:block/greenstone_piston_top",
+    "up": "starcoretech:block/greenstone_piston_top",
+    "north": "starcoretech:block/greenstone_piston_side",
+    "south": "starcoretech:block/greenstone_piston",
+    "west": "starcoretech:block/greenstone_piston_side",
+    "east": "starcoretech:block/greenstone_piston_side"
   }
 }

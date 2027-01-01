@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_ceiling_light"
+    "down": "starcoretech:block/corp_ceiling_light_top",
+    "up": "starcoretech:block/corp_ceiling_light_top",
+    "north": "starcoretech:block/corp_ceiling_light_side",
+    "south": "starcoretech:block/corp_ceiling_light",
+    "west": "starcoretech:block/corp_ceiling_light_side",
+    "east": "starcoretech:block/corp_ceiling_light_side"
   }
 }

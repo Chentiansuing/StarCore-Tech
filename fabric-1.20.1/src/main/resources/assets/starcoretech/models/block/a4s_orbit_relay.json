@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a4s_orbit_relay"
+    "down": "starcoretech:block/a4s_orbit_relay_top",
+    "up": "starcoretech:block/a4s_orbit_relay_top",
+    "north": "starcoretech:block/a4s_orbit_relay_side",
+    "south": "starcoretech:block/a4s_orbit_relay",
+    "west": "starcoretech:block/a4s_orbit_relay_side",
+    "east": "starcoretech:block/a4s_orbit_relay_side"
   }
 }

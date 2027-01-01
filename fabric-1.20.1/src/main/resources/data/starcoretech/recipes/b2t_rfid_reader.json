@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "TAT",
+    " S "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "A": {
+      "item": "starcoretech:b2t_adc_module"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_rfid_reader",
+    "count": 1
+  }
+}

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lunar_rover"
+    "down": "starcoretech:block/lunar_rover_top",
+    "up": "starcoretech:block/lunar_rover_top",
+    "north": "starcoretech:block/lunar_rover_side",
+    "south": "starcoretech:block/lunar_rover",
+    "west": "starcoretech:block/lunar_rover_side",
+    "east": "starcoretech:block/lunar_rover_side"
   }
 }

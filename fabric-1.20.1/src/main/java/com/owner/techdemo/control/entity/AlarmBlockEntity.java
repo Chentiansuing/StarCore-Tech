@@ -1,61 +1,90 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.util.math.Direction
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.control.entity;
 
 import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.api.IRotarySource;
 import com.owner.techdemo.control.ControlBlockEntities;
 import com.owner.techdemo.steampower.ISteamHandler;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
+import net.minecraft.world.World;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
-import net.minecraft.world.World;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build30a — 报警器。参与中央监控网络，真实读取相邻系统数据。
- */
-public class AlarmBlockEntity extends BlockEntity {
-
+public class AlarmBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int value = 0;
     private boolean alerting = false;
     private int alerts = 0;
 
-    public AlarmBlockEntity(BlockPos pos, BlockState state) {
+    public AlarmBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(ControlBlockEntities.ALARM, pos, state);
     }
 
-    public int getValue() { return value; }
-    public boolean isAlerting() { return alerting; }
-    public int getAlerts() { return alerts; }
+    public int getValue() {
+        return this.value;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, AlarmBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public boolean isAlerting() {
+        return this.alerting;
+    }
 
-        // 报警器：相邻能量/蒸汽低于 10% 或转速超速时触发
+    public int getAlerts() {
+        return this.alerts;
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, AlarmBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
         boolean alert = false;
-        for (Direction d : Direction.values()) {
-            BlockEntity n = world.getBlockEntity(pos.offset(d));
-            if (n instanceof IEnergyHandler e && e.getCapacity() > 0 && e.getEnergy()*100/e.getCapacity() < 10) alert = true;
-            if (n instanceof ISteamHandler s && s.getCapacity() > 0 && s.getSteam()*100/s.getCapacity() < 10) alert = true;
-            if (n instanceof IRotarySource r && r.getOutputRpm() > 4.5f) alert = true;
+        for (net.minecraft.util.math.Direction d : net.minecraft.util.math.Direction.values()) {
+            IRotarySource r;
+            ISteamHandler s;
+            IEnergyHandler e;
+            net.minecraft.block.entity.BlockEntity n = world.getBlockEntity(pos.offset(d));
+            if (n instanceof IEnergyHandler && (e = (IEnergyHandler)n).getCapacity() > 0 && e.getEnergy() * 100 / e.getCapacity() < 10) {
+                alert = true;
+            }
+            if (n instanceof ISteamHandler && (s = (ISteamHandler)n).getCapacity() > 0 && s.getSteam() * 100 / s.getCapacity() < 10) {
+                alert = true;
+            }
+            if (!(n instanceof IRotarySource) || !((r = (IRotarySource)n).getOutputRpm() > 4.5f)) continue;
+            alert = true;
         }
         be.alerting = alert;
-        if (alert) be.alerts++;
+        if (alert) {
+            ++be.alerts;
+        }
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("value", value);
-        nbt.putBoolean("alert", alerting);
-        nbt.putInt("alerts", alerts);
+        nbt.putInt("value", this.value);
+        nbt.putBoolean("alert", this.alerting);
+        nbt.putInt("alerts", this.alerts);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        value = nbt.getInt("value");
-        alerting = nbt.getBoolean("alert");
-        alerts = nbt.getInt("alerts");
+        this.value = nbt.getInt("value");
+        this.alerting = nbt.getBoolean("alert");
+        this.alerts = nbt.getInt("alerts");
     }
 }
+

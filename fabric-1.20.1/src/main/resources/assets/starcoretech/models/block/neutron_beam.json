@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/neutron_beam"
+    "down": "starcoretech:block/neutron_beam_top",
+    "up": "starcoretech:block/neutron_beam_top",
+    "north": "starcoretech:block/neutron_beam_side",
+    "south": "starcoretech:block/neutron_beam",
+    "west": "starcoretech:block/neutron_beam_side",
+    "east": "starcoretech:block/neutron_beam_side"
   }
 }

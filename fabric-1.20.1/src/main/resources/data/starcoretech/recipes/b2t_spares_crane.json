@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "VAV",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "V": {
+      "item": "starcoretech:b2t_proportional_valve"
+    },
+    "A": {
+      "item": "starcoretech:b2t_adc_module"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_spares_crane",
+    "count": 1
+  }
+}

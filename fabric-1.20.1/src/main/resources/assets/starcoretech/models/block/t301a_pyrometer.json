@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/t301a_pyrometer"
+    "down": "starcoretech:block/t301a_pyrometer_top",
+    "up": "starcoretech:block/t301a_pyrometer_top",
+    "north": "starcoretech:block/t301a_pyrometer_side",
+    "south": "starcoretech:block/t301a_pyrometer",
+    "west": "starcoretech:block/t301a_pyrometer_side",
+    "east": "starcoretech:block/t301a_pyrometer_side"
   }
 }

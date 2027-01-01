@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/uranium_centrifuge"
+    "down": "starcoretech:block/uranium_centrifuge_top",
+    "up": "starcoretech:block/uranium_centrifuge_top",
+    "north": "starcoretech:block/uranium_centrifuge_side",
+    "south": "starcoretech:block/uranium_centrifuge",
+    "west": "starcoretech:block/uranium_centrifuge_side",
+    "east": "starcoretech:block/uranium_centrifuge_side"
   }
 }

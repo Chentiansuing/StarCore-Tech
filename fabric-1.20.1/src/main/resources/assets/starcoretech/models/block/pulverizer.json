@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pulverizer"
+    "down": "starcoretech:block/pulverizer_top",
+    "up": "starcoretech:block/pulverizer_top",
+    "north": "starcoretech:block/pulverizer_side",
+    "south": "starcoretech:block/pulverizer",
+    "west": "starcoretech:block/pulverizer_side",
+    "east": "starcoretech:block/pulverizer_side"
   }
 }

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "TCT",
+    " S "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_servo_drive",
+    "count": 2
+  }
+}

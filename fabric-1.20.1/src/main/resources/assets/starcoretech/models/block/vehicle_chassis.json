@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/vehicle_chassis"
+    "down": "starcoretech:block/vehicle_chassis_top",
+    "up": "starcoretech:block/vehicle_chassis_top",
+    "north": "starcoretech:block/vehicle_chassis_side",
+    "south": "starcoretech:block/vehicle_chassis",
+    "west": "starcoretech:block/vehicle_chassis_side",
+    "east": "starcoretech:block/vehicle_chassis_side"
   }
 }

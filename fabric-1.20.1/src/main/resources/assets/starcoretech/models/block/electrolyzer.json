@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/electrolyzer"
+    "down": "starcoretech:block/electrolyzer_top",
+    "up": "starcoretech:block/electrolyzer_top",
+    "north": "starcoretech:block/electrolyzer_side",
+    "south": "starcoretech:block/electrolyzer",
+    "west": "starcoretech:block/electrolyzer_side",
+    "east": "starcoretech:block/electrolyzer_side"
   }
 }

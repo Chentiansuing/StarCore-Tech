@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/neural_interface"
+    "down": "starcoretech:block/neural_interface_top",
+    "up": "starcoretech:block/neural_interface_top",
+    "north": "starcoretech:block/neural_interface_side",
+    "south": "starcoretech:block/neural_interface",
+    "west": "starcoretech:block/neural_interface_side",
+    "east": "starcoretech:block/neural_interface_side"
   }
 }

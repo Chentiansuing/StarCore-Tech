@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/diagnostic_terminal"
+    "down": "starcoretech:block/diagnostic_terminal_top",
+    "up": "starcoretech:block/diagnostic_terminal_top",
+    "north": "starcoretech:block/diagnostic_terminal_side",
+    "south": "starcoretech:block/diagnostic_terminal",
+    "west": "starcoretech:block/diagnostic_terminal_side",
+    "east": "starcoretech:block/diagnostic_terminal_side"
   }
 }

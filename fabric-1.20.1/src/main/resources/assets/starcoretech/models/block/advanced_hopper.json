@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/advanced_hopper"
+    "down": "starcoretech:block/advanced_hopper_top",
+    "up": "starcoretech:block/advanced_hopper_top",
+    "north": "starcoretech:block/advanced_hopper_side",
+    "south": "starcoretech:block/advanced_hopper",
+    "west": "starcoretech:block/advanced_hopper_side",
+    "east": "starcoretech:block/advanced_hopper_side"
   }
 }

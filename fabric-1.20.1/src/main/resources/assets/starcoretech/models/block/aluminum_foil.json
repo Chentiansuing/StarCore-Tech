@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/aluminum_foil"
+    "down": "starcoretech:block/aluminum_foil_top",
+    "up": "starcoretech:block/aluminum_foil_top",
+    "north": "starcoretech:block/aluminum_foil_side",
+    "south": "starcoretech:block/aluminum_foil",
+    "west": "starcoretech:block/aluminum_foil_side",
+    "east": "starcoretech:block/aluminum_foil_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/purified_ingot_block"
+    "down": "starcoretech:block/purified_ingot_block_top",
+    "up": "starcoretech:block/purified_ingot_block_top",
+    "north": "starcoretech:block/purified_ingot_block_side",
+    "south": "starcoretech:block/purified_ingot_block",
+    "west": "starcoretech:block/purified_ingot_block_side",
+    "east": "starcoretech:block/purified_ingot_block_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/auto_furnace"
+    "down": "starcoretech:block/auto_furnace_top",
+    "up": "starcoretech:block/auto_furnace_top",
+    "north": "starcoretech:block/auto_furnace_side",
+    "south": "starcoretech:block/auto_furnace",
+    "west": "starcoretech:block/auto_furnace_side",
+    "east": "starcoretech:block/auto_furnace_side"
   }
 }

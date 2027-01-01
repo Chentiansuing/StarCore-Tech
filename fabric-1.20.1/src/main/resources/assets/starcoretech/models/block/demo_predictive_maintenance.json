@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/demo_predictive_maintenance"
+    "down": "starcoretech:block/demo_predictive_maintenance_top",
+    "up": "starcoretech:block/demo_predictive_maintenance_top",
+    "north": "starcoretech:block/demo_predictive_maintenance_side",
+    "south": "starcoretech:block/demo_predictive_maintenance",
+    "west": "starcoretech:block/demo_predictive_maintenance_side",
+    "east": "starcoretech:block/demo_predictive_maintenance_side"
   }
 }

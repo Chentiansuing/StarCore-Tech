@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/crop_tender"
+    "down": "starcoretech:block/crop_tender_top",
+    "up": "starcoretech:block/crop_tender_top",
+    "north": "starcoretech:block/crop_tender_side",
+    "south": "starcoretech:block/crop_tender",
+    "west": "starcoretech:block/crop_tender_side",
+    "east": "starcoretech:block/crop_tender_side"
   }
 }

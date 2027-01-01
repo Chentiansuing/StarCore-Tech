@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/crusher_jaw"
+    "down": "starcoretech:block/crusher_jaw_top",
+    "up": "starcoretech:block/crusher_jaw_top",
+    "north": "starcoretech:block/crusher_jaw_side",
+    "south": "starcoretech:block/crusher_jaw",
+    "west": "starcoretech:block/crusher_jaw_side",
+    "east": "starcoretech:block/crusher_jaw_side"
   }
 }

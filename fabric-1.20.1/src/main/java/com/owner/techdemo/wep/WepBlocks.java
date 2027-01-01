@@ -1,130 +1,293 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings
+ *  net.minecraft.item.BlockItem
+ *  net.minecraft.item.Item.Settings
+ *  net.minecraft.block.Block
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.registry.Registry
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.entity.BlockEntityType
+ *  net.minecraft.block.BlockState
+ *  net.minecraft.util.Identifier
+ *  net.minecraft.block.MapColor
+ *  net.minecraft.block.entity.BlockEntityTicker
+ *  net.minecraft.registry.Registries
+ *  org.jetbrains.annotations.Nullable
+ */
 package com.owner.techdemo.wep;
 
 import com.owner.techdemo.TechDemo;
 import com.owner.techdemo.block.MachineBlock;
-import com.owner.techdemo.wep.entity.*;
+import com.owner.techdemo.wep.WepBlockEntities;
+import com.owner.techdemo.wep.entity.AmplifierBlockEntity;
+import com.owner.techdemo.wep.entity.AntennaBlockEntity;
+import com.owner.techdemo.wep.entity.ConverterBlockEntity;
+import com.owner.techdemo.wep.entity.FocuserBlockEntity;
+import com.owner.techdemo.wep.entity.ReceiverBlockEntity;
+import com.owner.techdemo.wep.entity.RedirectorBlockEntity;
+import com.owner.techdemo.wep.entity.RelayBlockEntity;
+import com.owner.techdemo.wep.entity.TransmitterBlockEntity;
+import com.owner.techdemo.wep.entity.WepBatteryBlockEntity;
+import com.owner.techdemo.wep.entity.WepControllerBlockEntity;
+import com.owner.techdemo.wep.entity.WepFilterBlockEntity;
+import com.owner.techdemo.wep.entity.WepMonitorBlockEntity;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+import net.minecraft.item.BlockItem;
+import net.minecraft.item.Item;
 import net.minecraft.block.Block;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.MapColor;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.registry.Registry;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.block.entity.BlockEntityType;
+import net.minecraft.block.BlockState;
+import net.minecraft.util.Identifier;
+import net.minecraft.block.MapColor;
 import net.minecraft.block.entity.BlockEntityTicker;
 import net.minecraft.registry.Registries;
-import net.minecraft.registry.Registry;
-import net.minecraft.util.math.BlockPos;
 import org.jetbrains.annotations.Nullable;
 
-/**
- * 1.2 Beta 1.1 build254a — 无线能量传输网络：发射塔/接收器/中继/聚焦/放大/转换/储能。
- * 频率配对 + 距离衰减 + 视线遮挡 = 真正要玩家搭建优化的无线供电。
- */
 public final class WepBlocks {
+    public static final net.minecraft.block.Block TRANSMITTER = new MachineBlock<TransmitterBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(14).mapColor(net.minecraft.block.MapColor.CYAN)){
 
-    public static final Block TRANSMITTER = new MachineBlock<TransmitterBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(14).mapColor(MapColor.CYAN)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new TransmitterBlockEntity(p, s); }
-        @Override protected BlockEntityType<TransmitterBlockEntity> getBlockEntityType() { return WepBlockEntities.TRANSMITTER; }
-        @Nullable @Override protected BlockEntityTicker<TransmitterBlockEntity> getServerTicker() { return TransmitterBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new TransmitterBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<TransmitterBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.TRANSMITTER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<TransmitterBlockEntity> getServerTicker() {
+            return TransmitterBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block RECEIVER = new MachineBlock<ReceiverBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(10).mapColor(net.minecraft.block.MapColor.BLUE)){
 
-    public static final Block RECEIVER = new MachineBlock<ReceiverBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(10).mapColor(MapColor.BLUE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new ReceiverBlockEntity(p, s); }
-        @Override protected BlockEntityType<ReceiverBlockEntity> getBlockEntityType() { return WepBlockEntities.RECEIVER; }
-        @Nullable @Override protected BlockEntityTicker<ReceiverBlockEntity> getServerTicker() { return ReceiverBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new ReceiverBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<ReceiverBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.RECEIVER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<ReceiverBlockEntity> getServerTicker() {
+            return ReceiverBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block RELAY = new MachineBlock<RelayBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(8).mapColor(net.minecraft.block.MapColor.LIGHT_BLUE)){
 
-    public static final Block RELAY = new MachineBlock<RelayBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(8).mapColor(MapColor.LIGHT_BLUE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new RelayBlockEntity(p, s); }
-        @Override protected BlockEntityType<RelayBlockEntity> getBlockEntityType() { return WepBlockEntities.RELAY; }
-        @Nullable @Override protected BlockEntityTicker<RelayBlockEntity> getServerTicker() { return RelayBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new RelayBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<RelayBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.RELAY;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<RelayBlockEntity> getServerTicker() {
+            return RelayBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block FOCUSER = new MachineBlock<FocuserBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(7).mapColor(net.minecraft.block.MapColor.PURPLE)){
 
-    public static final Block FOCUSER = new MachineBlock<FocuserBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(7).mapColor(MapColor.PURPLE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new FocuserBlockEntity(p, s); }
-        @Override protected BlockEntityType<FocuserBlockEntity> getBlockEntityType() { return WepBlockEntities.FOCUSER; }
-        @Nullable @Override protected BlockEntityTicker<FocuserBlockEntity> getServerTicker() { return FocuserBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new FocuserBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<FocuserBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.FOCUSER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<FocuserBlockEntity> getServerTicker() {
+            return FocuserBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block AMPLIFIER = new MachineBlock<AmplifierBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(9).mapColor(net.minecraft.block.MapColor.MAGENTA)){
 
-    public static final Block AMPLIFIER = new MachineBlock<AmplifierBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(9).mapColor(MapColor.MAGENTA)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new AmplifierBlockEntity(p, s); }
-        @Override protected BlockEntityType<AmplifierBlockEntity> getBlockEntityType() { return WepBlockEntities.AMPLIFIER; }
-        @Nullable @Override protected BlockEntityTicker<AmplifierBlockEntity> getServerTicker() { return AmplifierBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new AmplifierBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<AmplifierBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.AMPLIFIER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<AmplifierBlockEntity> getServerTicker() {
+            return AmplifierBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block CONVERTER = new MachineBlock<ConverterBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(8).mapColor(net.minecraft.block.MapColor.ORANGE)){
 
-    public static final Block CONVERTER = new MachineBlock<ConverterBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(8).mapColor(MapColor.ORANGE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new ConverterBlockEntity(p, s); }
-        @Override protected BlockEntityType<ConverterBlockEntity> getBlockEntityType() { return WepBlockEntities.CONVERTER; }
-        @Nullable @Override protected BlockEntityTicker<ConverterBlockEntity> getServerTicker() { return ConverterBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new ConverterBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<ConverterBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.CONVERTER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<ConverterBlockEntity> getServerTicker() {
+            return ConverterBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block BATTERY = new MachineBlock<WepBatteryBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(6).mapColor(net.minecraft.block.MapColor.GREEN)){
 
-    public static final Block BATTERY = new MachineBlock<WepBatteryBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(6).mapColor(MapColor.GREEN)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new WepBatteryBlockEntity(p, s); }
-        @Override protected BlockEntityType<WepBatteryBlockEntity> getBlockEntityType() { return WepBlockEntities.BATTERY; }
-        @Nullable @Override protected BlockEntityTicker<WepBatteryBlockEntity> getServerTicker() { return WepBatteryBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new WepBatteryBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<WepBatteryBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.BATTERY;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<WepBatteryBlockEntity> getServerTicker() {
+            return WepBatteryBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block REDIRECTOR = new MachineBlock<RedirectorBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(7).mapColor(net.minecraft.block.MapColor.GOLD)){
 
-    public static final Block REDIRECTOR = new MachineBlock<RedirectorBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(7).mapColor(MapColor.GOLD)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new RedirectorBlockEntity(p, s); }
-        @Override protected BlockEntityType<RedirectorBlockEntity> getBlockEntityType() { return WepBlockEntities.REDIRECTOR; }
-        @Nullable @Override protected BlockEntityTicker<RedirectorBlockEntity> getServerTicker() { return RedirectorBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new RedirectorBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<RedirectorBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.REDIRECTOR;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<RedirectorBlockEntity> getServerTicker() {
+            return RedirectorBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block FILTER = new MachineBlock<WepFilterBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(6).mapColor(net.minecraft.block.MapColor.PINK)){
 
-    public static final Block FILTER = new MachineBlock<WepFilterBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(6).mapColor(MapColor.PINK)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new WepFilterBlockEntity(p, s); }
-        @Override protected BlockEntityType<WepFilterBlockEntity> getBlockEntityType() { return WepBlockEntities.FILTER; }
-        @Nullable @Override protected BlockEntityTicker<WepFilterBlockEntity> getServerTicker() { return WepFilterBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new WepFilterBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<WepFilterBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.FILTER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<WepFilterBlockEntity> getServerTicker() {
+            return WepFilterBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block MONITOR = new MachineBlock<WepMonitorBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(9).mapColor(net.minecraft.block.MapColor.LIGHT_BLUE)){
 
-    public static final Block MONITOR = new MachineBlock<WepMonitorBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(9).mapColor(MapColor.LIGHT_BLUE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new WepMonitorBlockEntity(p, s); }
-        @Override protected BlockEntityType<WepMonitorBlockEntity> getBlockEntityType() { return WepBlockEntities.MONITOR; }
-        @Nullable @Override protected BlockEntityTicker<WepMonitorBlockEntity> getServerTicker() { return WepMonitorBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new WepMonitorBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<WepMonitorBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.MONITOR;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<WepMonitorBlockEntity> getServerTicker() {
+            return WepMonitorBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block CONTROLLER = new MachineBlock<WepControllerBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(10).mapColor(net.minecraft.block.MapColor.RED)){
 
-    public static final Block CONTROLLER = new MachineBlock<WepControllerBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(10).mapColor(MapColor.RED)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new WepControllerBlockEntity(p, s); }
-        @Override protected BlockEntityType<WepControllerBlockEntity> getBlockEntityType() { return WepBlockEntities.CONTROLLER; }
-        @Nullable @Override protected BlockEntityTicker<WepControllerBlockEntity> getServerTicker() { return WepControllerBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new WepControllerBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<WepControllerBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.CONTROLLER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<WepControllerBlockEntity> getServerTicker() {
+            return WepControllerBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block ANTENNA = new MachineBlock<AntennaBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(5).mapColor(net.minecraft.block.MapColor.IRON_GRAY)){
 
-    public static final Block ANTENNA = new MachineBlock<AntennaBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(5).mapColor(MapColor.IRON_GRAY)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new AntennaBlockEntity(p, s); }
-        @Override protected BlockEntityType<AntennaBlockEntity> getBlockEntityType() { return WepBlockEntities.ANTENNA; }
-        @Nullable @Override protected BlockEntityTicker<AntennaBlockEntity> getServerTicker() { return AntennaBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new AntennaBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<AntennaBlockEntity> getBlockEntityType() {
+            return WepBlockEntities.ANTENNA;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<AntennaBlockEntity> getServerTicker() {
+            return AntennaBlockEntity::tick;
+        }
     };
 
     public static void register() {
-        reg("wep_transmitter", TRANSMITTER);
-        reg("wep_receiver", RECEIVER);
-        reg("wep_relay", RELAY);
-        reg("wep_focuser", FOCUSER);
-        reg("wep_amplifier", AMPLIFIER);
-        reg("wep_converter", CONVERTER);
-        reg("wep_battery", BATTERY);
-        reg("wep_redirector", REDIRECTOR);
-        reg("wep_filter", FILTER);
-        reg("wep_monitor", MONITOR);
-        reg("wep_controller", CONTROLLER);
-        reg("wep_antenna", ANTENNA);
+        WepBlocks.reg("wep_transmitter", TRANSMITTER);
+        WepBlocks.reg("wep_receiver", RECEIVER);
+        WepBlocks.reg("wep_relay", RELAY);
+        WepBlocks.reg("wep_focuser", FOCUSER);
+        WepBlocks.reg("wep_amplifier", AMPLIFIER);
+        WepBlocks.reg("wep_converter", CONVERTER);
+        WepBlocks.reg("wep_battery", BATTERY);
+        WepBlocks.reg("wep_redirector", REDIRECTOR);
+        WepBlocks.reg("wep_filter", FILTER);
+        WepBlocks.reg("wep_monitor", MONITOR);
+        WepBlocks.reg("wep_controller", CONTROLLER);
+        WepBlocks.reg("wep_antenna", ANTENNA);
     }
 
-    private static void reg(String id, Block block) {
-        Registry.register(Registries.BLOCK, TechDemo.id(id), block);
-        Registry.register(Registries.ITEM, TechDemo.id(id),
-                new net.minecraft.item.BlockItem(block, new net.minecraft.item.Item.Settings()));
+    private static void reg(String id, net.minecraft.block.Block block) {
+        net.minecraft.registry.Registry.register((net.minecraft.registry.Registry)net.minecraft.registry.Registries.BLOCK, (net.minecraft.util.Identifier)TechDemo.id(id), (Object)block);
+        net.minecraft.registry.Registry.register((net.minecraft.registry.Registry)net.minecraft.registry.Registries.ITEM, (net.minecraft.util.Identifier)TechDemo.id(id), (Object)new net.minecraft.item.BlockItem(block, new net.minecraft.item.Item.Settings()));
     }
 
-    private WepBlocks() {}
+    private WepBlocks() {
+    }
 }
+

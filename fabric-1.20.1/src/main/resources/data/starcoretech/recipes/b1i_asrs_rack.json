@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "FEF",
+    "S S"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "F": {
+      "item": "starcoretech:b1i_fiber_patch"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_asrs_rack",
+    "count": 1
+  }
+}

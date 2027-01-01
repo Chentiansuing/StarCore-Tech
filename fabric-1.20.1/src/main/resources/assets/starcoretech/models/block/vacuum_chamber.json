@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/vacuum_chamber"
+    "down": "starcoretech:block/vacuum_chamber_top",
+    "up": "starcoretech:block/vacuum_chamber_top",
+    "north": "starcoretech:block/vacuum_chamber_side",
+    "south": "starcoretech:block/vacuum_chamber",
+    "west": "starcoretech:block/vacuum_chamber_side",
+    "east": "starcoretech:block/vacuum_chamber_side"
   }
 }

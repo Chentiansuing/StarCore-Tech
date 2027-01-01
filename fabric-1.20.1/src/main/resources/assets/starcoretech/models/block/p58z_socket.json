@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/p58z_socket"
+    "down": "starcoretech:block/p58z_socket_top",
+    "up": "starcoretech:block/p58z_socket_top",
+    "north": "starcoretech:block/p58z_socket_side",
+    "south": "starcoretech:block/p58z_socket",
+    "west": "starcoretech:block/p58z_socket_side",
+    "east": "starcoretech:block/p58z_socket_side"
   }
 }

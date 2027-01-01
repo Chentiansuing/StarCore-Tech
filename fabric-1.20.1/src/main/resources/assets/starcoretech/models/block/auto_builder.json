@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/auto_builder"
+    "down": "starcoretech:block/auto_builder_top",
+    "up": "starcoretech:block/auto_builder_top",
+    "north": "starcoretech:block/auto_builder_side",
+    "south": "starcoretech:block/auto_builder",
+    "west": "starcoretech:block/auto_builder_side",
+    "east": "starcoretech:block/auto_builder_side"
   }
 }

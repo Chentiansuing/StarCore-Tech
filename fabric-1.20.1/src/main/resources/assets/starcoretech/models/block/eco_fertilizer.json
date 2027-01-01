@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/eco_fertilizer"
+    "down": "starcoretech:block/eco_fertilizer_top",
+    "up": "starcoretech:block/eco_fertilizer_top",
+    "north": "starcoretech:block/eco_fertilizer_side",
+    "south": "starcoretech:block/eco_fertilizer",
+    "west": "starcoretech:block/eco_fertilizer_side",
+    "east": "starcoretech:block/eco_fertilizer_side"
   }
 }

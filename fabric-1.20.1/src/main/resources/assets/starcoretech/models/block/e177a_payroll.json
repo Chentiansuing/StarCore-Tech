@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/e177a_payroll"
+    "down": "starcoretech:block/e177a_payroll_top",
+    "up": "starcoretech:block/e177a_payroll_top",
+    "north": "starcoretech:block/e177a_payroll_side",
+    "south": "starcoretech:block/e177a_payroll",
+    "west": "starcoretech:block/e177a_payroll_side",
+    "east": "starcoretech:block/e177a_payroll_side"
   }
 }

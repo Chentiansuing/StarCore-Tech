@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_roof_beacon"
+    "down": "starcoretech:block/corp_roof_beacon_top",
+    "up": "starcoretech:block/corp_roof_beacon_top",
+    "north": "starcoretech:block/corp_roof_beacon_side",
+    "south": "starcoretech:block/corp_roof_beacon",
+    "west": "starcoretech:block/corp_roof_beacon_side",
+    "east": "starcoretech:block/corp_roof_beacon_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/nano_scanner"
+    "down": "starcoretech:block/nano_scanner_top",
+    "up": "starcoretech:block/nano_scanner_top",
+    "north": "starcoretech:block/nano_scanner_side",
+    "south": "starcoretech:block/nano_scanner",
+    "west": "starcoretech:block/nano_scanner_side",
+    "east": "starcoretech:block/nano_scanner_side"
   }
 }

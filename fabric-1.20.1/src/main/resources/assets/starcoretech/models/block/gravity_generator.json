@@ -1,1 +1,11 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "starcoretech:block/gravity_generator"}}
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/gravity_generator_top",
+    "up": "starcoretech:block/gravity_generator_top",
+    "north": "starcoretech:block/gravity_generator_side",
+    "south": "starcoretech:block/gravity_generator",
+    "west": "starcoretech:block/gravity_generator_side",
+    "east": "starcoretech:block/gravity_generator_side"
+  }
+}

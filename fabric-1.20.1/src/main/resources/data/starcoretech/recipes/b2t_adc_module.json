@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "TCT",
+    " S "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "S": {
+      "item": "starcoretech:a5d_superconductor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_adc_module",
+    "count": 2
+  }
+}

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/p58z_stabilizer"
+    "down": "starcoretech:block/p58z_stabilizer_top",
+    "up": "starcoretech:block/p58z_stabilizer_top",
+    "north": "starcoretech:block/p58z_stabilizer_side",
+    "south": "starcoretech:block/p58z_stabilizer",
+    "west": "starcoretech:block/p58z_stabilizer_side",
+    "east": "starcoretech:block/p58z_stabilizer_side"
   }
 }

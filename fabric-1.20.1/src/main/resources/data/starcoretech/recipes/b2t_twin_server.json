@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GAG",
+    "TCT",
+    "SSS"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "A": {
+      "item": "starcoretech:b2t_adc_module"
+    },
+    "T": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "C": {
+      "item": "starcoretech:a6s_logic_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_twin_server",
+    "count": 1
+  }
+}

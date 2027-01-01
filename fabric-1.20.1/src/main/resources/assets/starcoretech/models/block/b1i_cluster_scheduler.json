@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b1i_cluster_scheduler_top",
+    "up": "starcoretech:block/b1i_cluster_scheduler_top",
+    "north": "starcoretech:block/b1i_cluster_scheduler_side",
+    "south": "starcoretech:block/b1i_cluster_scheduler",
+    "west": "starcoretech:block/b1i_cluster_scheduler_side",
+    "east": "starcoretech:block/b1i_cluster_scheduler_side"
+  }
+}

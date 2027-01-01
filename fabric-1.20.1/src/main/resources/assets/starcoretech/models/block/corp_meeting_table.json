@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_meeting_table"
+    "down": "starcoretech:block/corp_meeting_table_top",
+    "up": "starcoretech:block/corp_meeting_table_top",
+    "north": "starcoretech:block/corp_meeting_table_side",
+    "south": "starcoretech:block/corp_meeting_table",
+    "west": "starcoretech:block/corp_meeting_table_side",
+    "east": "starcoretech:block/corp_meeting_table_side"
   }
 }

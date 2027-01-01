@@ -1,45 +1,95 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.alpha2d.entity;
 
 import com.owner.techdemo.alpha2d.Alpha2dBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.SimpleInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Alpha2 build152a: 粒子探测器 - 计数/效率/信号 */
-public class ParticleDetectorBlockEntity extends BlockEntity {
+public class ParticleDetectorBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int counts = 0;
     private int efficiency = 90;
     private int signals = 0;
     private boolean online = false;
-    public ParticleDetectorBlockEntity(BlockPos pos, BlockState state) { super(Alpha2dBlockEntities.PARTICLE_DETECTOR, pos, state); }
-    public int getCounts() { return counts; }
-    public void setCounts(int v) { this.counts = v; markDirty(); }
-    public int getEfficiency() { return efficiency; }
-    public void setEfficiency(int v) { this.efficiency = v; markDirty(); }
-    public int getSignals() { return signals; }
-    public void setSignals(int v) { this.signals = v; markDirty(); }
-    public boolean getOnline() { return online; }
-    public boolean isOnline() { return online; }
-    public void setOnline(boolean v) { this.online = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, ParticleDetectorBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
-        be.signals = Math.min(1_000_000_000, be.signals + 1); be.counts = Math.min(1_000_000_000, be.counts + be.efficiency / 10);
-        be.online = be.efficiency > 0; be.markDirty();
+
+    public ParticleDetectorBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Alpha2dBlockEntities.PARTICLE_DETECTOR, pos, state);
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
-        super.writeNbt(nbt);
-        nbt.putInt("counts", counts);
-        nbt.putInt("efficiency", efficiency);
-        nbt.putInt("signals", signals);
-        nbt.putBoolean("online", online);
+    public int getCounts() {
+        return this.counts;
     }
-    @Override public void readNbt(NbtCompound nbt) {
+
+    public void setCounts(int v) {
+        this.counts = v;
+        this.markDirty();
+    }
+
+    public int getEfficiency() {
+        return this.efficiency;
+    }
+
+    public void setEfficiency(int v) {
+        this.efficiency = v;
+        this.markDirty();
+    }
+
+    public int getSignals() {
+        return this.signals;
+    }
+
+    public void setSignals(int v) {
+        this.signals = v;
+        this.markDirty();
+    }
+
+    public boolean getOnline() {
+        return this.online;
+    }
+
+    public boolean isOnline() {
+        return this.online;
+    }
+
+    public void setOnline(boolean v) {
+        this.online = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, ParticleDetectorBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
+        be.signals = Math.min(1000000000, be.signals + 1);
+        be.counts = Math.min(1000000000, be.counts + be.efficiency / 10);
+        be.online = be.efficiency > 0;
+        be.markDirty();
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putInt("counts", this.counts);
+        nbt.putInt("efficiency", this.efficiency);
+        nbt.putInt("signals", this.signals);
+        nbt.putBoolean("online", this.online);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
         this.counts = nbt.getInt("counts");
         this.efficiency = nbt.getInt("efficiency");
@@ -47,3 +97,4 @@ public class ParticleDetectorBlockEntity extends BlockEntity {
         this.online = nbt.getBoolean("online");
     }
 }
+

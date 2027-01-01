@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/moonstone_block"
+    "down": "starcoretech:block/moonstone_block_top",
+    "up": "starcoretech:block/moonstone_block_top",
+    "north": "starcoretech:block/moonstone_block_side",
+    "south": "starcoretech:block/moonstone_block",
+    "west": "starcoretech:block/moonstone_block_side",
+    "east": "starcoretech:block/moonstone_block_side"
   }
 }

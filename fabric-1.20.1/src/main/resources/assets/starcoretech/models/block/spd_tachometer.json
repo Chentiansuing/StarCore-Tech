@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/spd_tachometer"
+    "down": "starcoretech:block/spd_tachometer_top",
+    "up": "starcoretech:block/spd_tachometer_top",
+    "north": "starcoretech:block/spd_tachometer_side",
+    "south": "starcoretech:block/spd_tachometer",
+    "west": "starcoretech:block/spd_tachometer_side",
+    "east": "starcoretech:block/spd_tachometer_side"
   }
 }

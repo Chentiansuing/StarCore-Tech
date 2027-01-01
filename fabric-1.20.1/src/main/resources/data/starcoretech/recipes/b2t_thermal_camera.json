@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "CGC",
+    "SSS"
+  ],
+  "key": {
+    "I": {
+      "item": "starcoretech:b2t_ir_thermopile"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_thermal_camera",
+    "count": 1
+  }
+}

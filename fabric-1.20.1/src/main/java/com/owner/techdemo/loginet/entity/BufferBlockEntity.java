@@ -1,58 +1,96 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.inventory.SimpleInventory
+ *  net.minecraft.item.ItemStack
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.nbt.NbtElement
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.loginet.entity;
 
 import com.owner.techdemo.loginet.LogiNetBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.Inventory;
+import com.owner.techdemo.loginet.entity.StorageCoreBlockEntity;
+import net.minecraft.inventory.SimpleInventory;
 import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.nbt.NbtElement;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build83a — 缓冲仓。智能物流网络节点，真实逻辑+NBT。
- */
-public class BufferBlockEntity extends BlockEntity {
-
+public class BufferBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     public final net.minecraft.inventory.SimpleInventory buffer = new net.minecraft.inventory.SimpleInventory(9);
 
-    public BufferBlockEntity(BlockPos pos, BlockState state) {
+    public BufferBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(LogiNetBlockEntities.BUFFER, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public int getCount(){int n=0;for(int i=0;i<9;i++)n+=buffer.getStack(i).getCount();return n;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    /** 在范围内找存储核心 */
-    public static StorageCoreBlockEntity findCore(World world, BlockPos pos) {
-        for (int x=-6;x<=6;x++) for (int y=-3;y<=3;y++) for (int z=-6;z<=6;z++) {
-            BlockEntity be = world.getBlockEntity(pos.add(x,y,z));
-            if (be instanceof StorageCoreBlockEntity core) return core;
+    public int getCount() {
+        int n = 0;
+        for (int i = 0; i < 9; ++i) {
+            n += this.buffer.getStack(i).getCount();
+        }
+        return n;
+    }
+
+    public static StorageCoreBlockEntity findCore(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos) {
+        for (int x = -6; x <= 6; ++x) {
+            for (int y = -3; y <= 3; ++y) {
+                for (int z = -6; z <= 6; ++z) {
+                    net.minecraft.block.entity.BlockEntity be = world.getBlockEntity(pos.add(x, y, z));
+                    if (!(be instanceof StorageCoreBlockEntity)) continue;
+                    StorageCoreBlockEntity core = (StorageCoreBlockEntity)be;
+                    return core;
+                }
+            }
         }
         return null;
     }
 
-    public static void tick(World world, BlockPos pos, BlockState state, BufferBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-
-        // 缓冲仓：9 格临时库存，作为总线/分类机的中转
-        be.cycles++;
-        be.cycles++;
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, BufferBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        ++be.cycles;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        NbtCompound b=new NbtCompound(); for(int i=0;i<9;i++){ItemStack s=buffer.getStack(i);if(!s.isEmpty())b.put("s"+i,s.writeNbt(new NbtCompound()));} nbt.put("buf",b);
+        nbt.putInt("cycles", this.cycles);
+        net.minecraft.nbt.NbtCompound b = new net.minecraft.nbt.NbtCompound();
+        for (int i = 0; i < 9; ++i) {
+            net.minecraft.item.ItemStack s = this.buffer.getStack(i);
+            if (s.isEmpty()) continue;
+            b.put("s" + i, (net.minecraft.nbt.NbtElement)s.writeNbt(new net.minecraft.nbt.NbtCompound()));
+        }
+        nbt.put("buf", (net.minecraft.nbt.NbtElement)b);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        NbtCompound b=nbt.getCompound("buf"); for(int i=0;i<9;i++)if(b.contains("s"+i,10))buffer.setStack(i,ItemStack.fromNbt(b.getCompound("s"+i)));
+        this.cycles = nbt.getInt("cycles");
+        net.minecraft.nbt.NbtCompound b = nbt.getCompound("buf");
+        for (int i = 0; i < 9; ++i) {
+            if (!b.contains("s" + i, 10)) continue;
+            this.buffer.setStack(i, net.minecraft.item.ItemStack.fromNbt((net.minecraft.nbt.NbtCompound)b.getCompound("s" + i)));
+        }
     }
 }
+

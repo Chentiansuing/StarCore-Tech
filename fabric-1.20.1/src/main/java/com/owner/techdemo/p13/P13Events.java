@@ -1,25 +1,36 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  com.mojang.brigadier.builder.LiteralArgumentBuilder
+ *  net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback
+ *  net.minecraft.server.command.ServerCommandSource
+ *  net.minecraft.server.command.CommandManager
+ *  net.minecraft.text.Text
+ */
 package com.owner.techdemo.p13;
 
-import com.owner.techdemo.p13.entity.*;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+import com.owner.techdemo.command.StarCoreMainCommands;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
+import net.minecraft.server.command.ServerCommandSource;
 import net.minecraft.server.command.CommandManager;
 import net.minecraft.text.Text;
-import static net.minecraft.server.command.CommandManager.literal;
 
-/** 1.3 Prototype 1 — Prototype 1 · 新型科技机械 command set */
 public final class P13Events {
     public static void register() {
-        CommandRegistrationCallback.EVENT.register((d, ra, env) -> {
-            com.owner.techdemo.command.StarCoreMainCommands.add(literal("p13").executes(c -> {
-                c.getSource().sendMessage(Text.literal("§b=== 1.3 Prototype 1 · Prototype 1 · 新型科技机械 ==="));
-                c.getSource().sendMessage(Text.literal("§7/starcoremain p13 help §f- 查看帮助"));
-                return 1;
-            }).then(literal("help").executes(c -> {
-                c.getSource().sendMessage(Text.literal("§7/starcoremain p13 help §f- 本帮助"));
-                c.getSource().sendMessage(Text.literal("§7站在设备下方执行可读取其状态"));
-                return 1;
-            })));
-        });
+        CommandRegistrationCallback.EVENT.register((d, ra, env) -> StarCoreMainCommands.add((LiteralArgumentBuilder<net.minecraft.server.command.ServerCommandSource>)((LiteralArgumentBuilder)((LiteralArgumentBuilder)net.minecraft.server.command.CommandManager.literal((String)"p13").executes(c -> {
+            ((net.minecraft.server.command.ServerCommandSource)c.getSource()).sendMessage((net.minecraft.text.Text)net.minecraft.text.Text.literal((String)"\u00a7b=== 1.3 Prototype 1 \u00b7 Prototype 1 \u00b7 \u65b0\u578b\u79d1\u6280\u673a\u68b0 ==="));
+            ((net.minecraft.server.command.ServerCommandSource)c.getSource()).sendMessage((net.minecraft.text.Text)net.minecraft.text.Text.literal((String)"\u00a77/starcoremain p13 help \u00a7f- \u67e5\u770b\u5e2e\u52a9"));
+            return 1;
+        })).then(net.minecraft.server.command.CommandManager.literal((String)"help").executes(c -> {
+            ((net.minecraft.server.command.ServerCommandSource)c.getSource()).sendMessage((net.minecraft.text.Text)net.minecraft.text.Text.literal((String)"\u00a77/starcoremain p13 help \u00a7f- \u672c\u5e2e\u52a9"));
+            ((net.minecraft.server.command.ServerCommandSource)c.getSource()).sendMessage((net.minecraft.text.Text)net.minecraft.text.Text.literal((String)"\u00a77\u7ad9\u5728\u8bbe\u5907\u4e0b\u65b9\u6267\u884c\u53ef\u8bfb\u53d6\u5176\u72b6\u6001"));
+            return 1;
+        })))));
     }
-    private P13Events() {}
+
+    private P13Events() {
+    }
 }
+

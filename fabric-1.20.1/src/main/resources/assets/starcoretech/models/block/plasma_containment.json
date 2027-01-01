@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/plasma_containment"
+    "down": "starcoretech:block/plasma_containment_top",
+    "up": "starcoretech:block/plasma_containment_top",
+    "north": "starcoretech:block/plasma_containment_side",
+    "south": "starcoretech:block/plasma_containment",
+    "west": "starcoretech:block/plasma_containment_side",
+    "east": "starcoretech:block/plasma_containment_side"
   }
 }

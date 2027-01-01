@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/clock_generator"
+    "down": "starcoretech:block/clock_generator_top",
+    "up": "starcoretech:block/clock_generator_top",
+    "north": "starcoretech:block/clock_generator_side",
+    "south": "starcoretech:block/clock_generator",
+    "west": "starcoretech:block/clock_generator_side",
+    "east": "starcoretech:block/clock_generator_side"
   }
 }

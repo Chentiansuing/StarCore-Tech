@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/slag_block"
+    "down": "starcoretech:block/slag_block_top",
+    "up": "starcoretech:block/slag_block_top",
+    "north": "starcoretech:block/slag_block_side",
+    "south": "starcoretech:block/slag_block",
+    "west": "starcoretech:block/slag_block_side",
+    "east": "starcoretech:block/slag_block_side"
   }
 }

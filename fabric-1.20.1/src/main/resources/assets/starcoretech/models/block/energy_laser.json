@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/energy_laser"
+    "down": "starcoretech:block/energy_laser_top",
+    "up": "starcoretech:block/energy_laser_top",
+    "north": "starcoretech:block/energy_laser_side",
+    "south": "starcoretech:block/energy_laser",
+    "west": "starcoretech:block/energy_laser_side",
+    "east": "starcoretech:block/energy_laser_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/advanced_furnace"
+    "down": "starcoretech:block/advanced_furnace_top",
+    "up": "starcoretech:block/advanced_furnace_top",
+    "north": "starcoretech:block/advanced_furnace_side",
+    "south": "starcoretech:block/advanced_furnace",
+    "west": "starcoretech:block/advanced_furnace_side",
+    "east": "starcoretech:block/advanced_furnace_side"
   }
 }

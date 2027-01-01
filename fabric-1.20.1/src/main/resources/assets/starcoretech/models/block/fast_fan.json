@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fast_fan"
+    "down": "starcoretech:block/fast_fan_top",
+    "up": "starcoretech:block/fast_fan_top",
+    "north": "starcoretech:block/fast_fan_side",
+    "south": "starcoretech:block/fast_fan",
+    "west": "starcoretech:block/fast_fan_side",
+    "east": "starcoretech:block/fast_fan_side"
   }
 }

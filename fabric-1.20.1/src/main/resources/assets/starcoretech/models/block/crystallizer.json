@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/crystallizer"
+    "down": "starcoretech:block/crystallizer_top",
+    "up": "starcoretech:block/crystallizer_top",
+    "north": "starcoretech:block/crystallizer_side",
+    "south": "starcoretech:block/crystallizer",
+    "west": "starcoretech:block/crystallizer_side",
+    "east": "starcoretech:block/crystallizer_side"
   }
 }

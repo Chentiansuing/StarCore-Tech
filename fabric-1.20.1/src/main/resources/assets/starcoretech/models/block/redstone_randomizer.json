@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/redstone_randomizer"
+    "down": "starcoretech:block/redstone_randomizer_top",
+    "up": "starcoretech:block/redstone_randomizer_top",
+    "north": "starcoretech:block/redstone_randomizer_side",
+    "south": "starcoretech:block/redstone_randomizer",
+    "west": "starcoretech:block/redstone_randomizer_side",
+    "east": "starcoretech:block/redstone_randomizer_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/crystal_shard"
+    "down": "starcoretech:block/crystal_shard_top",
+    "up": "starcoretech:block/crystal_shard_top",
+    "north": "starcoretech:block/crystal_shard_side",
+    "south": "starcoretech:block/crystal_shard",
+    "west": "starcoretech:block/crystal_shard_side",
+    "east": "starcoretech:block/crystal_shard_side"
   }
 }

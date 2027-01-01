@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/forcefield_generator"
+    "down": "starcoretech:block/forcefield_generator_top",
+    "up": "starcoretech:block/forcefield_generator_top",
+    "north": "starcoretech:block/forcefield_generator_side",
+    "south": "starcoretech:block/forcefield_generator",
+    "west": "starcoretech:block/forcefield_generator_side",
+    "east": "starcoretech:block/forcefield_generator_side"
   }
 }

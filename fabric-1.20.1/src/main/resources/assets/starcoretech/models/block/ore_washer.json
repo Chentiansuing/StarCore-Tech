@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ore_washer"
+    "down": "starcoretech:block/ore_washer_top",
+    "up": "starcoretech:block/ore_washer_top",
+    "north": "starcoretech:block/ore_washer_side",
+    "south": "starcoretech:block/ore_washer",
+    "west": "starcoretech:block/ore_washer_side",
+    "east": "starcoretech:block/ore_washer_side"
   }
 }

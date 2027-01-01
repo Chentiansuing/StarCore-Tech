@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " V ",
+    "CTC",
+    "SSS"
+  ],
+  "key": {
+    "V": {
+      "item": "starcoretech:b2t_proportional_valve"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_pid_controller",
+    "count": 1
+  }
+}

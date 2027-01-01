@@ -1,10 +1,18 @@
-# StarCore Tech
+# StarCore Tech · WCCE
 
+> **WCCE** — *We Create and Cover Everything*（正式宣传语 / 项目别名）
+>
 > 科技 / 自动化方向的 Minecraft Fabric 大型模组（持续开发中）
 >
 > **硬约束 · 纯科技**：零魔法、零奇幻、零玄学；所有方块、配方、机制与数值必须落到真实工程原理与 SI 单位上（电力/流体/热工/力学/轨道/聚变/计算/自动化）。任何后续版本均不得引入超自然设定。独立前置库 SMTP Server API Addon 为无科技味的基础设施库，与本约束互斥且各自独立。
 
-**最新构建：v1.3-alpha6**（2026-12-26）——**半导体与超算工业（纯科技）**：`SemiconductorMechanics` 全 SI 半导体工程物理（瑞利分辨率 R=k₁λ/NA、EUV 13.5 nm/NA 0.33 → 14.3 nm、焦深、曝光剂量窗口、ISO 14644-1 洁净度、泊松良率 Y=e^(−D₀A_die) 与 Murphy 良率、α·C·V²·f + I_leak·V 芯片功耗、ṁ·c_p·ΔT 液冷换热、PUE、Amdahl 加速）；12 方块（EUV 极紫外光刻机/ISO 洁净室模块/等离子刻蚀机/薄膜沉积台/晶圆热处理炉/化学机械抛光台/晶圆测试分选机/先进封装台/液冷超算机柜/液冷分配歧管/高速互连交换矩阵/EDA 设计终端）+ 8 物品 + 17 配方；晶圆工序严格按 stage 0→4 接力（曝光→刻蚀→沉积→退火→CMP→泊松良率测试→先进封装），每片携带节点/工序/剂量 NBT，28/14/7/5/3 nm 多重曝光 1×/1×/1×/2×/4×，洁净室 ISO 与 ULPA 滤芯真实门控良率；超算机柜按 αCV²f 逐 tick 算 IT 功耗与算力，液冷流量不足或热网排热吃不下自动热降频；`A3Tech` 16 → 20 项；`/starcoremain semiconductor physics|litho|yield|power|cooling|cluster|recipes|status`。833 方块/1032 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
+**最新构建：v1.3-beta3**（2027-01-01）——纹理模型、问题修复与 Ponder 体验打磨：清理 `disc_sun` 未注册孤儿模型与纹理，25 个 32×32 贴图统一为 16×16 像素规格，11 个纯色占位贴图重画为有细节的工业纹理，963 个方块全部升级为多面细节纹理（顶/侧/前面板独立图案，新增 1926 张纹理，一眼分清设备、零学习成本）；Ponder 长按进度改为 25% 台阶刷新、键位冲突给出明确提示、0.4 秒跟手触发、中文说明按字符宽度正确换行、478 个 3D 场景按同系列真实配套方块重新编排（0 无效 ID）、163 条循环套话替换为操作提示；纹理与模型引用 0 缺失。
+
+**上一构建：v1.3-beta2**（2027-01-01）——**预测性维护与工业数字孪生（纯科技）**：`TwinMechanics` 全 SI 可靠性与状态估计工程物理（威布尔 R(t)=exp(−(t/η)^β)、失效率 λ(t)、MTTF=η·Γ(1+1/β)、ISO 10816-3 振动烈度、奈奎斯特采样 f_s≥2f_max、轴承 BPFI/BPFO、Stefan-Boltzmann 辐射换热 P=εσA(T_h⁴−T_c⁴)、超声回波 d=c·Δt/2、PID 闭环 u=K_p e+K_i∫e dt+K_d de/dt、卡尔曼滤波 K=P/(P+R)、EOQ=√(2DS/H) 与安全库存 SS=z·σ_L·√L、六西格玛 C_p/C_pk 与 1.5σ 漂移良率）；12 方块（数字孪生主控服务器/三轴振动监测仪/红外热像仪/轴承频谱分析仪/超声探伤仪/油液铁谱分析仪/PID 闭环控制器/预测性维护调度器/备件立体库/批次追溯终端/六西格玛 SPC 工位/OPC UA 实时网关）+ 8 物品 + 20 配方；振动监测真采样并卡尔曼滤波、热像仪按热网温度算辐射散热、频谱仪按奈奎斯特判据诊断轴承、超声按 5920 m/s 纵波回波定位缺陷、油液耗 8 mB 冷却液、PID 抗积分饱和、数字孪生扫描 12 格内 B1/B2 设备聚合健康度、预测性维护按威布尔估计剩余寿命、OPC UA 网关按 150 币/单入国库；四网全接，`A3Tech` 24 → 28 项；`/starcoremain beta2 physics|weibull|bearing|thermal|ultrasonic|eoq|spc|pid|recipes|status`。873 方块/1072 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
+
+**上一构建：v1.3-beta1**（2026-12-31）——**全域工业闭环 · 智能制造与集群调度（纯科技）**：`IntegrationMechanics` 全 SI 工业工程物理（OEE=A×P×Q、可用率 MTBF/(MTBF+MTTR)、约束理论瓶颈节拍 `T_b=max(T_i)`、Little's Law `L=λW`、M/M/c 排队 Erlang C、PUE 与 FLOPS/kW、卡诺余热回收 `η=0.28(1−T_c/T_h)`、液冷 `Q=ṁc_pΔT`、AGV 往返节拍与物料守恒残差）；12 方块（MES 制造执行主控台/OHT 天车吊具/AGV 充电桩/六轴伺服机械臂/CNC 数控机床/机器视觉质检工位/自动化立体仓库/超算集群调度器/液冷 CDU 分配单元/余热回收发电模块/全厂能源路由器/工业订单网关）+ 8 物品 + 20 配方；晶圆经 OHT 自动转运、CNC 精密加工与视觉质检（洁净室 ISO 门控良率）接力，AGV 电芯按 0.48 kWh 真充电，CNC 耗冷却液 24 mB 并排热 45 kJ，余热回收按热网温度真发电 220 V 并网，能源路由器 32 A 过流跳闸，工业网关消耗逻辑芯片按 120 币/单入国库；四网全接，`A3Tech` 20 → 24 项；`/starcoremain beta1 physics|oee|line|queue|energy|recipes|status`。853 方块/1052 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
+
+**历史构建：v1.3-alpha6**（2026-12-26）——**半导体与超算工业（纯科技）**：`SemiconductorMechanics` 全 SI 半导体工程物理（瑞利分辨率 R=k₁λ/NA、EUV 13.5 nm/NA 0.33 → 14.3 nm、焦深、曝光剂量窗口、ISO 14644-1 洁净度、泊松良率 Y=e^(−D₀A_die) 与 Murphy 良率、α·C·V²·f + I_leak·V 芯片功耗、ṁ·c_p·ΔT 液冷换热、PUE、Amdahl 加速）；12 方块（EUV 极紫外光刻机/ISO 洁净室模块/等离子刻蚀机/薄膜沉积台/晶圆热处理炉/化学机械抛光台/晶圆测试分选机/先进封装台/液冷超算机柜/液冷分配歧管/高速互连交换矩阵/EDA 设计终端）+ 8 物品 + 17 配方；晶圆工序严格按 stage 0→4 接力（曝光→刻蚀→沉积→退火→CMP→泊松良率测试→先进封装），每片携带节点/工序/剂量 NBT，28/14/7/5/3 nm 多重曝光 1×/1×/1×/2×/4×，洁净室 ISO 与 ULPA 滤芯真实门控良率；超算机柜按 αCV²f 逐 tick 算 IT 功耗与算力，液冷流量不足或热网排热吃不下自动热降频；`A3Tech` 16 → 20 项；`/starcoremain semiconductor physics|litho|yield|power|cooling|cluster|recipes|status`。833 方块/1032 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
 
 **上一构建：v1.3-alpha5**（2026-12-26）——**深空探测与聚变能源工业**：`DeepSpaceMechanics` 全 SI 深空力学（霍曼转移 Δv 与飞行时间、地球同步轨道 r=(μT²/4π²)^(1/3)、太空电梯缆绳比强度 σ/ρ ≥ μ(1/R−1/(R+h)) ≈ 47.4 MJ/kg、D-T 聚变 17.6 MeV/反应 ≈ 471.7 MWh/mol、光行时 t=d/c、人均 O₂ 0.84 kg/d）；**D-T 聚变托卡马克**（12 kW 点火 → 8 氘棒 + 8 氚棒/循环，42% 热电 220 V 并网、58% 排热入热网）、**同位素分离塔**（重水流体网→氘/氚/氦-3）、**闭环生命维持**（O₂/水流体网 + 代谢热入热网）、**深空通信阵列**（X 波段 8.4 GHz 自由空间链路 + 光速往返握手排队）、**太空电梯锚塔**（重力势积分扣电 + 60 MJ/kg 缆绳超载保护）、轨道船坞/探测器总装台/空间站核心/小行星对接舱/任务控制台 + 超导线圈/辐射屏蔽板，共 12 方块 + 8 物品 + 20 配方；**离子推进深空探测器**（F=0.24 N、Isp=3000 s、ṁ=8.16 mg/s、P=5.88 kW，氙与电能逐 tick 真实消耗，抵达后产数据按光行时回传）；`A3Tech` 12 → 16 项；`/starcoremain deepspace hohmann|fusion|delay|recipes|probes|status`。821 方块/1015 配方。**✓ 已 Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用；SSAA 独立仓库仍保留供其它项目作前置库，剥离内嵌 jar 仍会崩溃拒绝启动。**
 
@@ -34,11 +42,11 @@
 
 **1.2 版本线**（规范路径 `demo → alpha → beta → rc → 正式`）：Demo 1 ✓ → Alpha 1 ✓ → Beta 1/1.1 ✓ → RC 1/2 ✓ → **✅ 正式版 v1.2.0 → v1.2.1 已发布**。含无线能量传输 / 智能物流仓储 / 中央监控台 / 统一命令系统 / 多方块冶炼厂 + 真 GUI / 蒸汽动力闭环 / 高速马达传动 / 动态机械 / 核电站 / 太空纪元 / 红石逻辑等全部内容。
 
-当前源码版本：`1.3-alpha5`。821 方块/物品 + 1015 配方。
+当前源码版本：`1.3-beta3`。873 方块/物品 + 1072 配方。
 
 ## 📦 下载
 
-最新构建 **v1.3-alpha5**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha5
+最新构建 **v1.3-beta3**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-beta3
 
 上一构建 **v1.3-alpha4.1**：https://github.com/Chentiansuing/StarCore-Tech/releases/tag/v1.3-alpha4.1
 

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ore_enricher"
+    "down": "starcoretech:block/ore_enricher_top",
+    "up": "starcoretech:block/ore_enricher_top",
+    "north": "starcoretech:block/ore_enricher_side",
+    "south": "starcoretech:block/ore_enricher",
+    "west": "starcoretech:block/ore_enricher_side",
+    "east": "starcoretech:block/ore_enricher_side"
   }
 }

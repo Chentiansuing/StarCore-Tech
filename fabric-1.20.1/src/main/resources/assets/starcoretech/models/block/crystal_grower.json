@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/crystal_grower"
+    "down": "starcoretech:block/crystal_grower_top",
+    "up": "starcoretech:block/crystal_grower_top",
+    "north": "starcoretech:block/crystal_grower_side",
+    "south": "starcoretech:block/crystal_grower",
+    "west": "starcoretech:block/crystal_grower_side",
+    "east": "starcoretech:block/crystal_grower_side"
   }
 }

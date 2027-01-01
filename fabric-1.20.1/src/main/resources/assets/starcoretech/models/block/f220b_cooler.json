@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/f220b_cooler"
+    "down": "starcoretech:block/f220b_cooler_top",
+    "up": "starcoretech:block/f220b_cooler_top",
+    "north": "starcoretech:block/f220b_cooler_side",
+    "south": "starcoretech:block/f220b_cooler",
+    "west": "starcoretech:block/f220b_cooler_side",
+    "east": "starcoretech:block/f220b_cooler_side"
   }
 }

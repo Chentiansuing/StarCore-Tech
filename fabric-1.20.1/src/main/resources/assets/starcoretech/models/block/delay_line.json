@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/delay_line"
+    "down": "starcoretech:block/delay_line_top",
+    "up": "starcoretech:block/delay_line_top",
+    "north": "starcoretech:block/delay_line_side",
+    "south": "starcoretech:block/delay_line",
+    "west": "starcoretech:block/delay_line_side",
+    "east": "starcoretech:block/delay_line_side"
   }
 }

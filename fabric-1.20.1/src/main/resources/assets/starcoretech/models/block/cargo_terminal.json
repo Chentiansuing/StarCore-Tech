@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/cargo_terminal"
+    "down": "starcoretech:block/cargo_terminal_top",
+    "up": "starcoretech:block/cargo_terminal_top",
+    "north": "starcoretech:block/cargo_terminal_side",
+    "south": "starcoretech:block/cargo_terminal",
+    "west": "starcoretech:block/cargo_terminal_side",
+    "east": "starcoretech:block/cargo_terminal_side"
   }
 }

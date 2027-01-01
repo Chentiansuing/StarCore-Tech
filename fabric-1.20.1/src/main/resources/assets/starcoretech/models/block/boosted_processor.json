@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/boosted_processor"
+    "down": "starcoretech:block/boosted_processor_top",
+    "up": "starcoretech:block/boosted_processor_top",
+    "north": "starcoretech:block/boosted_processor_side",
+    "south": "starcoretech:block/boosted_processor",
+    "west": "starcoretech:block/boosted_processor_side",
+    "east": "starcoretech:block/boosted_processor_side"
   }
 }

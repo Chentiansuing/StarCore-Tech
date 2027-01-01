@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/wep_transmitter"
+    "down": "starcoretech:block/wep_transmitter_top",
+    "up": "starcoretech:block/wep_transmitter_top",
+    "north": "starcoretech:block/wep_transmitter_side",
+    "south": "starcoretech:block/wep_transmitter",
+    "west": "starcoretech:block/wep_transmitter_side",
+    "east": "starcoretech:block/wep_transmitter_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/synchrotron"
+    "down": "starcoretech:block/synchrotron_top",
+    "up": "starcoretech:block/synchrotron_top",
+    "north": "starcoretech:block/synchrotron_side",
+    "south": "starcoretech:block/synchrotron",
+    "west": "starcoretech:block/synchrotron_side",
+    "east": "starcoretech:block/synchrotron_side"
   }
 }

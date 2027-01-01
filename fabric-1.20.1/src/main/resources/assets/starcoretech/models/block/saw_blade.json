@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/saw_blade"
+    "down": "starcoretech:block/saw_blade_top",
+    "up": "starcoretech:block/saw_blade_top",
+    "north": "starcoretech:block/saw_blade_side",
+    "south": "starcoretech:block/saw_blade",
+    "west": "starcoretech:block/saw_blade_side",
+    "east": "starcoretech:block/saw_blade_side"
   }
 }

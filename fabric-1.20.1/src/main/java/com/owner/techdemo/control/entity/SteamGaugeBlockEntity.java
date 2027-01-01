@@ -1,50 +1,65 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.control.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
-import com.owner.techdemo.api.IRotarySource;
 import com.owner.techdemo.control.ControlBlockEntities;
 import com.owner.techdemo.steampower.ISteamHandler;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build30a — 蒸汽压力表。参与中央监控网络，真实读取相邻系统数据。
- */
-public class SteamGaugeBlockEntity extends BlockEntity {
-
+public class SteamGaugeBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int value = 0;
 
-    public SteamGaugeBlockEntity(BlockPos pos, BlockState state) {
+    public SteamGaugeBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(ControlBlockEntities.STEAM_GAUGE, pos, state);
     }
 
-    public int getValue() { return value; }
+    public int getValue() {
+        return this.value;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, SteamGaugeBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-
-        // 蒸汽表：统计相邻 5 格蒸汽总量
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, SteamGaugeBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
         int total = 0;
-        for (int x=-2;x<=2;x++) for (int y=-1;y<=1;y++) for (int z=-2;z<=2;z++) {
-            BlockEntity n = world.getBlockEntity(pos.add(x,y,z));
-            if (n instanceof ISteamHandler s) total += s.getSteam();
+        for (int x = -2; x <= 2; ++x) {
+            for (int y = -1; y <= 1; ++y) {
+                for (int z = -2; z <= 2; ++z) {
+                    net.minecraft.block.entity.BlockEntity n = world.getBlockEntity(pos.add(x, y, z));
+                    if (!(n instanceof ISteamHandler)) continue;
+                    ISteamHandler s = (ISteamHandler)n;
+                    total += s.getSteam();
+                }
+            }
         }
         be.value = total;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("value", value);
+        nbt.putInt("value", this.value);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        value = nbt.getInt("value");
+        this.value = nbt.getInt("value");
     }
 }
+

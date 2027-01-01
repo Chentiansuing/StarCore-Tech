@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/m113a_fuse_box"
+    "down": "starcoretech:block/m113a_fuse_box_top",
+    "up": "starcoretech:block/m113a_fuse_box_top",
+    "north": "starcoretech:block/m113a_fuse_box_side",
+    "south": "starcoretech:block/m113a_fuse_box",
+    "west": "starcoretech:block/m113a_fuse_box_side",
+    "east": "starcoretech:block/m113a_fuse_box_side"
   }
 }

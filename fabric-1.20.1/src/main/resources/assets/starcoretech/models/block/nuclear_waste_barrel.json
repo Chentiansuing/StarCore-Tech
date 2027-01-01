@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/nuclear_waste_barrel"
+    "down": "starcoretech:block/nuclear_waste_barrel_top",
+    "up": "starcoretech:block/nuclear_waste_barrel_top",
+    "north": "starcoretech:block/nuclear_waste_barrel_side",
+    "south": "starcoretech:block/nuclear_waste_barrel",
+    "west": "starcoretech:block/nuclear_waste_barrel_side",
+    "east": "starcoretech:block/nuclear_waste_barrel_side"
   }
 }

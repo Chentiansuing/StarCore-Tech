@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fast_redstone_repeater"
+    "down": "starcoretech:block/fast_redstone_repeater_top",
+    "up": "starcoretech:block/fast_redstone_repeater_top",
+    "north": "starcoretech:block/fast_redstone_repeater_side",
+    "south": "starcoretech:block/fast_redstone_repeater",
+    "west": "starcoretech:block/fast_redstone_repeater_side",
+    "east": "starcoretech:block/fast_redstone_repeater_side"
   }
 }

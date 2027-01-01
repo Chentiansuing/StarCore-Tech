@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "CEC",
+    "SSS"
+  ],
+  "key": {
+    "F": {
+      "item": "starcoretech:b1i_fiber_patch"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_industrial_gateway",
+    "count": 1
+  }
+}

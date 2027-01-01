@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pull_rope"
+    "down": "starcoretech:block/pull_rope_top",
+    "up": "starcoretech:block/pull_rope_top",
+    "north": "starcoretech:block/pull_rope_side",
+    "south": "starcoretech:block/pull_rope",
+    "west": "starcoretech:block/pull_rope_side",
+    "east": "starcoretech:block/pull_rope_side"
   }
 }

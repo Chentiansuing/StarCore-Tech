@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/singularity_containment"
+    "down": "starcoretech:block/singularity_containment_top",
+    "up": "starcoretech:block/singularity_containment_top",
+    "north": "starcoretech:block/singularity_containment_side",
+    "south": "starcoretech:block/singularity_containment",
+    "west": "starcoretech:block/singularity_containment_side",
+    "east": "starcoretech:block/singularity_containment_side"
   }
 }

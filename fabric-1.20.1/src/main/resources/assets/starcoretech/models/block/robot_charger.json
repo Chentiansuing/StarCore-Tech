@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/robot_charger"
+    "down": "starcoretech:block/robot_charger_top",
+    "up": "starcoretech:block/robot_charger_top",
+    "north": "starcoretech:block/robot_charger_side",
+    "south": "starcoretech:block/robot_charger",
+    "west": "starcoretech:block/robot_charger_side",
+    "east": "starcoretech:block/robot_charger_side"
   }
 }

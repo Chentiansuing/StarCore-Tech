@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b1i_oht_hoist_top",
+    "up": "starcoretech:block/b1i_oht_hoist_top",
+    "north": "starcoretech:block/b1i_oht_hoist_side",
+    "south": "starcoretech:block/b1i_oht_hoist",
+    "west": "starcoretech:block/b1i_oht_hoist_side",
+    "east": "starcoretech:block/b1i_oht_hoist_side"
+  }
+}

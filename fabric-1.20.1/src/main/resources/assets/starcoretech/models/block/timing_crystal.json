@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/timing_crystal"
+    "down": "starcoretech:block/timing_crystal_top",
+    "up": "starcoretech:block/timing_crystal_top",
+    "north": "starcoretech:block/timing_crystal_side",
+    "south": "starcoretech:block/timing_crystal",
+    "west": "starcoretech:block/timing_crystal_side",
+    "east": "starcoretech:block/timing_crystal_side"
   }
 }

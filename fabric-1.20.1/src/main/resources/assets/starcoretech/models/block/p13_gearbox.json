@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/p13_gearbox"
+    "down": "starcoretech:block/p13_gearbox_top",
+    "up": "starcoretech:block/p13_gearbox_top",
+    "north": "starcoretech:block/p13_gearbox_side",
+    "south": "starcoretech:block/p13_gearbox",
+    "west": "starcoretech:block/p13_gearbox_side",
+    "east": "starcoretech:block/p13_gearbox_side"
   }
 }

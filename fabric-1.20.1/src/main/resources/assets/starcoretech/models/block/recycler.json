@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/recycler"
+    "down": "starcoretech:block/recycler_top",
+    "up": "starcoretech:block/recycler_top",
+    "north": "starcoretech:block/recycler_side",
+    "south": "starcoretech:block/recycler",
+    "west": "starcoretech:block/recycler_side",
+    "east": "starcoretech:block/recycler_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/rf_cavity"
+    "down": "starcoretech:block/rf_cavity_top",
+    "up": "starcoretech:block/rf_cavity_top",
+    "north": "starcoretech:block/rf_cavity_side",
+    "south": "starcoretech:block/rf_cavity",
+    "west": "starcoretech:block/rf_cavity_side",
+    "east": "starcoretech:block/rf_cavity_side"
   }
 }

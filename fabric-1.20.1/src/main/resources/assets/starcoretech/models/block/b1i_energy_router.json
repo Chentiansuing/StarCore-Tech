@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b1i_energy_router_top",
+    "up": "starcoretech:block/b1i_energy_router_top",
+    "north": "starcoretech:block/b1i_energy_router_side",
+    "south": "starcoretech:block/b1i_energy_router",
+    "west": "starcoretech:block/b1i_energy_router_side",
+    "east": "starcoretech:block/b1i_energy_router_side"
+  }
+}

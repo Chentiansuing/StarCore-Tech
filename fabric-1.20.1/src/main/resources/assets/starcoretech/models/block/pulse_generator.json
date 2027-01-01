@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pulse_generator"
+    "down": "starcoretech:block/pulse_generator_top",
+    "up": "starcoretech:block/pulse_generator_top",
+    "north": "starcoretech:block/pulse_generator_side",
+    "south": "starcoretech:block/pulse_generator",
+    "west": "starcoretech:block/pulse_generator_side",
+    "east": "starcoretech:block/pulse_generator_side"
   }
 }

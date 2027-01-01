@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ctl_rpm_meter"
+    "down": "starcoretech:block/ctl_rpm_meter_top",
+    "up": "starcoretech:block/ctl_rpm_meter_top",
+    "north": "starcoretech:block/ctl_rpm_meter_side",
+    "south": "starcoretech:block/ctl_rpm_meter",
+    "west": "starcoretech:block/ctl_rpm_meter_side",
+    "east": "starcoretech:block/ctl_rpm_meter_side"
   }
 }

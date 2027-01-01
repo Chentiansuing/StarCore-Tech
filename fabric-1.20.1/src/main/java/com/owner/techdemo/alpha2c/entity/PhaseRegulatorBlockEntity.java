@@ -1,44 +1,96 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.alpha2c.entity;
 
 import com.owner.techdemo.alpha2c.Alpha2cBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.SimpleInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Alpha2 build103a: 相位调节器 - 调节相位差与稳定度 */
-public class PhaseRegulatorBlockEntity extends BlockEntity {
+public class PhaseRegulatorBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int phase = 0;
     private int stability = 100;
     private int adjustments = 0;
     private boolean locked = false;
-    public PhaseRegulatorBlockEntity(BlockPos pos, BlockState state) { super(Alpha2cBlockEntities.PHASE_REGULATOR, pos, state); }
-    public int getPhase() { return phase; }
-    public void setPhase(int v) { this.phase = v; markDirty(); }
-    public int getStability() { return stability; }
-    public void setStability(int v) { this.stability = v; markDirty(); }
-    public int getAdjustments() { return adjustments; }
-    public void setAdjustments(int v) { this.adjustments = v; markDirty(); }
-    public boolean getLocked() { return locked; }
-    public boolean isLocked() { return locked; }
-    public void setLocked(boolean v) { this.locked = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, PhaseRegulatorBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-        if (!be.locked) { be.phase = (be.phase + 1) % 360; be.adjustments++; be.markDirty(); }
+
+    public PhaseRegulatorBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Alpha2cBlockEntities.PHASE_REGULATOR, pos, state);
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
-        super.writeNbt(nbt);
-        nbt.putInt("phase", phase);
-        nbt.putInt("stability", stability);
-        nbt.putInt("adjustments", adjustments);
-        nbt.putBoolean("locked", locked);
+    public int getPhase() {
+        return this.phase;
     }
-    @Override public void readNbt(NbtCompound nbt) {
+
+    public void setPhase(int v) {
+        this.phase = v;
+        this.markDirty();
+    }
+
+    public int getStability() {
+        return this.stability;
+    }
+
+    public void setStability(int v) {
+        this.stability = v;
+        this.markDirty();
+    }
+
+    public int getAdjustments() {
+        return this.adjustments;
+    }
+
+    public void setAdjustments(int v) {
+        this.adjustments = v;
+        this.markDirty();
+    }
+
+    public boolean getLocked() {
+        return this.locked;
+    }
+
+    public boolean isLocked() {
+        return this.locked;
+    }
+
+    public void setLocked(boolean v) {
+        this.locked = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, PhaseRegulatorBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        if (!be.locked) {
+            be.phase = (be.phase + 1) % 360;
+            ++be.adjustments;
+            be.markDirty();
+        }
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putInt("phase", this.phase);
+        nbt.putInt("stability", this.stability);
+        nbt.putInt("adjustments", this.adjustments);
+        nbt.putBoolean("locked", this.locked);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
         this.phase = nbt.getInt("phase");
         this.stability = nbt.getInt("stability");
@@ -46,3 +98,4 @@ public class PhaseRegulatorBlockEntity extends BlockEntity {
         this.locked = nbt.getBoolean("locked");
     }
 }
+

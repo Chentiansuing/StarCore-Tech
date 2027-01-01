@@ -1,1 +1,11 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "starcoretech:block/circuit_board"}}
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/circuit_board_top",
+    "up": "starcoretech:block/circuit_board_top",
+    "north": "starcoretech:block/circuit_board_side",
+    "south": "starcoretech:block/circuit_board",
+    "west": "starcoretech:block/circuit_board_side",
+    "east": "starcoretech:block/circuit_board_side"
+  }
+}

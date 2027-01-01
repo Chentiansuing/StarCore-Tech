@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/nano_purifier"
+    "down": "starcoretech:block/nano_purifier_top",
+    "up": "starcoretech:block/nano_purifier_top",
+    "north": "starcoretech:block/nano_purifier_side",
+    "south": "starcoretech:block/nano_purifier",
+    "west": "starcoretech:block/nano_purifier_side",
+    "east": "starcoretech:block/nano_purifier_side"
   }
 }

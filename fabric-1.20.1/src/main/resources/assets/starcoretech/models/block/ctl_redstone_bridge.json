@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ctl_redstone_bridge"
+    "down": "starcoretech:block/ctl_redstone_bridge_top",
+    "up": "starcoretech:block/ctl_redstone_bridge_top",
+    "north": "starcoretech:block/ctl_redstone_bridge_side",
+    "south": "starcoretech:block/ctl_redstone_bridge",
+    "west": "starcoretech:block/ctl_redstone_bridge_side",
+    "east": "starcoretech:block/ctl_redstone_bridge_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/matter_decompressor"
+    "down": "starcoretech:block/matter_decompressor_top",
+    "up": "starcoretech:block/matter_decompressor_top",
+    "north": "starcoretech:block/matter_decompressor_side",
+    "south": "starcoretech:block/matter_decompressor",
+    "west": "starcoretech:block/matter_decompressor_side",
+    "east": "starcoretech:block/matter_decompressor_side"
   }
 }

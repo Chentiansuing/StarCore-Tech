@@ -1,46 +1,100 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.alpha2b.entity;
 
 import com.owner.techdemo.alpha2b.Alpha2bBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.SimpleInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Alpha2 build51a: 量子处理器 - 量子比特叠加计算 */
-public class QuantumProcessorBlockEntity extends BlockEntity {
+public class QuantumProcessorBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int qubits = 16;
     private int operations = 0;
     private int coherence = 100;
     private boolean stable = true;
-    public QuantumProcessorBlockEntity(BlockPos pos, BlockState state) { super(Alpha2bBlockEntities.QUANTUM_PROCESSOR, pos, state); }
-    public int getQubits() { return qubits; }
-    public void setQubits(int v) { this.qubits = v; markDirty(); }
-    public int getOperations() { return operations; }
-    public void setOperations(int v) { this.operations = v; markDirty(); }
-    public int getCoherence() { return coherence; }
-    public void setCoherence(int v) { this.coherence = v; markDirty(); }
-    public boolean getStable() { return stable; }
-    public boolean isStable() { return stable; }
-    public void setStable(boolean v) { this.stable = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, QuantumProcessorBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-        if (be.stable) { be.operations += be.qubits * be.qubits; be.coherence = Math.max(0, be.coherence - 1); }
-        if (be.coherence <= 0) { be.coherence = 100; be.stable = true; }
+
+    public QuantumProcessorBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Alpha2bBlockEntities.QUANTUM_PROCESSOR, pos, state);
+    }
+
+    public int getQubits() {
+        return this.qubits;
+    }
+
+    public void setQubits(int v) {
+        this.qubits = v;
+        this.markDirty();
+    }
+
+    public int getOperations() {
+        return this.operations;
+    }
+
+    public void setOperations(int v) {
+        this.operations = v;
+        this.markDirty();
+    }
+
+    public int getCoherence() {
+        return this.coherence;
+    }
+
+    public void setCoherence(int v) {
+        this.coherence = v;
+        this.markDirty();
+    }
+
+    public boolean getStable() {
+        return this.stable;
+    }
+
+    public boolean isStable() {
+        return this.stable;
+    }
+
+    public void setStable(boolean v) {
+        this.stable = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, QuantumProcessorBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        if (be.stable) {
+            be.operations += be.qubits * be.qubits;
+            be.coherence = Math.max(0, be.coherence - 1);
+        }
+        if (be.coherence <= 0) {
+            be.coherence = 100;
+            be.stable = true;
+        }
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("qubits", qubits);
-        nbt.putInt("operations", operations);
-        nbt.putInt("coherence", coherence);
-        nbt.putBoolean("stable", stable);
+        nbt.putInt("qubits", this.qubits);
+        nbt.putInt("operations", this.operations);
+        nbt.putInt("coherence", this.coherence);
+        nbt.putBoolean("stable", this.stable);
     }
-    @Override public void readNbt(NbtCompound nbt) {
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
         this.qubits = nbt.getInt("qubits");
         this.operations = nbt.getInt("operations");
@@ -48,3 +102,4 @@ public class QuantumProcessorBlockEntity extends BlockEntity {
         this.stable = nbt.getBoolean("stable");
     }
 }
+

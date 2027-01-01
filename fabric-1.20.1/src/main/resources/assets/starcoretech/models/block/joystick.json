@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/joystick"
+    "down": "starcoretech:block/joystick_top",
+    "up": "starcoretech:block/joystick_top",
+    "north": "starcoretech:block/joystick_side",
+    "south": "starcoretech:block/joystick",
+    "west": "starcoretech:block/joystick_side",
+    "east": "starcoretech:block/joystick_side"
   }
 }

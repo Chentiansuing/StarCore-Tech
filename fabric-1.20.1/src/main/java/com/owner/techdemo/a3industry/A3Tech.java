@@ -19,21 +19,24 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 20; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4
+    public static final int COUNT = 28; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
             "a3i_antigrav", "a3i_avionics", "a3i_fusioncell", "a3i_quantum",
             "a4s_cryo", "a4s_propulsion", "a4s_guidance", "a4s_orbital",
             "a5d_fusion", "a5d_isotope", "a5d_lifesupport", "a5d_deepspace",
-            "a6s_litho", "a6s_cleanroom", "a6s_fab", "a6s_hpc"
+            "a6s_litho", "a6s_cleanroom", "a6s_fab", "a6s_hpc",
+            "b1i_mes", "b1i_automation", "b1i_hpc_sched", "b1i_energy_loop",
+            "b2t_sensing", "b2t_twin", "b2t_spc", "b2t_opcua"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
             "反重力升力场", "惯性导航与飞控", "微型聚变电芯", "量子总装总线",
             "低温推进与深冷储存", "拉瓦尔喷管与液体火箭发动机", "惯性制导与轨道入轨控制", "卫星平台与轨道工业",
             "磁约束 D-T 聚变堆", "重水分离与同位素增殖", "闭环生命维持与深空通信", "离子推进与深空探测",
-            "EUV 光刻与多重曝光", "ISO 洁净室与缺陷控制", "晶圆工序链与先进封装", "液冷超算与高速互连"
+            "EUV 光刻与多重曝光", "ISO 洁净室与缺陷控制", "晶圆工序链与先进封装", "液冷超算与高速互连",
+            "MES 制造执行与 OEE 闭环", "OHT/AGV 与 CNC 自动化产线", "M/M/c 集群调度与液冷 CDU", "卡诺余热回收与全厂能源路由"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -55,17 +58,28 @@ public final class A3Tech extends PersistentState {
             "Alpha 6：解锁 13.5 nm EUV 光刻机、EUV 掩模与多重曝光工艺",
             "Alpha 6：解锁洁净室模块、ULPA 滤芯与泊松良率控制",
             "Alpha 6：解锁刻蚀/沉积/退火/CMP 工序链、测试分选与先进封装",
-            "Alpha 6：解锁液冷超算机柜、冷却液分配歧管与高速互连矩阵"
+            "Alpha 6：解锁液冷超算机柜、冷却液分配歧管与高速互连矩阵",
+            "Beta 1：解锁 MES 制造执行主控台、OEE/约束理论/工业网关",
+            "Beta 1：解锁 OHT 天车、AGV 充电桩、六轴机械臂、CNC 机床、视觉质检与 AS/RS",
+            "Beta 1：解锁超算集群调度器、液冷 CDU 与 M/M/c 排队调度",
+            "Beta 1：解锁余热回收发电模块、能源路由器与全厂四网闭环",
+            "Beta 2：解锁振动监测、红外热像、轴承频谱、超声探伤与油液铁谱",
+            "Beta 2：解锁数字孪生主控、卡尔曼估计、PID 闭环与威布尔预测性维护",
+            "Beta 2：解锁 EOQ 备件立体库、批次追溯与六西格玛 SPC 过程能力",
+            "Beta 2：解锁 OPC UA 确定性实时网关与全厂订单结算"
     };
     public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220, 280, 260, 340, 420,
-            520, 560, 640, 760 };
+            520, 560, 640, 760, 900, 1050, 1200, 1400, 1600, 1800, 2000, 2200 };
     public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000,
-            18000, 16000, 22000, 30000, 38000, 42000, 50000, 65000 };
+            18000, 16000, 22000, 30000, 38000, 42000, 50000, 65000, 80000, 95000, 110000, 130000,
+            150000, 170000, 190000, 210000 };
     public static final int[][] REQUIRES = {
             {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
             {3, 6}, {8, 1}, {9, 5}, {10, 7},
             {11, 6}, {12, 11}, {12, 13}, {14, 13},
-            {15, 7}, {16}, {17}, {18, 7}
+            {15, 7}, {16}, {17}, {18, 7},
+            {19, 18}, {20}, {20, 19}, {22, 21},
+            {23, 20}, {24, 22}, {24, 23}, {26, 25}
     };
 
     public double rp;

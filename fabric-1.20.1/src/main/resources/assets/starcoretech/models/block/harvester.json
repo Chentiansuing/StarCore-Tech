@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/harvester"
+    "down": "starcoretech:block/harvester_top",
+    "up": "starcoretech:block/harvester_top",
+    "north": "starcoretech:block/harvester_side",
+    "south": "starcoretech:block/harvester",
+    "west": "starcoretech:block/harvester_side",
+    "east": "starcoretech:block/harvester_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_assembly_machine_tool"
+    "down": "starcoretech:block/pa1x_assembly_machine_tool_top",
+    "up": "starcoretech:block/pa1x_assembly_machine_tool_top",
+    "north": "starcoretech:block/pa1x_assembly_machine_tool_side",
+    "south": "starcoretech:block/pa1x_assembly_machine_tool",
+    "west": "starcoretech:block/pa1x_assembly_machine_tool_side",
+    "east": "starcoretech:block/pa1x_assembly_machine_tool_side"
   }
 }

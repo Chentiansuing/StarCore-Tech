@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_audit_terminal"
+    "down": "starcoretech:block/corp_audit_terminal_top",
+    "up": "starcoretech:block/corp_audit_terminal_top",
+    "north": "starcoretech:block/corp_audit_terminal_side",
+    "south": "starcoretech:block/corp_audit_terminal",
+    "west": "starcoretech:block/corp_audit_terminal_side",
+    "east": "starcoretech:block/corp_audit_terminal_side"
   }
 }

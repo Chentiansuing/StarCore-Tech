@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/gear_item"
+    "down": "starcoretech:block/gear_item_top",
+    "up": "starcoretech:block/gear_item_top",
+    "north": "starcoretech:block/gear_item_side",
+    "south": "starcoretech:block/gear_item",
+    "west": "starcoretech:block/gear_item_side",
+    "east": "starcoretech:block/gear_item_side"
   }
 }

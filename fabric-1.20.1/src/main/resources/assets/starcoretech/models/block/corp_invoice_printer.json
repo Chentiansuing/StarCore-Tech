@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_invoice_printer"
+    "down": "starcoretech:block/corp_invoice_printer_top",
+    "up": "starcoretech:block/corp_invoice_printer_top",
+    "north": "starcoretech:block/corp_invoice_printer_side",
+    "south": "starcoretech:block/corp_invoice_printer",
+    "west": "starcoretech:block/corp_invoice_printer_side",
+    "east": "starcoretech:block/corp_invoice_printer_side"
   }
 }

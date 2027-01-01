@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pulse_encoder"
+    "down": "starcoretech:block/pulse_encoder_top",
+    "up": "starcoretech:block/pulse_encoder_top",
+    "north": "starcoretech:block/pulse_encoder_side",
+    "south": "starcoretech:block/pulse_encoder",
+    "west": "starcoretech:block/pulse_encoder_side",
+    "east": "starcoretech:block/pulse_encoder_side"
   }
 }

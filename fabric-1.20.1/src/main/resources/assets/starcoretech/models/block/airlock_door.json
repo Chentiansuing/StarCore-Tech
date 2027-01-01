@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/airlock_door"
+    "down": "starcoretech:block/airlock_door_top",
+    "up": "starcoretech:block/airlock_door_top",
+    "north": "starcoretech:block/airlock_door_side",
+    "south": "starcoretech:block/airlock_door",
+    "west": "starcoretech:block/airlock_door_side",
+    "east": "starcoretech:block/airlock_door_side"
   }
 }

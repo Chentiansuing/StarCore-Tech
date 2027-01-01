@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_bookshelf"
+    "down": "starcoretech:block/corp_bookshelf_top",
+    "up": "starcoretech:block/corp_bookshelf_top",
+    "north": "starcoretech:block/corp_bookshelf_side",
+    "south": "starcoretech:block/corp_bookshelf",
+    "west": "starcoretech:block/corp_bookshelf_side",
+    "east": "starcoretech:block/corp_bookshelf_side"
   }
 }

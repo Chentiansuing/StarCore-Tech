@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/coolant_loop"
+    "down": "starcoretech:block/coolant_loop_top",
+    "up": "starcoretech:block/coolant_loop_top",
+    "north": "starcoretech:block/coolant_loop_side",
+    "south": "starcoretech:block/coolant_loop",
+    "west": "starcoretech:block/coolant_loop_side",
+    "east": "starcoretech:block/coolant_loop_side"
   }
 }

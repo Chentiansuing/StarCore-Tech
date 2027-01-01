@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a2f_stock"
+    "down": "starcoretech:block/a2f_stock_top",
+    "up": "starcoretech:block/a2f_stock_top",
+    "north": "starcoretech:block/a2f_stock_side",
+    "south": "starcoretech:block/a2f_stock",
+    "west": "starcoretech:block/a2f_stock_side",
+    "east": "starcoretech:block/a2f_stock_side"
   }
 }

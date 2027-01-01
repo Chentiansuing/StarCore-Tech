@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/climate_controller"
+    "down": "starcoretech:block/climate_controller_top",
+    "up": "starcoretech:block/climate_controller_top",
+    "north": "starcoretech:block/climate_controller_side",
+    "south": "starcoretech:block/climate_controller",
+    "west": "starcoretech:block/climate_controller_side",
+    "east": "starcoretech:block/climate_controller_side"
   }
 }

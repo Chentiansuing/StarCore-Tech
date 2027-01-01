@@ -1,77 +1,100 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.frontier.entity;
 
 import com.owner.techdemo.frontier.FrontierBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1 — 研究台：科技树 + 解锁系统。
- *
- * 玩家消耗知识点（击杀/挖掘/冶炼积累）解锁科技节点，
- * 解锁后开放对应机器配方/加成。进度 NBT 持久化。
- */
-public class ResearchTableBlockEntity extends BlockEntity {
-
-    // 科技节点：id / 名称 / 成本
-    public static final String[] TECH_IDS = {
-        "basic_metallurgy", "advanced_furnace", "nano_basics", "fusion_theory", "quantum_storage"
-    };
-    public static final String[] TECH_NAMES = {
-        "基础冶金", "高级熔炉", "纳米基础", "聚变理论", "量子存储"
-    };
-    public static final int[] TECH_COSTS = { 50, 150, 400, 1000, 2500 };
-
+public class ResearchTableBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
+    public static final String[] TECH_IDS = new String[]{"basic_metallurgy", "advanced_furnace", "nano_basics", "fusion_theory", "quantum_storage"};
+    public static final String[] TECH_NAMES = new String[]{"\u57fa\u7840\u51b6\u91d1", "\u9ad8\u7ea7\u7194\u7089", "\u7eb3\u7c73\u57fa\u7840", "\u805a\u53d8\u7406\u8bba", "\u91cf\u5b50\u5b58\u50a8"};
+    public static final int[] TECH_COSTS = new int[]{50, 150, 400, 1000, 2500};
     private int knowledge = 0;
-    private int unlockedMask = 0; // bitmask：第 n 位表示第 n 个科技已解锁
+    private int unlockedMask = 0;
     private int cycles = 0;
 
-    public ResearchTableBlockEntity(BlockPos pos, BlockState state) {
+    public ResearchTableBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(FrontierBlockEntities.RESEARCH_TABLE, pos, state);
     }
 
-    public static void tick(World world, BlockPos pos, BlockState state, ResearchTableBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 200 != 0) return; // 每 10 秒 +1 知识（被动积累）
-        be.knowledge = Math.min(1_000_000, be.knowledge + 1);
-        be.cycles++;
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, ResearchTableBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 200L != 0L) {
+            return;
+        }
+        be.knowledge = Math.min(1000000, be.knowledge + 1);
+        ++be.cycles;
         be.markDirty();
     }
 
-    /** 尝试解锁科技，返回是否成功 */
     public boolean unlock(int index) {
-        if (index < 0 || index >= TECH_IDS.length) return false;
-        if (isUnlocked(index)) return false;
-        if (knowledge < TECH_COSTS[index]) return false;
-        knowledge -= TECH_COSTS[index];
-        unlockedMask |= (1 << index);
-        markDirty();
+        if (index < 0 || index >= TECH_IDS.length) {
+            return false;
+        }
+        if (this.isUnlocked(index)) {
+            return false;
+        }
+        if (this.knowledge < TECH_COSTS[index]) {
+            return false;
+        }
+        this.knowledge -= TECH_COSTS[index];
+        this.unlockedMask |= 1 << index;
+        this.markDirty();
         return true;
     }
 
     public boolean isUnlocked(int index) {
-        return (unlockedMask & (1 << index)) != 0;
+        return (this.unlockedMask & 1 << index) != 0;
     }
 
-    public int getKnowledge() { return knowledge; }
-    public void addKnowledge(int amount) { this.knowledge = Math.min(1_000_000, knowledge + amount); markDirty(); }
-    public int getUnlockedMask() { return unlockedMask; }
-    public int getUnlockedCount() { return Integer.bitCount(unlockedMask); }
-    public int getCycles() { return cycles; }
+    public int getKnowledge() {
+        return this.knowledge;
+    }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    public void addKnowledge(int amount) {
+        this.knowledge = Math.min(1000000, this.knowledge + amount);
+        this.markDirty();
+    }
+
+    public int getUnlockedMask() {
+        return this.unlockedMask;
+    }
+
+    public int getUnlockedCount() {
+        return Integer.bitCount(this.unlockedMask);
+    }
+
+    public int getCycles() {
+        return this.cycles;
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("Knowledge", knowledge);
-        nbt.putInt("Unlocked", unlockedMask);
-        nbt.putInt("Cycles", cycles);
+        nbt.putInt("Knowledge", this.knowledge);
+        nbt.putInt("Unlocked", this.unlockedMask);
+        nbt.putInt("Cycles", this.cycles);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        knowledge = nbt.getInt("Knowledge");
-        unlockedMask = nbt.getInt("Unlocked");
-        cycles = nbt.getInt("Cycles");
+        this.knowledge = nbt.getInt("Knowledge");
+        this.unlockedMask = nbt.getInt("Unlocked");
+        this.cycles = nbt.getInt("Cycles");
     }
 }
+

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/maintenance_bay"
+    "down": "starcoretech:block/maintenance_bay_top",
+    "up": "starcoretech:block/maintenance_bay_top",
+    "north": "starcoretech:block/maintenance_bay_side",
+    "south": "starcoretech:block/maintenance_bay",
+    "west": "starcoretech:block/maintenance_bay_side",
+    "east": "starcoretech:block/maintenance_bay_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/flip_flop_d"
+    "down": "starcoretech:block/flip_flop_d_top",
+    "up": "starcoretech:block/flip_flop_d_top",
+    "north": "starcoretech:block/flip_flop_d_side",
+    "south": "starcoretech:block/flip_flop_d",
+    "west": "starcoretech:block/flip_flop_d_side",
+    "east": "starcoretech:block/flip_flop_d_side"
   }
 }

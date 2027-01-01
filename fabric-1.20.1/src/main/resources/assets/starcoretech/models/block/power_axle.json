@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/power_axle"
+    "down": "starcoretech:block/power_axle_top",
+    "up": "starcoretech:block/power_axle_top",
+    "north": "starcoretech:block/power_axle_side",
+    "south": "starcoretech:block/power_axle",
+    "west": "starcoretech:block/power_axle_side",
+    "east": "starcoretech:block/power_axle_side"
   }
 }

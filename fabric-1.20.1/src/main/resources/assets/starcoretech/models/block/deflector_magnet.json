@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/deflector_magnet"
+    "down": "starcoretech:block/deflector_magnet_top",
+    "up": "starcoretech:block/deflector_magnet_top",
+    "north": "starcoretech:block/deflector_magnet_side",
+    "south": "starcoretech:block/deflector_magnet",
+    "west": "starcoretech:block/deflector_magnet_side",
+    "east": "starcoretech:block/deflector_magnet_side"
   }
 }

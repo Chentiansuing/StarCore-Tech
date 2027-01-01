@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/magnetic_coil"
+    "down": "starcoretech:block/magnetic_coil_top",
+    "up": "starcoretech:block/magnetic_coil_top",
+    "north": "starcoretech:block/magnetic_coil_side",
+    "south": "starcoretech:block/magnetic_coil",
+    "west": "starcoretech:block/magnetic_coil_side",
+    "east": "starcoretech:block/magnetic_coil_side"
   }
 }

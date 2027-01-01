@@ -43,3 +43,7 @@ smtp-server-api-addon/
 # WorkBuddy published app markers
 .wbapp_*.genie
 website/downloads/
+
+# Python bytecode
+__pycache__/
+*.pyc

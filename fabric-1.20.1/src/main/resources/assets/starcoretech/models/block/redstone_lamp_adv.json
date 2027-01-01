@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/redstone_lamp_adv"
+    "down": "starcoretech:block/redstone_lamp_adv_top",
+    "up": "starcoretech:block/redstone_lamp_adv_top",
+    "north": "starcoretech:block/redstone_lamp_adv_side",
+    "south": "starcoretech:block/redstone_lamp_adv",
+    "west": "starcoretech:block/redstone_lamp_adv_side",
+    "east": "starcoretech:block/redstone_lamp_adv_side"
   }
 }

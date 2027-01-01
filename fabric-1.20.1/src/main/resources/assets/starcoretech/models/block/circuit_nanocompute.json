@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/circuit_nanocompute"
+    "down": "starcoretech:block/circuit_nanocompute_top",
+    "up": "starcoretech:block/circuit_nanocompute_top",
+    "north": "starcoretech:block/circuit_nanocompute_side",
+    "south": "starcoretech:block/circuit_nanocompute",
+    "west": "starcoretech:block/circuit_nanocompute_side",
+    "east": "starcoretech:block/circuit_nanocompute_side"
   }
 }

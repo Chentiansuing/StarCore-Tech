@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "CFC",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:a6s_logic_chip"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "F": {
+      "item": "starcoretech:b1i_fiber_patch"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_industrial_ssd",
+    "count": 1
+  }
+}

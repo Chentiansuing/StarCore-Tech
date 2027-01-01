@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_financial_server"
+    "down": "starcoretech:block/corp_financial_server_top",
+    "up": "starcoretech:block/corp_financial_server_top",
+    "north": "starcoretech:block/corp_financial_server_side",
+    "south": "starcoretech:block/corp_financial_server",
+    "west": "starcoretech:block/corp_financial_server_side",
+    "east": "starcoretech:block/corp_financial_server_side"
   }
 }

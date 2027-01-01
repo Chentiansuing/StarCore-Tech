@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a5d_fusion_reactor"
+    "down": "starcoretech:block/a5d_fusion_reactor_top",
+    "up": "starcoretech:block/a5d_fusion_reactor_top",
+    "north": "starcoretech:block/a5d_fusion_reactor_side",
+    "south": "starcoretech:block/a5d_fusion_reactor",
+    "west": "starcoretech:block/a5d_fusion_reactor_side",
+    "east": "starcoretech:block/a5d_fusion_reactor_side"
   }
 }

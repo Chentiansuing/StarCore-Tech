@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ctl_data_logger"
+    "down": "starcoretech:block/ctl_data_logger_top",
+    "up": "starcoretech:block/ctl_data_logger_top",
+    "north": "starcoretech:block/ctl_data_logger_side",
+    "south": "starcoretech:block/ctl_data_logger",
+    "west": "starcoretech:block/ctl_data_logger_side",
+    "east": "starcoretech:block/ctl_data_logger_side"
   }
 }

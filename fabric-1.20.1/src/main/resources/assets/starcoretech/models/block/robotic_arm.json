@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/robotic_arm"
+    "down": "starcoretech:block/robotic_arm_top",
+    "up": "starcoretech:block/robotic_arm_top",
+    "north": "starcoretech:block/robotic_arm_side",
+    "south": "starcoretech:block/robotic_arm",
+    "west": "starcoretech:block/robotic_arm_side",
+    "east": "starcoretech:block/robotic_arm_side"
   }
 }

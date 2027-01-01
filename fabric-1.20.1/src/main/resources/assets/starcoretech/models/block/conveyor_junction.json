@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/conveyor_junction"
+    "down": "starcoretech:block/conveyor_junction_top",
+    "up": "starcoretech:block/conveyor_junction_top",
+    "north": "starcoretech:block/conveyor_junction_side",
+    "south": "starcoretech:block/conveyor_junction",
+    "west": "starcoretech:block/conveyor_junction_side",
+    "east": "starcoretech:block/conveyor_junction_side"
   }
 }

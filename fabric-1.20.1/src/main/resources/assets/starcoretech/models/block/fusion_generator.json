@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fusion_generator"
+    "down": "starcoretech:block/fusion_generator_top",
+    "up": "starcoretech:block/fusion_generator_top",
+    "north": "starcoretech:block/fusion_generator_side",
+    "south": "starcoretech:block/fusion_generator",
+    "west": "starcoretech:block/fusion_generator_side",
+    "east": "starcoretech:block/fusion_generator_side"
   }
 }

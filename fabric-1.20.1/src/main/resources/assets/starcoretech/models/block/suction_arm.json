@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/suction_arm"
+    "down": "starcoretech:block/suction_arm_top",
+    "up": "starcoretech:block/suction_arm_top",
+    "north": "starcoretech:block/suction_arm_side",
+    "south": "starcoretech:block/suction_arm",
+    "west": "starcoretech:block/suction_arm_side",
+    "east": "starcoretech:block/suction_arm_side"
   }
 }

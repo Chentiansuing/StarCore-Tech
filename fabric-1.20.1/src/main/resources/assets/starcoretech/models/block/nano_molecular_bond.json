@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/nano_molecular_bond"
+    "down": "starcoretech:block/nano_molecular_bond_top",
+    "up": "starcoretech:block/nano_molecular_bond_top",
+    "north": "starcoretech:block/nano_molecular_bond_side",
+    "south": "starcoretech:block/nano_molecular_bond",
+    "west": "starcoretech:block/nano_molecular_bond_side",
+    "east": "starcoretech:block/nano_molecular_bond_side"
   }
 }

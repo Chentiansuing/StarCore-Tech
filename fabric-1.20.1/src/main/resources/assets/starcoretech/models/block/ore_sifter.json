@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ore_sifter"
+    "down": "starcoretech:block/ore_sifter_top",
+    "up": "starcoretech:block/ore_sifter_top",
+    "north": "starcoretech:block/ore_sifter_side",
+    "south": "starcoretech:block/ore_sifter",
+    "west": "starcoretech:block/ore_sifter_side",
+    "east": "starcoretech:block/ore_sifter_side"
   }
 }

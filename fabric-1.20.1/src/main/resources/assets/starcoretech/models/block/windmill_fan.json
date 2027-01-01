@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/windmill_fan"
+    "down": "starcoretech:block/windmill_fan_top",
+    "up": "starcoretech:block/windmill_fan_top",
+    "north": "starcoretech:block/windmill_fan_side",
+    "south": "starcoretech:block/windmill_fan",
+    "west": "starcoretech:block/windmill_fan_side",
+    "east": "starcoretech:block/windmill_fan_side"
   }
 }

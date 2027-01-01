@@ -288,6 +288,18 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.a6semiconductor.A6Items.register();
         com.owner.techdemo.a6semiconductor.A6Events.register();
 
+        // 1.3 Beta 1: 全域工业闭环（MES / OHT / AGV / 机械臂 / CNC / 视觉质检 / AS/RS / 集群调度 / CDU / 余热回收）
+        com.owner.techdemo.b1integration.B1Blocks.register();
+        com.owner.techdemo.b1integration.B1BlockEntities.register();
+        com.owner.techdemo.b1integration.B1Items.register();
+        com.owner.techdemo.b1integration.B1Events.register();
+
+        // 1.3 Beta 2: 预测性维护与数字孪生（威布尔可靠性 / 振动频谱 / 卡尔曼滤波 / PID / EOQ / SPC）
+        com.owner.techdemo.b2twin.B2Blocks.register();
+        com.owner.techdemo.b2twin.B2BlockEntities.register();
+        com.owner.techdemo.b2twin.B2Items.register();
+        com.owner.techdemo.b2twin.B2Events.register();
+
         // 创造模式标签页
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(TECH_CORE);

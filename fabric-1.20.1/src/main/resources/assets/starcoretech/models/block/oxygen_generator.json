@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/oxygen_generator"
+    "down": "starcoretech:block/oxygen_generator_top",
+    "up": "starcoretech:block/oxygen_generator_top",
+    "north": "starcoretech:block/oxygen_generator_side",
+    "south": "starcoretech:block/oxygen_generator",
+    "west": "starcoretech:block/oxygen_generator_side",
+    "east": "starcoretech:block/oxygen_generator_side"
   }
 }

@@ -1,44 +1,96 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.alpha2b.entity;
 
 import com.owner.techdemo.alpha2b.Alpha2bBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.SimpleInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Alpha2 build51a: 机器人大脑 - AI 决策与学习计数 */
-public class RobotBrainBlockEntity extends BlockEntity {
+public class RobotBrainBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int decisions = 0;
     private int learning = 0;
     private int iq = 100;
     private boolean awake = true;
-    public RobotBrainBlockEntity(BlockPos pos, BlockState state) { super(Alpha2bBlockEntities.ROBOT_BRAIN, pos, state); }
-    public int getDecisions() { return decisions; }
-    public void setDecisions(int v) { this.decisions = v; markDirty(); }
-    public int getLearning() { return learning; }
-    public void setLearning(int v) { this.learning = v; markDirty(); }
-    public int getIq() { return iq; }
-    public void setIq(int v) { this.iq = v; markDirty(); }
-    public boolean getAwake() { return awake; }
-    public boolean isAwake() { return awake; }
-    public void setAwake(boolean v) { this.awake = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, RobotBrainBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
-        if (be.awake) { be.decisions += 2; be.learning++; be.markDirty(); }
+
+    public RobotBrainBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Alpha2bBlockEntities.ROBOT_BRAIN, pos, state);
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
-        super.writeNbt(nbt);
-        nbt.putInt("decisions", decisions);
-        nbt.putInt("learning", learning);
-        nbt.putInt("iq", iq);
-        nbt.putBoolean("awake", awake);
+    public int getDecisions() {
+        return this.decisions;
     }
-    @Override public void readNbt(NbtCompound nbt) {
+
+    public void setDecisions(int v) {
+        this.decisions = v;
+        this.markDirty();
+    }
+
+    public int getLearning() {
+        return this.learning;
+    }
+
+    public void setLearning(int v) {
+        this.learning = v;
+        this.markDirty();
+    }
+
+    public int getIq() {
+        return this.iq;
+    }
+
+    public void setIq(int v) {
+        this.iq = v;
+        this.markDirty();
+    }
+
+    public boolean getAwake() {
+        return this.awake;
+    }
+
+    public boolean isAwake() {
+        return this.awake;
+    }
+
+    public void setAwake(boolean v) {
+        this.awake = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, RobotBrainBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
+        if (be.awake) {
+            be.decisions += 2;
+            ++be.learning;
+            be.markDirty();
+        }
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putInt("decisions", this.decisions);
+        nbt.putInt("learning", this.learning);
+        nbt.putInt("iq", this.iq);
+        nbt.putBoolean("awake", this.awake);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
         this.decisions = nbt.getInt("decisions");
         this.learning = nbt.getInt("learning");
@@ -46,3 +98,4 @@ public class RobotBrainBlockEntity extends BlockEntity {
         this.awake = nbt.getBoolean("awake");
     }
 }
+

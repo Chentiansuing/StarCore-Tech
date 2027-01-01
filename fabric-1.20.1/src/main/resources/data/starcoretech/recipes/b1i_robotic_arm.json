@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " H ",
+    "RDH",
+    "SBS"
+  ],
+  "key": {
+    "H": {
+      "item": "starcoretech:b1i_harmonic_reducer"
+    },
+    "R": {
+      "item": "starcoretech:b1i_linear_rail"
+    },
+    "D": {
+      "item": "starcoretech:b1i_servo_drive"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "B": {
+      "item": "starcoretech:f220b_seal"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_robotic_arm",
+    "count": 1
+  }
+}

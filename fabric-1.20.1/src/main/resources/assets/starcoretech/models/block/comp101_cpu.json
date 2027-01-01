@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/comp101_cpu"
+    "down": "starcoretech:block/comp101_cpu_top",
+    "up": "starcoretech:block/comp101_cpu_top",
+    "north": "starcoretech:block/comp101_cpu_side",
+    "south": "starcoretech:block/comp101_cpu",
+    "west": "starcoretech:block/comp101_cpu_side",
+    "east": "starcoretech:block/comp101_cpu_side"
   }
 }

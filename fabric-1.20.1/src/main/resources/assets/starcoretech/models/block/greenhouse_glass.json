@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/greenhouse_glass"
+    "down": "starcoretech:block/greenhouse_glass_top",
+    "up": "starcoretech:block/greenhouse_glass_top",
+    "north": "starcoretech:block/greenhouse_glass_side",
+    "south": "starcoretech:block/greenhouse_glass",
+    "west": "starcoretech:block/greenhouse_glass_side",
+    "east": "starcoretech:block/greenhouse_glass_side"
   }
 }

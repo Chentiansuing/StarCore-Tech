@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_drive_shaft"
+    "down": "starcoretech:block/pa1x_drive_shaft_top",
+    "up": "starcoretech:block/pa1x_drive_shaft_top",
+    "north": "starcoretech:block/pa1x_drive_shaft_side",
+    "south": "starcoretech:block/pa1x_drive_shaft",
+    "west": "starcoretech:block/pa1x_drive_shaft_side",
+    "east": "starcoretech:block/pa1x_drive_shaft_side"
   }
 }

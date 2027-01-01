@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/transmission_shaft"
+    "down": "starcoretech:block/transmission_shaft_top",
+    "up": "starcoretech:block/transmission_shaft_top",
+    "north": "starcoretech:block/transmission_shaft_side",
+    "south": "starcoretech:block/transmission_shaft",
+    "west": "starcoretech:block/transmission_shaft_side",
+    "east": "starcoretech:block/transmission_shaft_side"
   }
 }

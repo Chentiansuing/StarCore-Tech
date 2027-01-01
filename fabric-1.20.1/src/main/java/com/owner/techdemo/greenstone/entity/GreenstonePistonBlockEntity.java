@@ -1,38 +1,96 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.greenstone.entity;
 
 import com.owner.techdemo.greenstone.GreenstoneBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
+import com.owner.techdemo.greenstone.GreenstoneNetwork;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** 1.3 Prototype 1: 绿石活塞 - 由绿石信号驱动的强力活塞，推力计数与行程记录 */
-public class GreenstonePistonBlockEntity extends BlockEntity {
+public class GreenstonePistonBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private boolean extended = false;
     private int pushes = 0;
     private int force = 15;
-    public GreenstonePistonBlockEntity(BlockPos pos, BlockState state) { super(GreenstoneBlockEntities.GREENSTONE_PISTON, pos, state); }
-    public boolean getExtended() { return extended; }
-    public boolean isExtended() { return extended; }
-    public void setExtended(boolean v) { this.extended = v; markDirty(); }
-    public int getPushes() { return pushes; }
-    public void setPushes(int v) { this.pushes = v; markDirty(); }
-    public int getForce() { return force; }
-    public void setForce(int v) { this.force = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, GreenstonePistonBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
-        int s = com.owner.techdemo.greenstone.GreenstoneNetwork.signalAt(world, pos.down());
-        boolean now = s > 0;
-        if (now && !be.isExtended()) { be.setExtended(true); be.setPushes(be.getPushes()+1); }
-        else if (!now && be.isExtended()) be.setExtended(false);
-        be.setForce(s); be.markDirty();
+
+    public GreenstonePistonBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(GreenstoneBlockEntities.GREENSTONE_PISTON, pos, state);
     }
-    @Override protected void writeNbt(NbtCompound nbt) { super.writeNbt(nbt);         nbt.putBoolean("extended", extended);
-        nbt.putInt("pushes", pushes);
-        nbt.putInt("force", force); }
-    @Override public void readNbt(NbtCompound nbt) { super.readNbt(nbt);         this.extended = nbt.getBoolean("extended");
+
+    public boolean getExtended() {
+        return this.extended;
+    }
+
+    public boolean isExtended() {
+        return this.extended;
+    }
+
+    public void setExtended(boolean v) {
+        this.extended = v;
+        this.markDirty();
+    }
+
+    public int getPushes() {
+        return this.pushes;
+    }
+
+    public void setPushes(int v) {
+        this.pushes = v;
+        this.markDirty();
+    }
+
+    public int getForce() {
+        return this.force;
+    }
+
+    public void setForce(int v) {
+        this.force = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, GreenstonePistonBlockEntity be) {
+        boolean now;
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
+        int s = GreenstoneNetwork.signalAt(world, pos.down());
+        boolean bl = now = s > 0;
+        if (now && !be.isExtended()) {
+            be.setExtended(true);
+            be.setPushes(be.getPushes() + 1);
+        } else if (!now && be.isExtended()) {
+            be.setExtended(false);
+        }
+        be.setForce(s);
+        be.markDirty();
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putBoolean("extended", this.extended);
+        nbt.putInt("pushes", this.pushes);
+        nbt.putInt("force", this.force);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.readNbt(nbt);
+        this.extended = nbt.getBoolean("extended");
         this.pushes = nbt.getInt("pushes");
-        this.force = nbt.getInt("force"); }
+        this.force = nbt.getInt("force");
+    }
 }
+

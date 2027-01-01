@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a6s_wafer_furnace"
+    "down": "starcoretech:block/a6s_wafer_furnace_top",
+    "up": "starcoretech:block/a6s_wafer_furnace_top",
+    "north": "starcoretech:block/a6s_wafer_furnace_side",
+    "south": "starcoretech:block/a6s_wafer_furnace",
+    "west": "starcoretech:block/a6s_wafer_furnace_side",
+    "east": "starcoretech:block/a6s_wafer_furnace_side"
   }
 }

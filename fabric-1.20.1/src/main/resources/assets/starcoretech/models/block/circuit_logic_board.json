@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/circuit_logic_board"
+    "down": "starcoretech:block/circuit_logic_board_top",
+    "up": "starcoretech:block/circuit_logic_board_top",
+    "north": "starcoretech:block/circuit_logic_board_side",
+    "south": "starcoretech:block/circuit_logic_board",
+    "west": "starcoretech:block/circuit_logic_board_side",
+    "east": "starcoretech:block/circuit_logic_board_side"
   }
 }

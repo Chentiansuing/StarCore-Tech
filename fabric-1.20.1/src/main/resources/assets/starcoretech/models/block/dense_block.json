@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/dense_block"
+    "down": "starcoretech:block/dense_block_top",
+    "up": "starcoretech:block/dense_block_top",
+    "north": "starcoretech:block/dense_block_side",
+    "south": "starcoretech:block/dense_block",
+    "west": "starcoretech:block/dense_block_side",
+    "east": "starcoretech:block/dense_block_side"
   }
 }

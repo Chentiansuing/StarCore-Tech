@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/p58z_breaker"
+    "down": "starcoretech:block/p58z_breaker_top",
+    "up": "starcoretech:block/p58z_breaker_top",
+    "north": "starcoretech:block/p58z_breaker_side",
+    "south": "starcoretech:block/p58z_breaker",
+    "west": "starcoretech:block/p58z_breaker_side",
+    "east": "starcoretech:block/p58z_breaker_side"
   }
 }

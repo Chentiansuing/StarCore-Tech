@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b1i_vision_qc_top",
+    "up": "starcoretech:block/b1i_vision_qc_top",
+    "north": "starcoretech:block/b1i_vision_qc_side",
+    "south": "starcoretech:block/b1i_vision_qc",
+    "west": "starcoretech:block/b1i_vision_qc_side",
+    "east": "starcoretech:block/b1i_vision_qc_side"
+  }
+}

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/sp_boiler"
+    "down": "starcoretech:block/sp_boiler_top",
+    "up": "starcoretech:block/sp_boiler_top",
+    "north": "starcoretech:block/sp_boiler_side",
+    "south": "starcoretech:block/sp_boiler",
+    "west": "starcoretech:block/sp_boiler_side",
+    "east": "starcoretech:block/sp_boiler_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_coffee_machine"
+    "down": "starcoretech:block/corp_coffee_machine_top",
+    "up": "starcoretech:block/corp_coffee_machine_top",
+    "north": "starcoretech:block/corp_coffee_machine_side",
+    "south": "starcoretech:block/corp_coffee_machine",
+    "west": "starcoretech:block/corp_coffee_machine_side",
+    "east": "starcoretech:block/corp_coffee_machine_side"
   }
 }

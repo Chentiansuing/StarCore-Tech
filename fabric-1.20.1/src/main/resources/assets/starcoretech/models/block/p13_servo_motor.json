@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/p13_servo_motor"
+    "down": "starcoretech:block/p13_servo_motor_top",
+    "up": "starcoretech:block/p13_servo_motor_top",
+    "north": "starcoretech:block/p13_servo_motor_side",
+    "south": "starcoretech:block/p13_servo_motor",
+    "west": "starcoretech:block/p13_servo_motor_side",
+    "east": "starcoretech:block/p13_servo_motor_side"
   }
 }

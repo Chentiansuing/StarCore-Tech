@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a4s_propellant_tank"
+    "down": "starcoretech:block/a4s_propellant_tank_top",
+    "up": "starcoretech:block/a4s_propellant_tank_top",
+    "north": "starcoretech:block/a4s_propellant_tank_side",
+    "south": "starcoretech:block/a4s_propellant_tank",
+    "west": "starcoretech:block/a4s_propellant_tank_side",
+    "east": "starcoretech:block/a4s_propellant_tank_side"
   }
 }

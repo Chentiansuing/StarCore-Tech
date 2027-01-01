@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b2t_predictive_scheduler_top",
+    "up": "starcoretech:block/b2t_predictive_scheduler_top",
+    "north": "starcoretech:block/b2t_predictive_scheduler_side",
+    "south": "starcoretech:block/b2t_predictive_scheduler",
+    "west": "starcoretech:block/b2t_predictive_scheduler_side",
+    "east": "starcoretech:block/b2t_predictive_scheduler_side"
+  }
+}

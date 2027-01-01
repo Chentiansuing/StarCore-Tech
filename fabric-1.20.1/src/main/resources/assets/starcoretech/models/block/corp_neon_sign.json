@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_neon_sign"
+    "down": "starcoretech:block/corp_neon_sign_top",
+    "up": "starcoretech:block/corp_neon_sign_top",
+    "north": "starcoretech:block/corp_neon_sign_side",
+    "south": "starcoretech:block/corp_neon_sign",
+    "west": "starcoretech:block/corp_neon_sign_side",
+    "east": "starcoretech:block/corp_neon_sign_side"
   }
 }

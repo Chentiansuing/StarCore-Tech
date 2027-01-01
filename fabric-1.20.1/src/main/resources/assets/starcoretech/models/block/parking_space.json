@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/parking_space"
+    "down": "starcoretech:block/parking_space_top",
+    "up": "starcoretech:block/parking_space_top",
+    "north": "starcoretech:block/parking_space_side",
+    "south": "starcoretech:block/parking_space",
+    "west": "starcoretech:block/parking_space_side",
+    "east": "starcoretech:block/parking_space_side"
   }
 }

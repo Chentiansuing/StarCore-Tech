@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/nanite_assembler"
+    "down": "starcoretech:block/nanite_assembler_top",
+    "up": "starcoretech:block/nanite_assembler_top",
+    "north": "starcoretech:block/nanite_assembler_side",
+    "south": "starcoretech:block/nanite_assembler",
+    "west": "starcoretech:block/nanite_assembler_side",
+    "east": "starcoretech:block/nanite_assembler_side"
   }
 }

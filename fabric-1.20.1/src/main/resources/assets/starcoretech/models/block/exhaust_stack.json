@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/exhaust_stack"
+    "down": "starcoretech:block/exhaust_stack_top",
+    "up": "starcoretech:block/exhaust_stack_top",
+    "north": "starcoretech:block/exhaust_stack_side",
+    "south": "starcoretech:block/exhaust_stack",
+    "west": "starcoretech:block/exhaust_stack_side",
+    "east": "starcoretech:block/exhaust_stack_side"
   }
 }

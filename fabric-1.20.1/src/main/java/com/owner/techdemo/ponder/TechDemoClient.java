@@ -32,8 +32,10 @@ public class TechDemoClient implements ClientModInitializer {
                     GLFW.GLFW_KEY_O, "category.starcoretech.ponder"));
 
     private int holdTicks = 0;
-    private static final int REQUIRED_TICKS = 10; // 0.5 秒长按
+    private static final int REQUIRED_TICKS = 8; // 0.4 秒长按，更跟手
     private String lastTargetKey = "";
+    private boolean conflictWarned = false;
+    private int lastPct = -1;
 
     @Override
     public void onInitializeClient() {
@@ -80,8 +82,14 @@ public class TechDemoClient implements ClientModInitializer {
             if (PONDER_KEY.getBoundKeyTranslationKey().equals(mc.options.forwardKey.getBoundKeyTranslationKey())) {
                 holdTicks = 0;
                 lastTargetKey = "";
+                if (!conflictWarned) {
+                    conflictWarned = true;
+                    mc.player.sendMessage(net.minecraft.text.Text.literal(
+                            "\u00a7e[思索] 键位与前进冲突，请在「选项 \u2192 控制设置 \u2192 星核科技 \u00b7 思索」改到 U 键"), false);
+                }
                 return;
             }
+            conflictWarned = false;
 
             // 解析当前"可思索"目标：仅手持模组物品
             String target = resolveTarget(mc);
@@ -93,14 +101,20 @@ public class TechDemoClient implements ClientModInitializer {
             if (PONDER_KEY.isPressed()) {
                 holdTicks++;
                 int pct = Math.min(100, holdTicks * 100 / REQUIRED_TICKS);
-                mc.player.sendMessage(net.minecraft.text.Text.literal(
-                        "§b[思索] §f" + target + " ... " + pct + "%"), true);
+                // 只在 25% 台阶刷新行动栏，避免每 tick 刷屏抖动
+                if (pct != lastPct && (pct % 25 == 0)) {
+                    lastPct = pct;
+                    mc.player.sendMessage(net.minecraft.text.Text.literal(
+                            "§b[思索] §f" + target + " ... " + pct + "%"), true);
+                }
                 if (holdTicks >= REQUIRED_TICKS) {
                     holdTicks = 0;
+                    lastPct = -1;
                     PonderScreen.open(target); // 3D 场景演示，替代文字书
                 }
             } else {
                 holdTicks = 0;
+                lastPct = -1;
             }
         });
     }

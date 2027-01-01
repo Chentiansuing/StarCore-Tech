@@ -1,49 +1,62 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.wep.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.wep.WepBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build254a — 波束聚焦器。无线能量网络设备，真实逻辑+NBT。
- */
-public class FocuserBlockEntity extends BlockEntity {
-
+public class FocuserBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     public static final int CAPACITY = 8000;
     private int focus = 0;
 
-    public FocuserBlockEntity(BlockPos pos, BlockState state) {
+    public FocuserBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(WepBlockEntities.FOCUSER, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public int getFocus(){return focus;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, FocuserBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public int getFocus() {
+        return this.focus;
+    }
 
-        // 聚焦器：缩小波束扩散，提升 LINK 效率（此处记录聚焦档位，供接收器查询）
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, FocuserBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
         be.focus = world.getReceivedRedstonePower(pos) / 4;
-        be.cycles++;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putInt("focus", focus);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putInt("focus", this.focus);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        focus = nbt.getInt("focus");
+        this.cycles = nbt.getInt("cycles");
+        this.focus = nbt.getInt("focus");
     }
 }
+

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_precision_circuit"
+    "down": "starcoretech:block/pa1x_precision_circuit_top",
+    "up": "starcoretech:block/pa1x_precision_circuit_top",
+    "north": "starcoretech:block/pa1x_precision_circuit_side",
+    "south": "starcoretech:block/pa1x_precision_circuit",
+    "west": "starcoretech:block/pa1x_precision_circuit_side",
+    "east": "starcoretech:block/pa1x_precision_circuit_side"
   }
 }

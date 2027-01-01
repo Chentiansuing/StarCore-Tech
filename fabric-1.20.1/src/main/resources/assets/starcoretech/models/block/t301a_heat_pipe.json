@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/t301a_heat_pipe"
+    "down": "starcoretech:block/t301a_heat_pipe_top",
+    "up": "starcoretech:block/t301a_heat_pipe_top",
+    "north": "starcoretech:block/t301a_heat_pipe_side",
+    "south": "starcoretech:block/t301a_heat_pipe",
+    "west": "starcoretech:block/t301a_heat_pipe_side",
+    "east": "starcoretech:block/t301a_heat_pipe_side"
   }
 }

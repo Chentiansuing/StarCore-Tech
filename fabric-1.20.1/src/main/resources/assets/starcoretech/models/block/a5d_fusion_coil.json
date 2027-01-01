@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a5d_fusion_coil"
+    "down": "starcoretech:block/a5d_fusion_coil_top",
+    "up": "starcoretech:block/a5d_fusion_coil_top",
+    "north": "starcoretech:block/a5d_fusion_coil_side",
+    "south": "starcoretech:block/a5d_fusion_coil",
+    "west": "starcoretech:block/a5d_fusion_coil_side",
+    "east": "starcoretech:block/a5d_fusion_coil_side"
   }
 }

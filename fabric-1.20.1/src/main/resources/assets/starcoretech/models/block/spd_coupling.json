@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/spd_coupling"
+    "down": "starcoretech:block/spd_coupling_top",
+    "up": "starcoretech:block/spd_coupling_top",
+    "north": "starcoretech:block/spd_coupling_side",
+    "south": "starcoretech:block/spd_coupling",
+    "west": "starcoretech:block/spd_coupling_side",
+    "east": "starcoretech:block/spd_coupling_side"
   }
 }

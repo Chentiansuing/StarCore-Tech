@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/infinite_tank"
+    "down": "starcoretech:block/infinite_tank_top",
+    "up": "starcoretech:block/infinite_tank_top",
+    "north": "starcoretech:block/infinite_tank_side",
+    "south": "starcoretech:block/infinite_tank",
+    "west": "starcoretech:block/infinite_tank_side",
+    "east": "starcoretech:block/infinite_tank_side"
   }
 }

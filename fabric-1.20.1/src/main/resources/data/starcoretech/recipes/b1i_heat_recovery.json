@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C C",
+    "THT",
+    "SSS"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "T": {
+      "item": "starcoretech:t301a_thermocouple"
+    },
+    "H": {
+      "item": "starcoretech:f220b_heat_core"
+    },
+    "S": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_heat_recovery",
+    "count": 1
+  }
+}

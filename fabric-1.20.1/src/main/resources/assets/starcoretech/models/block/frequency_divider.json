@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/frequency_divider"
+    "down": "starcoretech:block/frequency_divider_top",
+    "up": "starcoretech:block/frequency_divider_top",
+    "north": "starcoretech:block/frequency_divider_side",
+    "south": "starcoretech:block/frequency_divider",
+    "west": "starcoretech:block/frequency_divider_side",
+    "east": "starcoretech:block/frequency_divider_side"
   }
 }

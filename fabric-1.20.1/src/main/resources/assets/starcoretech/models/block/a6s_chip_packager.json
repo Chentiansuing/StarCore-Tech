@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a6s_chip_packager"
+    "down": "starcoretech:block/a6s_chip_packager_top",
+    "up": "starcoretech:block/a6s_chip_packager_top",
+    "north": "starcoretech:block/a6s_chip_packager_side",
+    "south": "starcoretech:block/a6s_chip_packager",
+    "west": "starcoretech:block/a6s_chip_packager_side",
+    "east": "starcoretech:block/a6s_chip_packager_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/portal_resonator"
+    "down": "starcoretech:block/portal_resonator_top",
+    "up": "starcoretech:block/portal_resonator_top",
+    "north": "starcoretech:block/portal_resonator_side",
+    "south": "starcoretech:block/portal_resonator",
+    "west": "starcoretech:block/portal_resonator_side",
+    "east": "starcoretech:block/portal_resonator_side"
   }
 }

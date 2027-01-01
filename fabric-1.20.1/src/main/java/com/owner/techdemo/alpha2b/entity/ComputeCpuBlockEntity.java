@@ -1,47 +1,95 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.alpha2b.entity;
 
 import com.owner.techdemo.alpha2b.Alpha2bBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.SimpleInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Alpha2 build51a: 处理器CPU - 执行指令计数与温度 */
-public class ComputeCpuBlockEntity extends BlockEntity {
+public class ComputeCpuBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int instructions = 0;
     private int temperature = 20;
     private int cores = 4;
     private boolean throttled = false;
-    public ComputeCpuBlockEntity(BlockPos pos, BlockState state) { super(Alpha2bBlockEntities.COMPUTE_CPU, pos, state); }
-    public int getInstructions() { return instructions; }
-    public void setInstructions(int v) { this.instructions = v; markDirty(); }
-    public int getTemperature() { return temperature; }
-    public void setTemperature(int v) { this.temperature = v; markDirty(); }
-    public int getCores() { return cores; }
-    public void setCores(int v) { this.cores = v; markDirty(); }
-    public boolean getThrottled() { return throttled; }
-    public boolean isThrottled() { return throttled; }
-    public void setThrottled(boolean v) { this.throttled = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, ComputeCpuBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+
+    public ComputeCpuBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Alpha2bBlockEntities.COMPUTE_CPU, pos, state);
+    }
+
+    public int getInstructions() {
+        return this.instructions;
+    }
+
+    public void setInstructions(int v) {
+        this.instructions = v;
+        this.markDirty();
+    }
+
+    public int getTemperature() {
+        return this.temperature;
+    }
+
+    public void setTemperature(int v) {
+        this.temperature = v;
+        this.markDirty();
+    }
+
+    public int getCores() {
+        return this.cores;
+    }
+
+    public void setCores(int v) {
+        this.cores = v;
+        this.markDirty();
+    }
+
+    public boolean getThrottled() {
+        return this.throttled;
+    }
+
+    public boolean isThrottled() {
+        return this.throttled;
+    }
+
+    public void setThrottled(boolean v) {
+        this.throttled = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, ComputeCpuBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
         be.instructions += be.cores * 100;
         be.temperature = Math.min(100, be.temperature + 1);
         be.throttled = be.temperature >= 90;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("instructions", instructions);
-        nbt.putInt("temperature", temperature);
-        nbt.putInt("cores", cores);
-        nbt.putBoolean("throttled", throttled);
+        nbt.putInt("instructions", this.instructions);
+        nbt.putInt("temperature", this.temperature);
+        nbt.putInt("cores", this.cores);
+        nbt.putBoolean("throttled", this.throttled);
     }
-    @Override public void readNbt(NbtCompound nbt) {
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
         this.instructions = nbt.getInt("instructions");
         this.temperature = nbt.getInt("temperature");
@@ -49,3 +97,4 @@ public class ComputeCpuBlockEntity extends BlockEntity {
         this.throttled = nbt.getBoolean("throttled");
     }
 }
+

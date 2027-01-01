@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_intercom"
+    "down": "starcoretech:block/corp_intercom_top",
+    "up": "starcoretech:block/corp_intercom_top",
+    "north": "starcoretech:block/corp_intercom_side",
+    "south": "starcoretech:block/corp_intercom",
+    "west": "starcoretech:block/corp_intercom_side",
+    "east": "starcoretech:block/corp_intercom_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/item_merger"
+    "down": "starcoretech:block/item_merger_top",
+    "up": "starcoretech:block/item_merger_top",
+    "north": "starcoretech:block/item_merger_side",
+    "south": "starcoretech:block/item_merger",
+    "west": "starcoretech:block/item_merger_side",
+    "east": "starcoretech:block/item_merger_side"
   }
 }

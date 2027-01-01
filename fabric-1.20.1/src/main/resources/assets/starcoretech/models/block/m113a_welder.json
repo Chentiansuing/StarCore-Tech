@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/m113a_welder"
+    "down": "starcoretech:block/m113a_welder_top",
+    "up": "starcoretech:block/m113a_welder_top",
+    "north": "starcoretech:block/m113a_welder_side",
+    "south": "starcoretech:block/m113a_welder",
+    "west": "starcoretech:block/m113a_welder_side",
+    "east": "starcoretech:block/m113a_welder_side"
   }
 }

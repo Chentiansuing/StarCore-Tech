@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/f220b_condenser"
+    "down": "starcoretech:block/f220b_condenser_top",
+    "up": "starcoretech:block/f220b_condenser_top",
+    "north": "starcoretech:block/f220b_condenser_side",
+    "south": "starcoretech:block/f220b_condenser",
+    "west": "starcoretech:block/f220b_condenser_side",
+    "east": "starcoretech:block/f220b_condenser_side"
   }
 }

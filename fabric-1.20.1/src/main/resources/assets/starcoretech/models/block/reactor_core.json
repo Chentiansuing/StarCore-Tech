@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/reactor_core"
+    "down": "starcoretech:block/reactor_core_top",
+    "up": "starcoretech:block/reactor_core_top",
+    "north": "starcoretech:block/reactor_core_side",
+    "south": "starcoretech:block/reactor_core",
+    "west": "starcoretech:block/reactor_core_side",
+    "east": "starcoretech:block/reactor_core_side"
   }
 }

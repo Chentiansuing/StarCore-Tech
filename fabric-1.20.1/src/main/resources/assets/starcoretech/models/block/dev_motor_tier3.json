@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/dev_motor_tier3"
+    "down": "starcoretech:block/dev_motor_tier3_top",
+    "up": "starcoretech:block/dev_motor_tier3_top",
+    "north": "starcoretech:block/dev_motor_tier3_side",
+    "south": "starcoretech:block/dev_motor_tier3",
+    "west": "starcoretech:block/dev_motor_tier3_side",
+    "east": "starcoretech:block/dev_motor_tier3_side"
   }
 }

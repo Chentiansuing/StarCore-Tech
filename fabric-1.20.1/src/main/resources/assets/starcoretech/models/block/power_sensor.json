@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/power_sensor"
+    "down": "starcoretech:block/power_sensor_top",
+    "up": "starcoretech:block/power_sensor_top",
+    "north": "starcoretech:block/power_sensor_side",
+    "south": "starcoretech:block/power_sensor",
+    "west": "starcoretech:block/power_sensor_side",
+    "east": "starcoretech:block/power_sensor_side"
   }
 }

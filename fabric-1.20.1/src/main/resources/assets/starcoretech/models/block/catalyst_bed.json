@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/catalyst_bed"
+    "down": "starcoretech:block/catalyst_bed_top",
+    "up": "starcoretech:block/catalyst_bed_top",
+    "north": "starcoretech:block/catalyst_bed_side",
+    "south": "starcoretech:block/catalyst_bed",
+    "west": "starcoretech:block/catalyst_bed_side",
+    "east": "starcoretech:block/catalyst_bed_side"
   }
 }

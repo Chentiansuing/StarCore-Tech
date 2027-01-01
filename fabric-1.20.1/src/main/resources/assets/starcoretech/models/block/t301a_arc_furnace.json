@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/t301a_arc_furnace"
+    "down": "starcoretech:block/t301a_arc_furnace_top",
+    "up": "starcoretech:block/t301a_arc_furnace_top",
+    "north": "starcoretech:block/t301a_arc_furnace_side",
+    "south": "starcoretech:block/t301a_arc_furnace",
+    "west": "starcoretech:block/t301a_arc_furnace_side",
+    "east": "starcoretech:block/t301a_arc_furnace_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/reinforced_glass"
+    "down": "starcoretech:block/reinforced_glass_top",
+    "up": "starcoretech:block/reinforced_glass_top",
+    "north": "starcoretech:block/reinforced_glass_side",
+    "south": "starcoretech:block/reinforced_glass",
+    "west": "starcoretech:block/reinforced_glass_side",
+    "east": "starcoretech:block/reinforced_glass_side"
   }
 }

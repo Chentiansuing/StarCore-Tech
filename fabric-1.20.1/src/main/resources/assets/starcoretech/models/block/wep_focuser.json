@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/wep_focuser"
+    "down": "starcoretech:block/wep_focuser_top",
+    "up": "starcoretech:block/wep_focuser_top",
+    "north": "starcoretech:block/wep_focuser_side",
+    "south": "starcoretech:block/wep_focuser",
+    "west": "starcoretech:block/wep_focuser_side",
+    "east": "starcoretech:block/wep_focuser_side"
   }
 }

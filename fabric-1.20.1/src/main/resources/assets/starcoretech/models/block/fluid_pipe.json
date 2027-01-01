@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fluid_pipe"
+    "down": "starcoretech:block/fluid_pipe_top",
+    "up": "starcoretech:block/fluid_pipe_top",
+    "north": "starcoretech:block/fluid_pipe_side",
+    "south": "starcoretech:block/fluid_pipe",
+    "west": "starcoretech:block/fluid_pipe_side",
+    "east": "starcoretech:block/fluid_pipe_side"
   }
 }

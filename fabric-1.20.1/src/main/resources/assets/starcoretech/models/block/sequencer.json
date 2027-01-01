@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/sequencer"
+    "down": "starcoretech:block/sequencer_top",
+    "up": "starcoretech:block/sequencer_top",
+    "north": "starcoretech:block/sequencer_side",
+    "south": "starcoretech:block/sequencer",
+    "west": "starcoretech:block/sequencer_side",
+    "east": "starcoretech:block/sequencer_side"
   }
 }

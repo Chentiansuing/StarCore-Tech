@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/separator"
+    "down": "starcoretech:block/separator_top",
+    "up": "starcoretech:block/separator_top",
+    "north": "starcoretech:block/separator_side",
+    "south": "starcoretech:block/separator",
+    "west": "starcoretech:block/separator_side",
+    "east": "starcoretech:block/separator_side"
   }
 }

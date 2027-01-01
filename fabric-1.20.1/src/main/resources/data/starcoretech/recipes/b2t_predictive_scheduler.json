@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "ECE",
+    "SSS"
+  ],
+  "key": {
+    "R": {
+      "item": "starcoretech:b2t_rubidium_clock"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "C": {
+      "item": "starcoretech:a6s_logic_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_predictive_scheduler",
+    "count": 1
+  }
+}

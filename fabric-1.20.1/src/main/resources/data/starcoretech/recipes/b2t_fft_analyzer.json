@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ECT",
+    "SSS"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:b2t_adc_module"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_fft_analyzer",
+    "count": 1
+  }
+}

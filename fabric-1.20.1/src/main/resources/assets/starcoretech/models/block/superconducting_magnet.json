@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/superconducting_magnet"
+    "down": "starcoretech:block/superconducting_magnet_top",
+    "up": "starcoretech:block/superconducting_magnet_top",
+    "north": "starcoretech:block/superconducting_magnet_side",
+    "south": "starcoretech:block/superconducting_magnet",
+    "west": "starcoretech:block/superconducting_magnet_side",
+    "east": "starcoretech:block/superconducting_magnet_side"
   }
 }

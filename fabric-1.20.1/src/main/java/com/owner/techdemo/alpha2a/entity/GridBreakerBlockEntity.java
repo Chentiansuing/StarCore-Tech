@@ -1,46 +1,97 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.alpha2a.entity;
 
 import com.owner.techdemo.alpha2a.Alpha2aBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.SimpleInventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Alpha2 build15a: 断路器 - 电流超阈值自动跳闸，可复位 */
-public class GridBreakerBlockEntity extends BlockEntity {
+public class GridBreakerBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int limit = 240;
     private int current = 0;
     private boolean tripped = false;
     private int trips = 0;
-    public GridBreakerBlockEntity(BlockPos pos, BlockState state) { super(Alpha2aBlockEntities.GRID_BREAKER, pos, state); }
-    public int getLimit() { return limit; }
-    public void setLimit(int v) { this.limit = v; markDirty(); }
-    public int getCurrent() { return current; }
-    public void setCurrent(int v) { this.current = v; markDirty(); }
-    public boolean getTripped() { return tripped; }
-    public boolean isTripped() { return tripped; }
-    public void setTripped(boolean v) { this.tripped = v; markDirty(); }
-    public int getTrips() { return trips; }
-    public void setTrips(int v) { this.trips = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, GridBreakerBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+
+    public GridBreakerBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Alpha2aBlockEntities.GRID_BREAKER, pos, state);
+    }
+
+    public int getLimit() {
+        return this.limit;
+    }
+
+    public void setLimit(int v) {
+        this.limit = v;
+        this.markDirty();
+    }
+
+    public int getCurrent() {
+        return this.current;
+    }
+
+    public void setCurrent(int v) {
+        this.current = v;
+        this.markDirty();
+    }
+
+    public boolean getTripped() {
+        return this.tripped;
+    }
+
+    public boolean isTripped() {
+        return this.tripped;
+    }
+
+    public void setTripped(boolean v) {
+        this.tripped = v;
+        this.markDirty();
+    }
+
+    public int getTrips() {
+        return this.trips;
+    }
+
+    public void setTrips(int v) {
+        this.trips = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, GridBreakerBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
         be.current = world.getReceivedRedstonePower(pos) * 16;
-        if (be.current > be.limit && !be.tripped) { be.tripped = true; be.trips++; }
+        if (be.current > be.limit && !be.tripped) {
+            be.tripped = true;
+            ++be.trips;
+        }
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("limit", limit);
-        nbt.putInt("current", current);
-        nbt.putBoolean("tripped", tripped);
-        nbt.putInt("trips", trips);
+        nbt.putInt("limit", this.limit);
+        nbt.putInt("current", this.current);
+        nbt.putBoolean("tripped", this.tripped);
+        nbt.putInt("trips", this.trips);
     }
-    @Override public void readNbt(NbtCompound nbt) {
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
         this.limit = nbt.getInt("limit");
         this.current = nbt.getInt("current");
@@ -48,3 +99,4 @@ public class GridBreakerBlockEntity extends BlockEntity {
         this.trips = nbt.getInt("trips");
     }
 }
+

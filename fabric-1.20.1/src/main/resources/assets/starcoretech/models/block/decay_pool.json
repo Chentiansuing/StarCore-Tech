@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/decay_pool"
+    "down": "starcoretech:block/decay_pool_top",
+    "up": "starcoretech:block/decay_pool_top",
+    "north": "starcoretech:block/decay_pool_side",
+    "south": "starcoretech:block/decay_pool",
+    "west": "starcoretech:block/decay_pool_side",
+    "east": "starcoretech:block/decay_pool_side"
   }
 }

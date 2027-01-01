@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/leaching_vat"
+    "down": "starcoretech:block/leaching_vat_top",
+    "up": "starcoretech:block/leaching_vat_top",
+    "north": "starcoretech:block/leaching_vat_side",
+    "south": "starcoretech:block/leaching_vat",
+    "west": "starcoretech:block/leaching_vat_side",
+    "east": "starcoretech:block/leaching_vat_side"
   }
 }

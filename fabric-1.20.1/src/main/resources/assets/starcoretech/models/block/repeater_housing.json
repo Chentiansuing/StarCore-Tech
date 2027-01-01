@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/repeater_housing"
+    "down": "starcoretech:block/repeater_housing_top",
+    "up": "starcoretech:block/repeater_housing_top",
+    "north": "starcoretech:block/repeater_housing_side",
+    "south": "starcoretech:block/repeater_housing",
+    "west": "starcoretech:block/repeater_housing_side",
+    "east": "starcoretech:block/repeater_housing_side"
   }
 }

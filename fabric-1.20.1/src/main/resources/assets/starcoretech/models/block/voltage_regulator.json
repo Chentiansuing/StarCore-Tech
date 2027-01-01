@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/voltage_regulator"
+    "down": "starcoretech:block/voltage_regulator_top",
+    "up": "starcoretech:block/voltage_regulator_top",
+    "north": "starcoretech:block/voltage_regulator_side",
+    "south": "starcoretech:block/voltage_regulator",
+    "west": "starcoretech:block/voltage_regulator_side",
+    "east": "starcoretech:block/voltage_regulator_side"
   }
 }

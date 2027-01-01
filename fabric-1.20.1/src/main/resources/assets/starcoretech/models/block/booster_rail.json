@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/booster_rail"
+    "down": "starcoretech:block/booster_rail_top",
+    "up": "starcoretech:block/booster_rail_top",
+    "north": "starcoretech:block/booster_rail_side",
+    "south": "starcoretech:block/booster_rail",
+    "west": "starcoretech:block/booster_rail_side",
+    "east": "starcoretech:block/booster_rail_side"
   }
 }

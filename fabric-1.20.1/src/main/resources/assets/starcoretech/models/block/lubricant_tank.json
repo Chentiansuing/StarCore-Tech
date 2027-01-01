@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lubricant_tank"
+    "down": "starcoretech:block/lubricant_tank_top",
+    "up": "starcoretech:block/lubricant_tank_top",
+    "north": "starcoretech:block/lubricant_tank_side",
+    "south": "starcoretech:block/lubricant_tank",
+    "west": "starcoretech:block/lubricant_tank_side",
+    "east": "starcoretech:block/lubricant_tank_side"
   }
 }

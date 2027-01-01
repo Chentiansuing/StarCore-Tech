@@ -1,49 +1,62 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.wep.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.wep.WepBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build254a — 网络控制器。无线能量网络设备，真实逻辑+NBT。
- */
-public class WepControllerBlockEntity extends BlockEntity {
-
+public class WepControllerBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     public static final int CAPACITY = 8000;
     private boolean enabled = false;
 
-    public WepControllerBlockEntity(BlockPos pos, BlockState state) {
+    public WepControllerBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(WepBlockEntities.CONTROLLER, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public boolean isEnabled(){return enabled;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, WepControllerBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public boolean isEnabled() {
+        return this.enabled;
+    }
 
-        // 控制器：红石信号全局开关（相邻设备查询）
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, WepControllerBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
         be.enabled = world.getReceivedRedstonePower(pos) > 0;
-        be.cycles++;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putBoolean("enabled", enabled);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putBoolean("enabled", this.enabled);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        enabled = nbt.getBoolean("enabled");
+        this.cycles = nbt.getInt("cycles");
+        this.enabled = nbt.getBoolean("enabled");
     }
 }
+

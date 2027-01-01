@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/silo"
+    "down": "starcoretech:block/silo_top",
+    "up": "starcoretech:block/silo_top",
+    "north": "starcoretech:block/silo_side",
+    "south": "starcoretech:block/silo",
+    "west": "starcoretech:block/silo_side",
+    "east": "starcoretech:block/silo_side"
   }
 }

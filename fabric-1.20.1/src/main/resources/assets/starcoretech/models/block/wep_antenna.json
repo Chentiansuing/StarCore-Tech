@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/wep_antenna"
+    "down": "starcoretech:block/wep_antenna_top",
+    "up": "starcoretech:block/wep_antenna_top",
+    "north": "starcoretech:block/wep_antenna_side",
+    "south": "starcoretech:block/wep_antenna",
+    "west": "starcoretech:block/wep_antenna_side",
+    "east": "starcoretech:block/wep_antenna_side"
   }
 }

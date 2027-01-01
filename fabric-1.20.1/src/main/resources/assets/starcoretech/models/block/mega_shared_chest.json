@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/mega_shared_chest"
+    "down": "starcoretech:block/mega_shared_chest_top",
+    "up": "starcoretech:block/mega_shared_chest_top",
+    "north": "starcoretech:block/mega_shared_chest_side",
+    "south": "starcoretech:block/mega_shared_chest",
+    "west": "starcoretech:block/mega_shared_chest_side",
+    "east": "starcoretech:block/mega_shared_chest_side"
   }
 }

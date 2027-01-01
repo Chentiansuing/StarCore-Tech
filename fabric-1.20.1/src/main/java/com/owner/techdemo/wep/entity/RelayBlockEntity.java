@@ -1,49 +1,65 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.wep.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.wep.WepBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build254a — 无线中继塔。无线能量网络设备，真实逻辑+NBT。
- */
-public class RelayBlockEntity extends BlockEntity {
-
+public class RelayBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     public static final int CAPACITY = 8000;
     private int frequency = 1;
 
-    public RelayBlockEntity(BlockPos pos, BlockState state) {
+    public RelayBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(WepBlockEntities.RELAY, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public int getFrequency(){return frequency;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, RelayBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public int getFrequency() {
+        return this.frequency;
+    }
 
-        // 中继塔：提升附近链路效率（接收器 relayBonus 查询），自身缓存少量能量转发
-        be.cycles++;
-        be.cycles++;
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, RelayBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        ++be.cycles;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putInt("freq", frequency);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putInt("freq", this.frequency);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        frequency = nbt.getInt("freq"); if(frequency==0) frequency=1;
+        this.cycles = nbt.getInt("cycles");
+        this.frequency = nbt.getInt("freq");
+        if (this.frequency == 0) {
+            this.frequency = 1;
+        }
     }
 }
+

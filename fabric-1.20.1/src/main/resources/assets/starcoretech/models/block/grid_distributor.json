@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/grid_distributor"
+    "down": "starcoretech:block/grid_distributor_top",
+    "up": "starcoretech:block/grid_distributor_top",
+    "north": "starcoretech:block/grid_distributor_side",
+    "south": "starcoretech:block/grid_distributor",
+    "west": "starcoretech:block/grid_distributor_side",
+    "east": "starcoretech:block/grid_distributor_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/net_item_interface"
+    "down": "starcoretech:block/net_item_interface_top",
+    "up": "starcoretech:block/net_item_interface_top",
+    "north": "starcoretech:block/net_item_interface_side",
+    "south": "starcoretech:block/net_item_interface",
+    "west": "starcoretech:block/net_item_interface_side",
+    "east": "starcoretech:block/net_item_interface_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/intake_fan"
+    "down": "starcoretech:block/intake_fan_top",
+    "up": "starcoretech:block/intake_fan_top",
+    "north": "starcoretech:block/intake_fan_side",
+    "south": "starcoretech:block/intake_fan",
+    "west": "starcoretech:block/intake_fan_side",
+    "east": "starcoretech:block/intake_fan_side"
   }
 }

@@ -1,131 +1,293 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings
+ *  net.minecraft.item.BlockItem
+ *  net.minecraft.item.Item.Settings
+ *  net.minecraft.block.Block
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.registry.Registry
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.entity.BlockEntityType
+ *  net.minecraft.block.BlockState
+ *  net.minecraft.util.Identifier
+ *  net.minecraft.block.MapColor
+ *  net.minecraft.block.entity.BlockEntityTicker
+ *  net.minecraft.registry.Registries
+ *  org.jetbrains.annotations.Nullable
+ */
 package com.owner.techdemo.highspeed;
 
 import com.owner.techdemo.TechDemo;
 import com.owner.techdemo.block.MachineBlock;
-import com.owner.techdemo.highspeed.entity.*;
+import com.owner.techdemo.highspeed.HighSpeedBlockEntities;
+import com.owner.techdemo.highspeed.entity.ClutchBlockEntity;
+import com.owner.techdemo.highspeed.entity.CouplingBlockEntity;
+import com.owner.techdemo.highspeed.entity.FlywheelBlockEntity;
+import com.owner.techdemo.highspeed.entity.GearboxBlockEntity;
+import com.owner.techdemo.highspeed.entity.GovernorBlockEntity;
+import com.owner.techdemo.highspeed.entity.HighSpeedMotorTier1BlockEntity;
+import com.owner.techdemo.highspeed.entity.HighSpeedMotorTier2BlockEntity;
+import com.owner.techdemo.highspeed.entity.HighSpeedMotorTier3BlockEntity;
+import com.owner.techdemo.highspeed.entity.HighSpeedRotorBlockEntity;
+import com.owner.techdemo.highspeed.entity.PrecisionBearingBlockEntity;
+import com.owner.techdemo.highspeed.entity.TachometerBlockEntity;
+import com.owner.techdemo.highspeed.entity.TurboMotorBlockEntity;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
+import net.minecraft.item.BlockItem;
+import net.minecraft.item.Item;
 import net.minecraft.block.Block;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.MapColor;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.registry.Registry;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.block.entity.BlockEntityType;
+import net.minecraft.block.BlockState;
+import net.minecraft.util.Identifier;
+import net.minecraft.block.MapColor;
 import net.minecraft.block.entity.BlockEntityTicker;
 import net.minecraft.registry.Registries;
-import net.minecraft.registry.Registry;
-import net.minecraft.util.math.BlockPos;
 import org.jetbrains.annotations.Nullable;
 
-/**
- * 1.2 Beta 1 build109a — 高速马达与传动系统。
- * 三级高速马达 + 涡轮马达（红石驱动，转速远超普通），飞轮/齿轮箱/离合器/调速器等传动部件。
- * 通过 IRotarySource 接入 20a 传动轴链。
- */
 public final class HighSpeedBlocks {
+    public static final net.minecraft.block.Block MOTOR_T1 = new MachineBlock<HighSpeedMotorTier1BlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(9).mapColor(net.minecraft.block.MapColor.RED)){
 
-    public static final Block MOTOR_T1 = new MachineBlock<HighSpeedMotorTier1BlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(9).mapColor(MapColor.RED)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new HighSpeedMotorTier1BlockEntity(p, s); }
-        @Override protected BlockEntityType<HighSpeedMotorTier1BlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.MOTOR_T1; }
-        @Nullable @Override protected BlockEntityTicker<HighSpeedMotorTier1BlockEntity> getServerTicker() { return HighSpeedMotorTier1BlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new HighSpeedMotorTier1BlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<HighSpeedMotorTier1BlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.MOTOR_T1;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<HighSpeedMotorTier1BlockEntity> getServerTicker() {
+            return HighSpeedMotorTier1BlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block MOTOR_T2 = new MachineBlock<HighSpeedMotorTier2BlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(10).mapColor(net.minecraft.block.MapColor.ORANGE)){
 
-    public static final Block MOTOR_T2 = new MachineBlock<HighSpeedMotorTier2BlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(10).mapColor(MapColor.ORANGE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new HighSpeedMotorTier2BlockEntity(p, s); }
-        @Override protected BlockEntityType<HighSpeedMotorTier2BlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.MOTOR_T2; }
-        @Nullable @Override protected BlockEntityTicker<HighSpeedMotorTier2BlockEntity> getServerTicker() { return HighSpeedMotorTier2BlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new HighSpeedMotorTier2BlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<HighSpeedMotorTier2BlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.MOTOR_T2;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<HighSpeedMotorTier2BlockEntity> getServerTicker() {
+            return HighSpeedMotorTier2BlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block MOTOR_T3 = new MachineBlock<HighSpeedMotorTier3BlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(12).mapColor(net.minecraft.block.MapColor.GOLD)){
 
-    public static final Block MOTOR_T3 = new MachineBlock<HighSpeedMotorTier3BlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(12).mapColor(MapColor.GOLD)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new HighSpeedMotorTier3BlockEntity(p, s); }
-        @Override protected BlockEntityType<HighSpeedMotorTier3BlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.MOTOR_T3; }
-        @Nullable @Override protected BlockEntityTicker<HighSpeedMotorTier3BlockEntity> getServerTicker() { return HighSpeedMotorTier3BlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new HighSpeedMotorTier3BlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<HighSpeedMotorTier3BlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.MOTOR_T3;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<HighSpeedMotorTier3BlockEntity> getServerTicker() {
+            return HighSpeedMotorTier3BlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block TURBO = new MachineBlock<TurboMotorBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(14).mapColor(net.minecraft.block.MapColor.LIGHT_BLUE)){
 
-    public static final Block TURBO = new MachineBlock<TurboMotorBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(14).mapColor(MapColor.LIGHT_BLUE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new TurboMotorBlockEntity(p, s); }
-        @Override protected BlockEntityType<TurboMotorBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.TURBO; }
-        @Nullable @Override protected BlockEntityTicker<TurboMotorBlockEntity> getServerTicker() { return TurboMotorBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new TurboMotorBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<TurboMotorBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.TURBO;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<TurboMotorBlockEntity> getServerTicker() {
+            return TurboMotorBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block FLYWHEEL = new MachineBlock<FlywheelBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(2).mapColor(net.minecraft.block.MapColor.IRON_GRAY)){
 
-    public static final Block FLYWHEEL = new MachineBlock<FlywheelBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(2).mapColor(MapColor.IRON_GRAY)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new FlywheelBlockEntity(p, s); }
-        @Override protected BlockEntityType<FlywheelBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.FLYWHEEL; }
-        @Nullable @Override protected BlockEntityTicker<FlywheelBlockEntity> getServerTicker() { return FlywheelBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new FlywheelBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<FlywheelBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.FLYWHEEL;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<FlywheelBlockEntity> getServerTicker() {
+            return FlywheelBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block GEARBOX = new MachineBlock<GearboxBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(3).mapColor(net.minecraft.block.MapColor.STONE_GRAY)){
 
-    public static final Block GEARBOX = new MachineBlock<GearboxBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(3).mapColor(MapColor.STONE_GRAY)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new GearboxBlockEntity(p, s); }
-        @Override protected BlockEntityType<GearboxBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.GEARBOX; }
-        @Nullable @Override protected BlockEntityTicker<GearboxBlockEntity> getServerTicker() { return GearboxBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new GearboxBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<GearboxBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.GEARBOX;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<GearboxBlockEntity> getServerTicker() {
+            return GearboxBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block CLUTCH = new MachineBlock<ClutchBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(4).mapColor(net.minecraft.block.MapColor.BLUE)){
 
-    public static final Block CLUTCH = new MachineBlock<ClutchBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(4).mapColor(MapColor.BLUE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new ClutchBlockEntity(p, s); }
-        @Override protected BlockEntityType<ClutchBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.CLUTCH; }
-        @Nullable @Override protected BlockEntityTicker<ClutchBlockEntity> getServerTicker() { return ClutchBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new ClutchBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<ClutchBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.CLUTCH;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<ClutchBlockEntity> getServerTicker() {
+            return ClutchBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block GOVERNOR = new MachineBlock<GovernorBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(4).mapColor(net.minecraft.block.MapColor.GREEN)){
 
-    public static final Block GOVERNOR = new MachineBlock<GovernorBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(4).mapColor(MapColor.GREEN)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new GovernorBlockEntity(p, s); }
-        @Override protected BlockEntityType<GovernorBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.GOVERNOR; }
-        @Nullable @Override protected BlockEntityTicker<GovernorBlockEntity> getServerTicker() { return GovernorBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new GovernorBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<GovernorBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.GOVERNOR;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<GovernorBlockEntity> getServerTicker() {
+            return GovernorBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block COUPLING = new MachineBlock<CouplingBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(2).mapColor(net.minecraft.block.MapColor.IRON_GRAY)){
 
-    public static final Block COUPLING = new MachineBlock<CouplingBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(2).mapColor(MapColor.IRON_GRAY)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new CouplingBlockEntity(p, s); }
-        @Override protected BlockEntityType<CouplingBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.COUPLING; }
-        @Nullable @Override protected BlockEntityTicker<CouplingBlockEntity> getServerTicker() { return CouplingBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new CouplingBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<CouplingBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.COUPLING;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<CouplingBlockEntity> getServerTicker() {
+            return CouplingBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block TACHOMETER = new MachineBlock<TachometerBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(7).mapColor(net.minecraft.block.MapColor.CYAN)){
 
-    public static final Block TACHOMETER = new MachineBlock<TachometerBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(7).mapColor(MapColor.CYAN)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new TachometerBlockEntity(p, s); }
-        @Override protected BlockEntityType<TachometerBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.TACHOMETER; }
-        @Nullable @Override protected BlockEntityTicker<TachometerBlockEntity> getServerTicker() { return TachometerBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new TachometerBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<TachometerBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.TACHOMETER;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<TachometerBlockEntity> getServerTicker() {
+            return TachometerBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block BEARING = new MachineBlock<PrecisionBearingBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(2).mapColor(net.minecraft.block.MapColor.IRON_GRAY)){
 
-    public static final Block BEARING = new MachineBlock<PrecisionBearingBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(2).mapColor(MapColor.IRON_GRAY)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new PrecisionBearingBlockEntity(p, s); }
-        @Override protected BlockEntityType<PrecisionBearingBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.BEARING; }
-        @Nullable @Override protected BlockEntityTicker<PrecisionBearingBlockEntity> getServerTicker() { return PrecisionBearingBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new PrecisionBearingBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<PrecisionBearingBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.BEARING;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<PrecisionBearingBlockEntity> getServerTicker() {
+            return PrecisionBearingBlockEntity::tick;
+        }
     };
+    public static final net.minecraft.block.Block ROTOR = new MachineBlock<HighSpeedRotorBlockEntity>(FabricBlockSettings.create().hardness(8.0f).luminance(5).mapColor(net.minecraft.block.MapColor.LIGHT_BLUE)){
 
-    public static final Block ROTOR = new MachineBlock<HighSpeedRotorBlockEntity>(
-            FabricBlockSettings.create().hardness(8F).luminance(5).mapColor(MapColor.LIGHT_BLUE)) {
-        @Nullable @Override public BlockEntity createBlockEntity(BlockPos p, BlockState s) { return new HighSpeedRotorBlockEntity(p, s); }
-        @Override protected BlockEntityType<HighSpeedRotorBlockEntity> getBlockEntityType() { return HighSpeedBlockEntities.ROTOR; }
-        @Nullable @Override protected BlockEntityTicker<HighSpeedRotorBlockEntity> getServerTicker() { return HighSpeedRotorBlockEntity::tick; }
+        @Nullable
+        public net.minecraft.block.entity.BlockEntity createBlockEntity(net.minecraft.util.math.BlockPos p, net.minecraft.block.BlockState s) {
+            return new HighSpeedRotorBlockEntity(p, s);
+        }
+
+        @Override
+        protected net.minecraft.block.entity.BlockEntityType<HighSpeedRotorBlockEntity> getBlockEntityType() {
+            return HighSpeedBlockEntities.ROTOR;
+        }
+
+        @Override
+        @Nullable
+        protected net.minecraft.block.entity.BlockEntityTicker<HighSpeedRotorBlockEntity> getServerTicker() {
+            return HighSpeedRotorBlockEntity::tick;
+        }
     };
 
     public static void register() {
-        reg("spd_motor_tier1", MOTOR_T1);
-        reg("spd_motor_tier2", MOTOR_T2);
-        reg("spd_motor_tier3", MOTOR_T3);
-        reg("spd_motor_turbo", TURBO);
-        reg("spd_flywheel", FLYWHEEL);
-        reg("spd_gearbox", GEARBOX);
-        reg("spd_clutch", CLUTCH);
-        reg("spd_governor", GOVERNOR);
-        reg("spd_coupling", COUPLING);
-        reg("spd_tachometer", TACHOMETER);
-        reg("spd_bearing", BEARING);
-        reg("spd_rotor", ROTOR);
+        HighSpeedBlocks.reg("spd_motor_tier1", MOTOR_T1);
+        HighSpeedBlocks.reg("spd_motor_tier2", MOTOR_T2);
+        HighSpeedBlocks.reg("spd_motor_tier3", MOTOR_T3);
+        HighSpeedBlocks.reg("spd_motor_turbo", TURBO);
+        HighSpeedBlocks.reg("spd_flywheel", FLYWHEEL);
+        HighSpeedBlocks.reg("spd_gearbox", GEARBOX);
+        HighSpeedBlocks.reg("spd_clutch", CLUTCH);
+        HighSpeedBlocks.reg("spd_governor", GOVERNOR);
+        HighSpeedBlocks.reg("spd_coupling", COUPLING);
+        HighSpeedBlocks.reg("spd_tachometer", TACHOMETER);
+        HighSpeedBlocks.reg("spd_bearing", BEARING);
+        HighSpeedBlocks.reg("spd_rotor", ROTOR);
     }
 
-    private static void reg(String id, Block block) {
-        Registry.register(Registries.BLOCK, TechDemo.id(id), block);
-        Registry.register(Registries.ITEM, TechDemo.id(id),
-                new net.minecraft.item.BlockItem(block, new net.minecraft.item.Item.Settings()));
+    private static void reg(String id, net.minecraft.block.Block block) {
+        net.minecraft.registry.Registry.register((net.minecraft.registry.Registry)net.minecraft.registry.Registries.BLOCK, (net.minecraft.util.Identifier)TechDemo.id(id), (Object)block);
+        net.minecraft.registry.Registry.register((net.minecraft.registry.Registry)net.minecraft.registry.Registries.ITEM, (net.minecraft.util.Identifier)TechDemo.id(id), (Object)new net.minecraft.item.BlockItem(block, new net.minecraft.item.Item.Settings()));
     }
 
-    private HighSpeedBlocks() {}
+    private HighSpeedBlocks() {
+    }
 }
+

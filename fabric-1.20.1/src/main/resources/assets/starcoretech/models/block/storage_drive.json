@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/storage_drive"
+    "down": "starcoretech:block/storage_drive_top",
+    "up": "starcoretech:block/storage_drive_top",
+    "north": "starcoretech:block/storage_drive_side",
+    "south": "starcoretech:block/storage_drive",
+    "west": "starcoretech:block/storage_drive_side",
+    "east": "starcoretech:block/storage_drive_side"
   }
 }

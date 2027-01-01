@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/demo_factory_core"
+    "down": "starcoretech:block/demo_factory_core_top",
+    "up": "starcoretech:block/demo_factory_core_top",
+    "north": "starcoretech:block/demo_factory_core_side",
+    "south": "starcoretech:block/demo_factory_core",
+    "west": "starcoretech:block/demo_factory_core_side",
+    "east": "starcoretech:block/demo_factory_core_side"
   }
 }

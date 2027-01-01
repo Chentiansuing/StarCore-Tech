@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/wep_battery"
+    "down": "starcoretech:block/wep_battery_top",
+    "up": "starcoretech:block/wep_battery_top",
+    "north": "starcoretech:block/wep_battery_side",
+    "south": "starcoretech:block/wep_battery",
+    "west": "starcoretech:block/wep_battery_side",
+    "east": "starcoretech:block/wep_battery_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/space_station_hull"
+    "down": "starcoretech:block/space_station_hull_top",
+    "up": "starcoretech:block/space_station_hull_top",
+    "north": "starcoretech:block/space_station_hull_side",
+    "south": "starcoretech:block/space_station_hull",
+    "west": "starcoretech:block/space_station_hull_side",
+    "east": "starcoretech:block/space_station_hull_side"
   }
 }

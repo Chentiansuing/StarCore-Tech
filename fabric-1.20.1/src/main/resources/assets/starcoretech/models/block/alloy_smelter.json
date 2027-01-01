@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/alloy_smelter"
+    "down": "starcoretech:block/alloy_smelter_top",
+    "up": "starcoretech:block/alloy_smelter_top",
+    "north": "starcoretech:block/alloy_smelter_side",
+    "south": "starcoretech:block/alloy_smelter",
+    "west": "starcoretech:block/alloy_smelter_side",
+    "east": "starcoretech:block/alloy_smelter_side"
   }
 }

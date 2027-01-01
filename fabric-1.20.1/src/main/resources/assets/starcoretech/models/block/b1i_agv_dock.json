@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b1i_agv_dock_top",
+    "up": "starcoretech:block/b1i_agv_dock_top",
+    "north": "starcoretech:block/b1i_agv_dock_side",
+    "south": "starcoretech:block/b1i_agv_dock",
+    "west": "starcoretech:block/b1i_agv_dock_side",
+    "east": "starcoretech:block/b1i_agv_dock_side"
+  }
+}

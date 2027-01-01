@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/network_cable"
+    "down": "starcoretech:block/network_cable_top",
+    "up": "starcoretech:block/network_cable_top",
+    "north": "starcoretech:block/network_cable_side",
+    "south": "starcoretech:block/network_cable",
+    "west": "starcoretech:block/network_cable_side",
+    "east": "starcoretech:block/network_cable_side"
   }
 }

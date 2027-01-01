@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/npc_worker"
+    "down": "starcoretech:block/npc_worker_top",
+    "up": "starcoretech:block/npc_worker_top",
+    "north": "starcoretech:block/npc_worker_side",
+    "south": "starcoretech:block/npc_worker",
+    "west": "starcoretech:block/npc_worker_side",
+    "east": "starcoretech:block/npc_worker_side"
   }
 }

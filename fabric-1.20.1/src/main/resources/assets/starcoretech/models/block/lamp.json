@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lamp"
+    "down": "starcoretech:block/lamp_top",
+    "up": "starcoretech:block/lamp_top",
+    "north": "starcoretech:block/lamp_side",
+    "south": "starcoretech:block/lamp",
+    "west": "starcoretech:block/lamp_side",
+    "east": "starcoretech:block/lamp_side"
   }
 }

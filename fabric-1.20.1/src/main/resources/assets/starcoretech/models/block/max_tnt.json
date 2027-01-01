@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/max_tnt"
+    "down": "starcoretech:block/max_tnt_top",
+    "up": "starcoretech:block/max_tnt_top",
+    "north": "starcoretech:block/max_tnt_side",
+    "south": "starcoretech:block/max_tnt",
+    "west": "starcoretech:block/max_tnt_side",
+    "east": "starcoretech:block/max_tnt_side"
   }
 }

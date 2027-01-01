@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/refinery"
+    "down": "starcoretech:block/refinery_top",
+    "up": "starcoretech:block/refinery_top",
+    "north": "starcoretech:block/refinery_side",
+    "south": "starcoretech:block/refinery",
+    "west": "starcoretech:block/refinery_side",
+    "east": "starcoretech:block/refinery_side"
   }
 }

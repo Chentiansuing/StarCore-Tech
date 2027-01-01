@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/automata_controller"
+    "down": "starcoretech:block/automata_controller_top",
+    "up": "starcoretech:block/automata_controller_top",
+    "north": "starcoretech:block/automata_controller_side",
+    "south": "starcoretech:block/automata_controller",
+    "west": "starcoretech:block/automata_controller_side",
+    "east": "starcoretech:block/automata_controller_side"
   }
 }

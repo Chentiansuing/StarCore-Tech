@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_boss_office"
+    "down": "starcoretech:block/corp_boss_office_top",
+    "up": "starcoretech:block/corp_boss_office_top",
+    "north": "starcoretech:block/corp_boss_office_side",
+    "south": "starcoretech:block/corp_boss_office",
+    "west": "starcoretech:block/corp_boss_office_side",
+    "east": "starcoretech:block/corp_boss_office_side"
   }
 }

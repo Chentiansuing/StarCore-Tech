@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lunar_regolith"
+    "down": "starcoretech:block/lunar_regolith_top",
+    "up": "starcoretech:block/lunar_regolith_top",
+    "north": "starcoretech:block/lunar_regolith_side",
+    "south": "starcoretech:block/lunar_regolith",
+    "west": "starcoretech:block/lunar_regolith_side",
+    "east": "starcoretech:block/lunar_regolith_side"
   }
 }

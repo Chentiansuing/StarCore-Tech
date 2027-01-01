@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/logistics_hub"
+    "down": "starcoretech:block/logistics_hub_top",
+    "up": "starcoretech:block/logistics_hub_top",
+    "north": "starcoretech:block/logistics_hub_side",
+    "south": "starcoretech:block/logistics_hub",
+    "west": "starcoretech:block/logistics_hub_side",
+    "east": "starcoretech:block/logistics_hub_side"
   }
 }

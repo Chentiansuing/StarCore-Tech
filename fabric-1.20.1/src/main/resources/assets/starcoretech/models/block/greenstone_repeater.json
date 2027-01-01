@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/greenstone_repeater"
+    "down": "starcoretech:block/greenstone_repeater_top",
+    "up": "starcoretech:block/greenstone_repeater_top",
+    "north": "starcoretech:block/greenstone_repeater_side",
+    "south": "starcoretech:block/greenstone_repeater",
+    "west": "starcoretech:block/greenstone_repeater_side",
+    "east": "starcoretech:block/greenstone_repeater_side"
   }
 }

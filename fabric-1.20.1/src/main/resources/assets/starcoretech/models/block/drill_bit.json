@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/drill_bit"
+    "down": "starcoretech:block/drill_bit_top",
+    "up": "starcoretech:block/drill_bit_top",
+    "north": "starcoretech:block/drill_bit_side",
+    "south": "starcoretech:block/drill_bit",
+    "west": "starcoretech:block/drill_bit_side",
+    "east": "starcoretech:block/drill_bit_side"
   }
 }

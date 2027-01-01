@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a5d_mission_console"
+    "down": "starcoretech:block/a5d_mission_console_top",
+    "up": "starcoretech:block/a5d_mission_console_top",
+    "north": "starcoretech:block/a5d_mission_console_side",
+    "south": "starcoretech:block/a5d_mission_console",
+    "west": "starcoretech:block/a5d_mission_console_side",
+    "east": "starcoretech:block/a5d_mission_console_side"
   }
 }

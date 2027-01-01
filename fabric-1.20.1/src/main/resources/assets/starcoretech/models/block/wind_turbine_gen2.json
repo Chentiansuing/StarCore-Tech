@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/wind_turbine_gen2"
+    "down": "starcoretech:block/wind_turbine_gen2_top",
+    "up": "starcoretech:block/wind_turbine_gen2_top",
+    "north": "starcoretech:block/wind_turbine_gen2_side",
+    "south": "starcoretech:block/wind_turbine_gen2",
+    "west": "starcoretech:block/wind_turbine_gen2_side",
+    "east": "starcoretech:block/wind_turbine_gen2_side"
   }
 }

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GEG",
+    "TCT",
+    "SSS"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "T": {
+      "item": "starcoretech:pa1x_transistor"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_mes_console",
+    "count": 1
+  }
+}

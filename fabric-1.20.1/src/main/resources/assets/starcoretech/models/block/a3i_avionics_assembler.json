@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a3i_avionics_assembler"
+    "down": "starcoretech:block/a3i_avionics_assembler_top",
+    "up": "starcoretech:block/a3i_avionics_assembler_top",
+    "north": "starcoretech:block/a3i_avionics_assembler_side",
+    "south": "starcoretech:block/a3i_avionics_assembler",
+    "west": "starcoretech:block/a3i_avionics_assembler_side",
+    "east": "starcoretech:block/a3i_avionics_assembler_side"
   }
 }

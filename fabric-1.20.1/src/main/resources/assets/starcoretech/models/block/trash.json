@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/trash"
+    "down": "starcoretech:block/trash_top",
+    "up": "starcoretech:block/trash_top",
+    "north": "starcoretech:block/trash_side",
+    "south": "starcoretech:block/trash",
+    "west": "starcoretech:block/trash_side",
+    "east": "starcoretech:block/trash_side"
   }
 }

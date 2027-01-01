@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a3i_auto_miner"
+    "down": "starcoretech:block/a3i_auto_miner_top",
+    "up": "starcoretech:block/a3i_auto_miner_top",
+    "north": "starcoretech:block/a3i_auto_miner_side",
+    "south": "starcoretech:block/a3i_auto_miner",
+    "west": "starcoretech:block/a3i_auto_miner_side",
+    "east": "starcoretech:block/a3i_auto_miner_side"
   }
 }

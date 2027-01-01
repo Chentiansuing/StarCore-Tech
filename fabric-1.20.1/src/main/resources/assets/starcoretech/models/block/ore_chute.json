@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ore_chute"
+    "down": "starcoretech:block/ore_chute_top",
+    "up": "starcoretech:block/ore_chute_top",
+    "north": "starcoretech:block/ore_chute_side",
+    "south": "starcoretech:block/ore_chute",
+    "west": "starcoretech:block/ore_chute_side",
+    "east": "starcoretech:block/ore_chute_side"
   }
 }

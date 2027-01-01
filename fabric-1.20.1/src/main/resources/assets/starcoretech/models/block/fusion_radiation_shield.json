@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fusion_radiation_shield"
+    "down": "starcoretech:block/fusion_radiation_shield_top",
+    "up": "starcoretech:block/fusion_radiation_shield_top",
+    "north": "starcoretech:block/fusion_radiation_shield_side",
+    "south": "starcoretech:block/fusion_radiation_shield",
+    "west": "starcoretech:block/fusion_radiation_shield_side",
+    "east": "starcoretech:block/fusion_radiation_shield_side"
   }
 }

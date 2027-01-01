@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/cryo_chamber"
+    "down": "starcoretech:block/cryo_chamber_top",
+    "up": "starcoretech:block/cryo_chamber_top",
+    "north": "starcoretech:block/cryo_chamber_side",
+    "south": "starcoretech:block/cryo_chamber",
+    "west": "starcoretech:block/cryo_chamber_side",
+    "east": "starcoretech:block/cryo_chamber_side"
   }
 }

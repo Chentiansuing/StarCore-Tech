@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_strategy_map"
+    "down": "starcoretech:block/corp_strategy_map_top",
+    "up": "starcoretech:block/corp_strategy_map_top",
+    "north": "starcoretech:block/corp_strategy_map_side",
+    "south": "starcoretech:block/corp_strategy_map",
+    "west": "starcoretech:block/corp_strategy_map_side",
+    "east": "starcoretech:block/corp_strategy_map_side"
   }
 }

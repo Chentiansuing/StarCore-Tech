@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/crop_scanner"
+    "down": "starcoretech:block/crop_scanner_top",
+    "up": "starcoretech:block/crop_scanner_top",
+    "north": "starcoretech:block/crop_scanner_side",
+    "south": "starcoretech:block/crop_scanner",
+    "west": "starcoretech:block/crop_scanner_side",
+    "east": "starcoretech:block/crop_scanner_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/compost_tumbler"
+    "down": "starcoretech:block/compost_tumbler_top",
+    "up": "starcoretech:block/compost_tumbler_top",
+    "north": "starcoretech:block/compost_tumbler_side",
+    "south": "starcoretech:block/compost_tumbler",
+    "west": "starcoretech:block/compost_tumbler_side",
+    "east": "starcoretech:block/compost_tumbler_side"
   }
 }

@@ -80,7 +80,12 @@ public final class Thermal301aBlocks {
                 || b == com.owner.techdemo.a6semiconductor.A6Blocks.WAFER_FURNACE // 1.3 Alpha 6 晶圆热处理
                 || b == com.owner.techdemo.a6semiconductor.A6Blocks.CHIP_PACKAGER // 封装排热
                 || b == com.owner.techdemo.a6semiconductor.A6Blocks.HPC_RACK // 超算排热
-                || b == com.owner.techdemo.a6semiconductor.A6Blocks.COOLING_MANIFOLD; // 液冷抽热
+                || b == com.owner.techdemo.a6semiconductor.A6Blocks.COOLING_MANIFOLD // 液冷抽热
+                || b == com.owner.techdemo.b1integration.B1Blocks.CNC_MACHINE // Beta 1 CNC 排热
+                || b == com.owner.techdemo.b1integration.B1Blocks.CDU_UNIT // Beta 1 CDU 抽热
+                || b == com.owner.techdemo.b1integration.B1Blocks.HEAT_RECOVERY // Beta 1 余热回收
+                || b == com.owner.techdemo.b2twin.B2Blocks.THERMAL_CAMERA // Beta 2 红外热像辐射换热
+                || b == com.owner.techdemo.b2twin.B2Blocks.PID_CONTROLLER; // Beta 2 PID 闭环温控
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

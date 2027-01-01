@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lunar_extractor"
+    "down": "starcoretech:block/lunar_extractor_top",
+    "up": "starcoretech:block/lunar_extractor_top",
+    "north": "starcoretech:block/lunar_extractor_side",
+    "south": "starcoretech:block/lunar_extractor",
+    "west": "starcoretech:block/lunar_extractor_side",
+    "east": "starcoretech:block/lunar_extractor_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/redstone_splitter"
+    "down": "starcoretech:block/redstone_splitter_top",
+    "up": "starcoretech:block/redstone_splitter_top",
+    "north": "starcoretech:block/redstone_splitter_side",
+    "south": "starcoretech:block/redstone_splitter",
+    "west": "starcoretech:block/redstone_splitter_side",
+    "east": "starcoretech:block/redstone_splitter_side"
   }
 }

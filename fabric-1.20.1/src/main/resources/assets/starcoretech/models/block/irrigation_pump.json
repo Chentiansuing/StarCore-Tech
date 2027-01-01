@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/irrigation_pump"
+    "down": "starcoretech:block/irrigation_pump_top",
+    "up": "starcoretech:block/irrigation_pump_top",
+    "north": "starcoretech:block/irrigation_pump_side",
+    "south": "starcoretech:block/irrigation_pump",
+    "west": "starcoretech:block/irrigation_pump_side",
+    "east": "starcoretech:block/irrigation_pump_side"
   }
 }

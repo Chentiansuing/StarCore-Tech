@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_step_recorder"
+    "down": "starcoretech:block/pa1x_step_recorder_top",
+    "up": "starcoretech:block/pa1x_step_recorder_top",
+    "north": "starcoretech:block/pa1x_step_recorder_side",
+    "south": "starcoretech:block/pa1x_step_recorder",
+    "west": "starcoretech:block/pa1x_step_recorder_side",
+    "east": "starcoretech:block/pa1x_step_recorder_side"
   }
 }

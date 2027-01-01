@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/frontier_rotary_shaft"
+    "down": "starcoretech:block/frontier_rotary_shaft_top",
+    "up": "starcoretech:block/frontier_rotary_shaft_top",
+    "north": "starcoretech:block/frontier_rotary_shaft_side",
+    "south": "starcoretech:block/frontier_rotary_shaft",
+    "west": "starcoretech:block/frontier_rotary_shaft_side",
+    "east": "starcoretech:block/frontier_rotary_shaft_side"
   }
 }

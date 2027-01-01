@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/latch_rs"
+    "down": "starcoretech:block/latch_rs_top",
+    "up": "starcoretech:block/latch_rs_top",
+    "north": "starcoretech:block/latch_rs_side",
+    "south": "starcoretech:block/latch_rs",
+    "west": "starcoretech:block/latch_rs_side",
+    "east": "starcoretech:block/latch_rs_side"
   }
 }

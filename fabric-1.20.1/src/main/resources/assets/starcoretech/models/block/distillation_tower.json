@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/distillation_tower"
+    "down": "starcoretech:block/distillation_tower_top",
+    "up": "starcoretech:block/distillation_tower_top",
+    "north": "starcoretech:block/distillation_tower_side",
+    "south": "starcoretech:block/distillation_tower",
+    "west": "starcoretech:block/distillation_tower_side",
+    "east": "starcoretech:block/distillation_tower_side"
   }
 }

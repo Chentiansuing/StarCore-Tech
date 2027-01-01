@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/presser"
+    "down": "starcoretech:block/presser_top",
+    "up": "starcoretech:block/presser_top",
+    "north": "starcoretech:block/presser_side",
+    "south": "starcoretech:block/presser",
+    "west": "starcoretech:block/presser_side",
+    "east": "starcoretech:block/presser_side"
   }
 }

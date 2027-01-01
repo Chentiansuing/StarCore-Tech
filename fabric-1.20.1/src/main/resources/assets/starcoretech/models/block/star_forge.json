@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/star_forge"
+    "down": "starcoretech:block/star_forge_top",
+    "up": "starcoretech:block/star_forge_top",
+    "north": "starcoretech:block/star_forge_side",
+    "south": "starcoretech:block/star_forge",
+    "west": "starcoretech:block/star_forge_side",
+    "east": "starcoretech:block/star_forge_side"
   }
 }

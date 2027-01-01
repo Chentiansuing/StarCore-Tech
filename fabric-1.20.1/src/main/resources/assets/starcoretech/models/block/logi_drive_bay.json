@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/logi_drive_bay"
+    "down": "starcoretech:block/logi_drive_bay_top",
+    "up": "starcoretech:block/logi_drive_bay_top",
+    "north": "starcoretech:block/logi_drive_bay_side",
+    "south": "starcoretech:block/logi_drive_bay",
+    "west": "starcoretech:block/logi_drive_bay_side",
+    "east": "starcoretech:block/logi_drive_bay_side"
   }
 }

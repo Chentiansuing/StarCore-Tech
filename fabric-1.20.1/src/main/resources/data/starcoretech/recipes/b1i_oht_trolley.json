@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SHS",
+    "RCR",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "H": {
+      "item": "starcoretech:b1i_harmonic_reducer"
+    },
+    "R": {
+      "item": "starcoretech:b1i_linear_rail"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_oht_trolley",
+    "count": 1
+  }
+}

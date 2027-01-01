@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/lunar_iron_ore"
+    "down": "starcoretech:block/lunar_iron_ore_top",
+    "up": "starcoretech:block/lunar_iron_ore_top",
+    "north": "starcoretech:block/lunar_iron_ore_side",
+    "south": "starcoretech:block/lunar_iron_ore",
+    "west": "starcoretech:block/lunar_iron_ore_side",
+    "east": "starcoretech:block/lunar_iron_ore_side"
   }
 }

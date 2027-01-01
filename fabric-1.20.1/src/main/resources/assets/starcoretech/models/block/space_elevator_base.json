@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/space_elevator_base"
+    "down": "starcoretech:block/space_elevator_base_top",
+    "up": "starcoretech:block/space_elevator_base_top",
+    "north": "starcoretech:block/space_elevator_base_side",
+    "south": "starcoretech:block/space_elevator_base",
+    "west": "starcoretech:block/space_elevator_base_side",
+    "east": "starcoretech:block/space_elevator_base_side"
   }
 }

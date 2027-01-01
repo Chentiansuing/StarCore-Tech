@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/stress_gauge"
+    "down": "starcoretech:block/stress_gauge_top",
+    "up": "starcoretech:block/stress_gauge_top",
+    "north": "starcoretech:block/stress_gauge_side",
+    "south": "starcoretech:block/stress_gauge",
+    "west": "starcoretech:block/stress_gauge_side",
+    "east": "starcoretech:block/stress_gauge_side"
   }
 }

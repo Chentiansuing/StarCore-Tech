@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/thermometer"
+    "down": "starcoretech:block/thermometer_top",
+    "up": "starcoretech:block/thermometer_top",
+    "north": "starcoretech:block/thermometer_side",
+    "south": "starcoretech:block/thermometer",
+    "west": "starcoretech:block/thermometer_side",
+    "east": "starcoretech:block/thermometer_side"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "CFC",
+    "SSS"
+  ],
+  "key": {
+    "R": {
+      "item": "starcoretech:b1i_linear_rail"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "F": {
+      "item": "starcoretech:f220b_cooler"
+    },
+    "S": {
+      "item": "starcoretech:t301a_alloy_plate"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_cnc_machine",
+    "count": 1
+  }
+}

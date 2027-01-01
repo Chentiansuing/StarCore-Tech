@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_transistor_array"
+    "down": "starcoretech:block/pa1x_transistor_array_top",
+    "up": "starcoretech:block/pa1x_transistor_array_top",
+    "north": "starcoretech:block/pa1x_transistor_array_side",
+    "south": "starcoretech:block/pa1x_transistor_array",
+    "west": "starcoretech:block/pa1x_transistor_array_side",
+    "east": "starcoretech:block/pa1x_transistor_array_side"
   }
 }

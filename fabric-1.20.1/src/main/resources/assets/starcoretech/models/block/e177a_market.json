@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/e177a_market"
+    "down": "starcoretech:block/e177a_market_top",
+    "up": "starcoretech:block/e177a_market_top",
+    "north": "starcoretech:block/e177a_market_side",
+    "south": "starcoretech:block/e177a_market",
+    "west": "starcoretech:block/e177a_market_side",
+    "east": "starcoretech:block/e177a_market_side"
   }
 }

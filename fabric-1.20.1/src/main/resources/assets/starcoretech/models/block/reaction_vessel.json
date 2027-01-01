@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/reaction_vessel"
+    "down": "starcoretech:block/reaction_vessel_top",
+    "up": "starcoretech:block/reaction_vessel_top",
+    "north": "starcoretech:block/reaction_vessel_side",
+    "south": "starcoretech:block/reaction_vessel",
+    "west": "starcoretech:block/reaction_vessel_side",
+    "east": "starcoretech:block/reaction_vessel_side"
   }
 }

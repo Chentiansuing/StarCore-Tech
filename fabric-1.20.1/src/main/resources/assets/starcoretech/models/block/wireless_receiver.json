@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/wireless_receiver"
+    "down": "starcoretech:block/wireless_receiver_top",
+    "up": "starcoretech:block/wireless_receiver_top",
+    "north": "starcoretech:block/wireless_receiver_side",
+    "south": "starcoretech:block/wireless_receiver",
+    "west": "starcoretech:block/wireless_receiver_side",
+    "east": "starcoretech:block/wireless_receiver_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/greenstone_diode"
+    "down": "starcoretech:block/greenstone_diode_top",
+    "up": "starcoretech:block/greenstone_diode_top",
+    "north": "starcoretech:block/greenstone_diode_side",
+    "south": "starcoretech:block/greenstone_diode",
+    "west": "starcoretech:block/greenstone_diode_side",
+    "east": "starcoretech:block/greenstone_diode_side"
   }
 }

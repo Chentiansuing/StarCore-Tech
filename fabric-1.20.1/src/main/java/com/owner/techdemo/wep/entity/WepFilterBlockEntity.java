@@ -1,49 +1,65 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.wep.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.wep.WepBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build254a — 频率过滤器。无线能量网络设备，真实逻辑+NBT。
- */
-public class WepFilterBlockEntity extends BlockEntity {
-
+public class WepFilterBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     public static final int CAPACITY = 8000;
     private int filterFreq = 1;
 
-    public WepFilterBlockEntity(BlockPos pos, BlockState state) {
+    public WepFilterBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(WepBlockEntities.FILTER, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public int getFilterFreq(){return filterFreq;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, WepFilterBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public int getFilterFreq() {
+        return this.filterFreq;
+    }
 
-        // 频率过滤器：只有设定频率的波束能通过（记录过滤频率）
-        be.filterFreq = (world.getReceivedRedstonePower(pos) % 16) + 1;
-        be.cycles++;
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, WepFilterBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        be.filterFreq = world.getReceivedRedstonePower(pos) % 16 + 1;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putInt("ffreq", filterFreq);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putInt("ffreq", this.filterFreq);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        filterFreq = nbt.getInt("ffreq"); if(filterFreq==0) filterFreq=1;
+        this.cycles = nbt.getInt("cycles");
+        this.filterFreq = nbt.getInt("ffreq");
+        if (this.filterFreq == 0) {
+            this.filterFreq = 1;
+        }
     }
 }
+

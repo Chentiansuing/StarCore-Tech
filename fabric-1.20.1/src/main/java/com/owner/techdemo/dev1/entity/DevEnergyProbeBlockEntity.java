@@ -1,38 +1,96 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.dev1.entity;
 
+import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.dev1.Dev1BlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** Dev 1.0 build221a: 能量探针 - 读取周围能量存储总量 */
-public class DevEnergyProbeBlockEntity extends BlockEntity {
+public class DevEnergyProbeBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int detected = 0;
     private int peak = 0;
     private int samples = 0;
-    public DevEnergyProbeBlockEntity(BlockPos pos, BlockState state) { super(Dev1BlockEntities.DEV_ENERGY_PROBE, pos, state); }
-    public int getDetected() { return detected; }
-    public void setDetected(int v) { this.detected = v; markDirty(); }
-    public int getPeak() { return peak; }
-    public void setPeak(int v) { this.peak = v; markDirty(); }
-    public int getSamples() { return samples; }
-    public void setSamples(int v) { this.samples = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, DevEnergyProbeBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
-        int total=0;
-        for (int dx=-4;dx<=4;dx++) for (int dy=-2;dy<=2;dy++) for (int dz=-4;dz<=4;dz++) {
-            BlockEntity e = world.getBlockEntity(pos.add(dx,dy,dz));
-            if (e instanceof com.owner.techdemo.api.IEnergyHandler h) total += h.getEnergy();
-        }
-        be.detected = total; be.peak = Math.max(be.peak, total); be.samples++; be.markDirty();
+
+    public DevEnergyProbeBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Dev1BlockEntities.DEV_ENERGY_PROBE, pos, state);
     }
-    @Override protected void writeNbt(NbtCompound nbt) { super.writeNbt(nbt);         nbt.putInt("detected", detected);
-        nbt.putInt("peak", peak);
-        nbt.putInt("samples", samples); }
-    @Override public void readNbt(NbtCompound nbt) { super.readNbt(nbt);         this.detected = nbt.getInt("detected");
+
+    public int getDetected() {
+        return this.detected;
+    }
+
+    public void setDetected(int v) {
+        this.detected = v;
+        this.markDirty();
+    }
+
+    public int getPeak() {
+        return this.peak;
+    }
+
+    public void setPeak(int v) {
+        this.peak = v;
+        this.markDirty();
+    }
+
+    public int getSamples() {
+        return this.samples;
+    }
+
+    public void setSamples(int v) {
+        this.samples = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, DevEnergyProbeBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
+        int total = 0;
+        for (int dx = -4; dx <= 4; ++dx) {
+            for (int dy = -2; dy <= 2; ++dy) {
+                for (int dz = -4; dz <= 4; ++dz) {
+                    net.minecraft.block.entity.BlockEntity e = world.getBlockEntity(pos.add(dx, dy, dz));
+                    if (!(e instanceof IEnergyHandler)) continue;
+                    IEnergyHandler h = (IEnergyHandler)e;
+                    total += h.getEnergy();
+                }
+            }
+        }
+        be.detected = total;
+        be.peak = Math.max(be.peak, total);
+        ++be.samples;
+        be.markDirty();
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putInt("detected", this.detected);
+        nbt.putInt("peak", this.peak);
+        nbt.putInt("samples", this.samples);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.readNbt(nbt);
+        this.detected = nbt.getInt("detected");
         this.peak = nbt.getInt("peak");
-        this.samples = nbt.getInt("samples"); }
+        this.samples = nbt.getInt("samples");
+    }
 }
+

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/satellite_dish"
+    "down": "starcoretech:block/satellite_dish_top",
+    "up": "starcoretech:block/satellite_dish_top",
+    "north": "starcoretech:block/satellite_dish_side",
+    "south": "starcoretech:block/satellite_dish",
+    "west": "starcoretech:block/satellite_dish_side",
+    "east": "starcoretech:block/satellite_dish_side"
   }
 }

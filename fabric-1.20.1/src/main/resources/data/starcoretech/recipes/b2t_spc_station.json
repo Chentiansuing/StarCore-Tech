@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " V ",
+    "CQC",
+    "SSS"
+  ],
+  "key": {
+    "V": {
+      "item": "starcoretech:b1i_vision_camera"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b2t_spc_station",
+    "count": 1
+  }
+}

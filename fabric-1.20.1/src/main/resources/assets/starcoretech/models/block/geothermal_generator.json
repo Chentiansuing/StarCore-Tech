@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/geothermal_generator"
+    "down": "starcoretech:block/geothermal_generator_top",
+    "up": "starcoretech:block/geothermal_generator_top",
+    "north": "starcoretech:block/geothermal_generator_side",
+    "south": "starcoretech:block/geothermal_generator",
+    "west": "starcoretech:block/geothermal_generator_side",
+    "east": "starcoretech:block/geothermal_generator_side"
   }
 }

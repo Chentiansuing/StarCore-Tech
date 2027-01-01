@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/hologram_projector"
+    "down": "starcoretech:block/hologram_projector_top",
+    "up": "starcoretech:block/hologram_projector_top",
+    "north": "starcoretech:block/hologram_projector_side",
+    "south": "starcoretech:block/hologram_projector",
+    "west": "starcoretech:block/hologram_projector_side",
+    "east": "starcoretech:block/hologram_projector_side"
   }
 }

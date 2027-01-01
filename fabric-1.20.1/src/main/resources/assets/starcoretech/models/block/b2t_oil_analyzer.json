@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b2t_oil_analyzer_top",
+    "up": "starcoretech:block/b2t_oil_analyzer_top",
+    "north": "starcoretech:block/b2t_oil_analyzer_side",
+    "south": "starcoretech:block/b2t_oil_analyzer",
+    "west": "starcoretech:block/b2t_oil_analyzer_side",
+    "east": "starcoretech:block/b2t_oil_analyzer_side"
+  }
+}

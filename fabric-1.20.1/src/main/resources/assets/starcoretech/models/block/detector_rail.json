@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/detector_rail"
+    "down": "starcoretech:block/detector_rail_top",
+    "up": "starcoretech:block/detector_rail_top",
+    "north": "starcoretech:block/detector_rail_side",
+    "south": "starcoretech:block/detector_rail",
+    "west": "starcoretech:block/detector_rail_side",
+    "east": "starcoretech:block/detector_rail_side"
   }
 }

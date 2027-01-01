@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/hydroponics_bed"
+    "down": "starcoretech:block/hydroponics_bed_top",
+    "up": "starcoretech:block/hydroponics_bed_top",
+    "north": "starcoretech:block/hydroponics_bed_side",
+    "south": "starcoretech:block/hydroponics_bed",
+    "west": "starcoretech:block/hydroponics_bed_side",
+    "east": "starcoretech:block/hydroponics_bed_side"
   }
 }

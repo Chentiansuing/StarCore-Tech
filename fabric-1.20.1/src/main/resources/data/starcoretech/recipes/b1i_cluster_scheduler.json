@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F F",
+    "ECE",
+    "SSS"
+  ],
+  "key": {
+    "F": {
+      "item": "starcoretech:b1i_fiber_patch"
+    },
+    "E": {
+      "item": "starcoretech:b1i_edge_node"
+    },
+    "C": {
+      "item": "starcoretech:a2f_chip"
+    },
+    "S": {
+      "item": "starcoretech:a5d_superconductor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:b1i_cluster_scheduler",
+    "count": 1
+  }
+}

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a5d_life_support"
+    "down": "starcoretech:block/a5d_life_support_top",
+    "up": "starcoretech:block/a5d_life_support_top",
+    "north": "starcoretech:block/a5d_life_support_side",
+    "south": "starcoretech:block/a5d_life_support",
+    "west": "starcoretech:block/a5d_life_support_side",
+    "east": "starcoretech:block/a5d_life_support_side"
   }
 }

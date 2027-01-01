@@ -167,23 +167,30 @@ public class PonderScreen extends Screen {
         Identifier key = Identifier.tryParse(id.contains(":") ? id : "starcoretech:" + id);
         Block b = key == null ? null : Registries.BLOCK.get(key);
         if (b == null || b == Registries.BLOCK.get(new Identifier("minecraft", "air"))) {
-            return Registries.BLOCK.get(new Identifier("minecraft", "redstone_block")).getDefaultState();
+            return Registries.BLOCK.get(new Identifier("minecraft", "iron_block")).getDefaultState();
         }
         return b.getDefaultState();
     }
 
+    /** 按字符实际宽度换行，兼容中文（中文无空格，原按词分行会溢出面板）。 */
     private void drawWrapped(DrawContext ctx, String text, int x, int y, int maxW, int color) {
         for (String raw : text.split("\n")) {
             if (raw.isEmpty()) { y += 12; continue; }
             StringBuilder line = new StringBuilder();
-            for (String word : raw.split(" ")) {
-                String test = line.length() == 0 ? word : line + " " + word;
+            for (int i = 0; i < raw.length(); i++) {
+                char ch = raw.charAt(i);
+                if (ch == '§' && i + 1 < raw.length()) {
+                    line.append(ch).append(raw.charAt(++i));
+                    continue;
+                }
+                String test = line.toString() + ch;
                 if (textRenderer.getWidth(test) > maxW && line.length() > 0) {
                     ctx.drawText(textRenderer, Text.literal(line.toString()), x, y, color, false);
-                    y += 12; line.setLength(0); line.append(word);
+                    y += 12;
+                    line.setLength(0);
+                    if (ch != ' ') line.append(ch);
                 } else {
-                    if (line.length() > 0) line.append(" ");
-                    line.append(word);
+                    line.append(ch);
                 }
             }
             if (line.length() > 0) {

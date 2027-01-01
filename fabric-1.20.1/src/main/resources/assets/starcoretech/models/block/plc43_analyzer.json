@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/plc43_analyzer"
+    "down": "starcoretech:block/plc43_analyzer_top",
+    "up": "starcoretech:block/plc43_analyzer_top",
+    "north": "starcoretech:block/plc43_analyzer_side",
+    "south": "starcoretech:block/plc43_analyzer",
+    "west": "starcoretech:block/plc43_analyzer_side",
+    "east": "starcoretech:block/plc43_analyzer_side"
   }
 }

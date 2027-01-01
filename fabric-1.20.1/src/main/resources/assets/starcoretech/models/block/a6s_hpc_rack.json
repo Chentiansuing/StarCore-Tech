@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a6s_hpc_rack"
+    "down": "starcoretech:block/a6s_hpc_rack_top",
+    "up": "starcoretech:block/a6s_hpc_rack_top",
+    "north": "starcoretech:block/a6s_hpc_rack_side",
+    "south": "starcoretech:block/a6s_hpc_rack",
+    "west": "starcoretech:block/a6s_hpc_rack_side",
+    "east": "starcoretech:block/a6s_hpc_rack_side"
   }
 }

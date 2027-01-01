@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/assembler"
+    "down": "starcoretech:block/assembler_top",
+    "up": "starcoretech:block/assembler_top",
+    "north": "starcoretech:block/assembler_side",
+    "south": "starcoretech:block/assembler",
+    "west": "starcoretech:block/assembler_side",
+    "east": "starcoretech:block/assembler_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a3i_unit_gauge"
+    "down": "starcoretech:block/a3i_unit_gauge_top",
+    "up": "starcoretech:block/a3i_unit_gauge_top",
+    "north": "starcoretech:block/a3i_unit_gauge_side",
+    "south": "starcoretech:block/a3i_unit_gauge",
+    "west": "starcoretech:block/a3i_unit_gauge_side",
+    "east": "starcoretech:block/a3i_unit_gauge_side"
   }
 }

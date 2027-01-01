@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/power_line_adv"
+    "down": "starcoretech:block/power_line_adv_top",
+    "up": "starcoretech:block/power_line_adv_top",
+    "north": "starcoretech:block/power_line_adv_side",
+    "south": "starcoretech:block/power_line_adv",
+    "west": "starcoretech:block/power_line_adv_side",
+    "east": "starcoretech:block/power_line_adv_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/rail_powered"
+    "down": "starcoretech:block/rail_powered_top",
+    "up": "starcoretech:block/rail_powered_top",
+    "north": "starcoretech:block/rail_powered_side",
+    "south": "starcoretech:block/rail_powered",
+    "west": "starcoretech:block/rail_powered_side",
+    "east": "starcoretech:block/rail_powered_side"
   }
 }

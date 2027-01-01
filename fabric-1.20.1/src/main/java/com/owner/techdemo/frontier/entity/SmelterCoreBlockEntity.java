@@ -1,77 +1,89 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.inventory.SimpleInventory
+ *  net.minecraft.item.Item
+ *  net.minecraft.item.ItemStack
+ *  net.minecraft.item.Items
+ *  net.minecraft.item.ItemConvertible
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.nbt.NbtElement
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ *  net.minecraft.registry.Registries
+ */
 package com.owner.techdemo.frontier.entity;
 
 import com.owner.techdemo.frontier.FrontierBlockEntities;
 import com.owner.techdemo.frontier.FrontierBlocks;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.inventory.SimpleInventory;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
+import net.minecraft.item.ItemConvertible;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.nbt.NbtElement;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
+import net.minecraft.registry.Registries;
 
-/**
- * 1.2 Beta 1 — 工业冶炼厂核心（真实多方块 + 真配方 + 库存 + GUI）。
- *
- * 玩法：核心周围 3×3×3 需要 8 个 smelter_casing 才成型；
- * 成型后把矿石放进输入槽，消耗能量逐步冶炼成锭，输出槽取货。
- * 输入槽 0-3、输出槽 4-7、燃料槽 8。
- */
-public class SmelterCoreBlockEntity extends BlockEntity {
-
-    public final SimpleInventory inventory = new SimpleInventory(9);
+public class SmelterCoreBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
+    public final net.minecraft.inventory.SimpleInventory inventory = new net.minecraft.inventory.SimpleInventory(9);
     private int progress = 0;
     private static final int PROGRESS_MAX = 100;
     private boolean formed = false;
     private int fuel = 0;
     private int smelted = 0;
 
-    public SmelterCoreBlockEntity(BlockPos pos, BlockState state) {
+    public SmelterCoreBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(FrontierBlockEntities.SMELTER_CORE, pos, state);
     }
 
-    /** 检测 3×3×3 外壳是否齐全（核心在中心，周围 26 格中至少 8 个 casing 且四角对齐） */
-    public boolean detectMultiblock(World world, BlockPos pos) {
+    public boolean detectMultiblock(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos) {
         int casing = 0;
-        for (int dx = -1; dx <= 1; dx++) {
-            for (int dy = -1; dy <= 1; dy++) {
-                for (int dz = -1; dz <= 1; dz++) {
-                    if (dx == 0 && dy == 0 && dz == 0) continue;
-                    BlockState s = world.getBlockState(pos.add(dx, dy, dz));
-                    if (s.getBlock() == FrontierBlocks.SMELTER_CASING) casing++;
+        for (int dx = -1; dx <= 1; ++dx) {
+            for (int dy = -1; dy <= 1; ++dy) {
+                for (int dz = -1; dz <= 1; ++dz) {
+                    net.minecraft.block.BlockState s;
+                    if (dx == 0 && dy == 0 && dz == 0 || (s = world.getBlockState(pos.add(dx, dy, dz))).getBlock() != FrontierBlocks.SMELTER_CASING) continue;
+                    ++casing;
                 }
             }
         }
-        // 至少 8 个外壳块（不要求全满，给玩家搭建自由度）
         return casing >= 8;
     }
 
-    public static void tick(World world, BlockPos pos, BlockState state, SmelterCoreBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-
-        be.formed = be.detectMultiblock(world, pos);
-        if (!be.formed) { be.markDirty(); return; }
-
-        // 燃料：煤/炭 → fuel
-        ItemStack fuelStack = be.inventory.getStack(8);
-        if (be.fuel <= 0 && !fuelStack.isEmpty() &&
-                (fuelStack.getItem() == Items.COAL || fuelStack.getItem() == Items.CHARCOAL)) {
-            fuelStack.decrement(1);
-            be.fuel = 800; // 每燃料 80 tick
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, SmelterCoreBlockEntity be) {
+        if (world.isClient) {
+            return;
         }
-
-        // 找输入槽里的可冶炼矿石（原版矿石 → 锭）
-        ItemStack input = findSmeltable(be.inventory);
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        be.formed = be.detectMultiblock(world, pos);
+        if (!be.formed) {
+            be.markDirty();
+            return;
+        }
+        net.minecraft.item.ItemStack fuelStack = be.inventory.getStack(8);
+        if (!(be.fuel > 0 || fuelStack.isEmpty() || fuelStack.getItem() != net.minecraft.item.Items.COAL && fuelStack.getItem() != net.minecraft.item.Items.CHARCOAL)) {
+            fuelStack.decrement(1);
+            be.fuel = 800;
+        }
+        net.minecraft.item.ItemStack input = SmelterCoreBlockEntity.findSmeltable(be.inventory);
         if (be.fuel > 0 && input != null) {
             be.fuel -= 10;
             be.progress += 10;
-            if (be.progress >= PROGRESS_MAX) {
+            if (be.progress >= 100) {
                 be.progress = 0;
-                outputResult(be.inventory, input);
-                be.smelted++;
+                SmelterCoreBlockEntity.outputResult(be.inventory, input);
+                ++be.smelted;
             }
         } else if (be.progress > 0) {
             be.progress = Math.max(0, be.progress - 5);
@@ -79,66 +91,90 @@ public class SmelterCoreBlockEntity extends BlockEntity {
         be.markDirty();
     }
 
-    private static ItemStack findSmeltable(SimpleInventory inv) {
-        for (int i = 0; i < 4; i++) {
-            ItemStack s = inv.getStack(i);
-            if (s.isEmpty()) continue;
-            String id = net.minecraft.registry.Registries.ITEM.getId(s.getItem()).getPath();
-            if (id.contains("_ore") || id.contains("raw_") || id.contains("scrap")) return s;
+    private static net.minecraft.item.ItemStack findSmeltable(net.minecraft.inventory.SimpleInventory inv) {
+        for (int i = 0; i < 4; ++i) {
+            String id;
+            net.minecraft.item.ItemStack s = inv.getStack(i);
+            if (s.isEmpty() || !(id = net.minecraft.registry.Registries.ITEM.getId(s.getItem()).getPath()).contains("_ore") && !id.contains("raw_") && !id.contains("scrap")) continue;
+            return s;
         }
         return null;
     }
 
-    private static void outputResult(SimpleInventory inv, ItemStack input) {
+    private static void outputResult(net.minecraft.inventory.SimpleInventory inv, net.minecraft.item.ItemStack input) {
         String id = net.minecraft.registry.Registries.ITEM.getId(input.getItem()).getPath();
-        Item result = Items.IRON_INGOT; // 默认铁锭
-        if (id.contains("gold")) result = Items.GOLD_INGOT;
-        else if (id.contains("copper")) result = Items.COPPER_INGOT;
-        else if (id.contains("diamond")) result = Items.DIAMOND;
-        else if (id.contains("redstone")) result = Items.REDSTONE;
-        else if (id.contains("coal")) result = Items.COAL;
-
-        for (int i = 4; i < 8; i++) {
-            ItemStack out = inv.getStack(i);
-            if (out.isEmpty()) { inv.setStack(i, new ItemStack(result)); input.decrement(1); return; }
-            if (out.getItem() == result && out.getCount() < out.getMaxCount()) {
-                out.increment(1); input.decrement(1); return;
+        net.minecraft.item.Item result = net.minecraft.item.Items.IRON_INGOT;
+        if (id.contains("gold")) {
+            result = net.minecraft.item.Items.GOLD_INGOT;
+        } else if (id.contains("copper")) {
+            result = net.minecraft.item.Items.COPPER_INGOT;
+        } else if (id.contains("diamond")) {
+            result = net.minecraft.item.Items.DIAMOND;
+        } else if (id.contains("redstone")) {
+            result = net.minecraft.item.Items.REDSTONE;
+        } else if (id.contains("coal")) {
+            result = net.minecraft.item.Items.COAL;
+        }
+        for (int i = 4; i < 8; ++i) {
+            net.minecraft.item.ItemStack out = inv.getStack(i);
+            if (out.isEmpty()) {
+                inv.setStack(i, new net.minecraft.item.ItemStack((net.minecraft.item.ItemConvertible)result));
+                input.decrement(1);
+                return;
             }
+            if (out.getItem() != result || out.getCount() >= out.getMaxCount()) continue;
+            out.increment(1);
+            input.decrement(1);
+            return;
         }
     }
 
-    public int getProgress() { return progress; }
-    public int getProgressMax() { return PROGRESS_MAX; }
-    public boolean isFormed() { return formed; }
-    public int getFuel() { return fuel; }
-    public int getSmelted() { return smelted; }
+    public int getProgress() {
+        return this.progress;
+    }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    public int getProgressMax() {
+        return 100;
+    }
+
+    public boolean isFormed() {
+        return this.formed;
+    }
+
+    public int getFuel() {
+        return this.fuel;
+    }
+
+    public int getSmelted() {
+        return this.smelted;
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("Progress", progress);
-        nbt.putBoolean("Formed", formed);
-        nbt.putInt("Fuel", fuel);
-        nbt.putInt("Smelted", smelted);
-        // 逐槽写库存（避免 DefaultedList 强转）
-        NbtCompound inv = new NbtCompound();
-        for (int i = 0; i < inventory.size(); i++) {
-            ItemStack s = inventory.getStack(i);
-            if (!s.isEmpty()) inv.put("slot" + i, s.writeNbt(new NbtCompound()));
+        nbt.putInt("Progress", this.progress);
+        nbt.putBoolean("Formed", this.formed);
+        nbt.putInt("Fuel", this.fuel);
+        nbt.putInt("Smelted", this.smelted);
+        net.minecraft.nbt.NbtCompound inv = new net.minecraft.nbt.NbtCompound();
+        for (int i = 0; i < this.inventory.size(); ++i) {
+            net.minecraft.item.ItemStack s = this.inventory.getStack(i);
+            if (s.isEmpty()) continue;
+            inv.put("slot" + i, (net.minecraft.nbt.NbtElement)s.writeNbt(new net.minecraft.nbt.NbtCompound()));
         }
-        nbt.put("Inventory", inv);
+        nbt.put("Inventory", (net.minecraft.nbt.NbtElement)inv);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        progress = nbt.getInt("Progress");
-        formed = nbt.getBoolean("Formed");
-        fuel = nbt.getInt("Fuel");
-        smelted = nbt.getInt("Smelted");
-        NbtCompound inv = nbt.getCompound("Inventory");
-        for (int i = 0; i < inventory.size(); i++) {
-            if (inv.contains("slot" + i, 10)) {
-                inventory.setStack(i, ItemStack.fromNbt(inv.getCompound("slot" + i)));
-            }
+        this.progress = nbt.getInt("Progress");
+        this.formed = nbt.getBoolean("Formed");
+        this.fuel = nbt.getInt("Fuel");
+        this.smelted = nbt.getInt("Smelted");
+        net.minecraft.nbt.NbtCompound inv = nbt.getCompound("Inventory");
+        for (int i = 0; i < this.inventory.size(); ++i) {
+            if (!inv.contains("slot" + i, 10)) continue;
+            this.inventory.setStack(i, net.minecraft.item.ItemStack.fromNbt((net.minecraft.nbt.NbtCompound)inv.getCompound("slot" + i)));
         }
     }
 }
+

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/spd_governor"
+    "down": "starcoretech:block/spd_governor_top",
+    "up": "starcoretech:block/spd_governor_top",
+    "north": "starcoretech:block/spd_governor_side",
+    "south": "starcoretech:block/spd_governor",
+    "west": "starcoretech:block/spd_governor_side",
+    "east": "starcoretech:block/spd_governor_side"
   }
 }

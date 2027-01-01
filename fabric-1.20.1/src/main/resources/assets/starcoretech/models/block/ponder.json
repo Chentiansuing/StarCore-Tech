@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ponder"
+    "down": "starcoretech:block/ponder_top",
+    "up": "starcoretech:block/ponder_top",
+    "north": "starcoretech:block/ponder_side",
+    "south": "starcoretech:block/ponder",
+    "west": "starcoretech:block/ponder_side",
+    "east": "starcoretech:block/ponder_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/q13_quantum_processor"
+    "down": "starcoretech:block/q13_quantum_processor_top",
+    "up": "starcoretech:block/q13_quantum_processor_top",
+    "north": "starcoretech:block/q13_quantum_processor_side",
+    "south": "starcoretech:block/q13_quantum_processor",
+    "west": "starcoretech:block/q13_quantum_processor_side",
+    "east": "starcoretech:block/q13_quantum_processor_side"
   }
 }

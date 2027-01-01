@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a6s_deposition"
+    "down": "starcoretech:block/a6s_deposition_top",
+    "up": "starcoretech:block/a6s_deposition_top",
+    "north": "starcoretech:block/a6s_deposition_side",
+    "south": "starcoretech:block/a6s_deposition",
+    "west": "starcoretech:block/a6s_deposition_side",
+    "east": "starcoretech:block/a6s_deposition_side"
   }
 }

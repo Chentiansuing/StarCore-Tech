@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/cooling_fin"
+    "down": "starcoretech:block/cooling_fin_top",
+    "up": "starcoretech:block/cooling_fin_top",
+    "north": "starcoretech:block/cooling_fin_side",
+    "south": "starcoretech:block/cooling_fin",
+    "west": "starcoretech:block/cooling_fin_side",
+    "east": "starcoretech:block/cooling_fin_side"
   }
 }

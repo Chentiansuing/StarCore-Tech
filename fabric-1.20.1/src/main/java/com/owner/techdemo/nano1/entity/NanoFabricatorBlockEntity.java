@@ -1,41 +1,104 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.nano1.entity;
 
 import com.owner.techdemo.nano1.Nano1BlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** 1.2 Alpha 1: 纳米制造机 - 从原子库存制造物质，统计产出 */
-public class NanoFabricatorBlockEntity extends BlockEntity {
+public class NanoFabricatorBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int fabricated = 0;
     private int atoms = 0;
     private int tier = 1;
     private boolean online = true;
-    public NanoFabricatorBlockEntity(BlockPos pos, BlockState state) { super(Nano1BlockEntities.NANO_FABRICATOR, pos, state); }
-    public int getFabricated() { return fabricated; }
-    public void setFabricated(int v) { this.fabricated = v; markDirty(); }
-    public int getAtoms() { return atoms; }
-    public void setAtoms(int v) { this.atoms = v; markDirty(); }
-    public int getTier() { return tier; }
-    public void setTier(int v) { this.tier = v; markDirty(); }
-    public boolean getOnline() { return online; }
-    public boolean isOnline() { return online; }
-    public void setOnline(boolean v) { this.online = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, NanoFabricatorBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
-        if (be.atoms >= 64) { be.atoms -= 64; be.fabricated++; }
-        else be.atoms += 128;
-        be.online = true; be.markDirty();
+
+    public NanoFabricatorBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(Nano1BlockEntities.NANO_FABRICATOR, pos, state);
     }
-    @Override protected void writeNbt(NbtCompound nbt) { super.writeNbt(nbt);         nbt.putInt("fabricated", fabricated);
-        nbt.putInt("atoms", atoms);
-        nbt.putInt("tier", tier);
-        nbt.putBoolean("online", online); }
-    @Override public void readNbt(NbtCompound nbt) { super.readNbt(nbt);         this.fabricated = nbt.getInt("fabricated");
+
+    public int getFabricated() {
+        return this.fabricated;
+    }
+
+    public void setFabricated(int v) {
+        this.fabricated = v;
+        this.markDirty();
+    }
+
+    public int getAtoms() {
+        return this.atoms;
+    }
+
+    public void setAtoms(int v) {
+        this.atoms = v;
+        this.markDirty();
+    }
+
+    public int getTier() {
+        return this.tier;
+    }
+
+    public void setTier(int v) {
+        this.tier = v;
+        this.markDirty();
+    }
+
+    public boolean getOnline() {
+        return this.online;
+    }
+
+    public boolean isOnline() {
+        return this.online;
+    }
+
+    public void setOnline(boolean v) {
+        this.online = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, NanoFabricatorBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
+        if (be.atoms >= 64) {
+            be.atoms -= 64;
+            ++be.fabricated;
+        } else {
+            be.atoms += 128;
+        }
+        be.online = true;
+        be.markDirty();
+    }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putInt("fabricated", this.fabricated);
+        nbt.putInt("atoms", this.atoms);
+        nbt.putInt("tier", this.tier);
+        nbt.putBoolean("online", this.online);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.readNbt(nbt);
+        this.fabricated = nbt.getInt("fabricated");
         this.atoms = nbt.getInt("atoms");
         this.tier = nbt.getInt("tier");
-        this.online = nbt.getBoolean("online"); }
+        this.online = nbt.getBoolean("online");
+    }
 }
+

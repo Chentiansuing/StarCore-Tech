@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/ore_concentrate"
+    "down": "starcoretech:block/ore_concentrate_top",
+    "up": "starcoretech:block/ore_concentrate_top",
+    "north": "starcoretech:block/ore_concentrate_side",
+    "south": "starcoretech:block/ore_concentrate",
+    "west": "starcoretech:block/ore_concentrate_side",
+    "east": "starcoretech:block/ore_concentrate_side"
   }
 }

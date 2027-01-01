@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/shift_register"
+    "down": "starcoretech:block/shift_register_top",
+    "up": "starcoretech:block/shift_register_top",
+    "north": "starcoretech:block/shift_register_side",
+    "south": "starcoretech:block/shift_register",
+    "west": "starcoretech:block/shift_register_side",
+    "east": "starcoretech:block/shift_register_side"
   }
 }

@@ -1,54 +1,69 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.loginet.entity;
 
 import com.owner.techdemo.loginet.LogiNetBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.Inventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
+import com.owner.techdemo.loginet.entity.StorageCoreBlockEntity;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build83a — 存储单元。智能物流网络节点，真实逻辑+NBT。
- */
-public class StorageCellBlockEntity extends BlockEntity {
-
+public class StorageCellBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
 
-    public StorageCellBlockEntity(BlockPos pos, BlockState state) {
+    public StorageCellBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(LogiNetBlockEntities.CELL, pos, state);
     }
 
-    public int getCycles() { return cycles; }
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    /** 在范围内找存储核心 */
-    public static StorageCoreBlockEntity findCore(World world, BlockPos pos) {
-        for (int x=-6;x<=6;x++) for (int y=-3;y<=3;y++) for (int z=-6;z<=6;z++) {
-            BlockEntity be = world.getBlockEntity(pos.add(x,y,z));
-            if (be instanceof StorageCoreBlockEntity core) return core;
+    public static StorageCoreBlockEntity findCore(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos) {
+        for (int x = -6; x <= 6; ++x) {
+            for (int y = -3; y <= 3; ++y) {
+                for (int z = -6; z <= 6; ++z) {
+                    net.minecraft.block.entity.BlockEntity be = world.getBlockEntity(pos.add(x, y, z));
+                    if (!(be instanceof StorageCoreBlockEntity)) continue;
+                    StorageCoreBlockEntity core = (StorageCoreBlockEntity)be;
+                    return core;
+                }
+            }
         }
         return null;
     }
 
-    public static void tick(World world, BlockPos pos, BlockState state, StorageCellBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-
-        // 存储单元：被动扩容标记（核心统计相邻单元），自身记录健康
-        be.cycles++;
-        be.cycles++;
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, StorageCellBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        ++be.cycles;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
+        nbt.putInt("cycles", this.cycles);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
+        this.cycles = nbt.getInt("cycles");
     }
 }
+

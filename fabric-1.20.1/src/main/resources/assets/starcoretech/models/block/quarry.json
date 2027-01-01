@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/quarry"
+    "down": "starcoretech:block/quarry_top",
+    "up": "starcoretech:block/quarry_top",
+    "north": "starcoretech:block/quarry_side",
+    "south": "starcoretech:block/quarry",
+    "west": "starcoretech:block/quarry_side",
+    "east": "starcoretech:block/quarry_side"
   }
 }

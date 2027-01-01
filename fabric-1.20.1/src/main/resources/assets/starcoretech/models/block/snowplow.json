@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/snowplow"
+    "down": "starcoretech:block/snowplow_top",
+    "up": "starcoretech:block/snowplow_top",
+    "north": "starcoretech:block/snowplow_side",
+    "south": "starcoretech:block/snowplow",
+    "west": "starcoretech:block/snowplow_side",
+    "east": "starcoretech:block/snowplow_side"
   }
 }

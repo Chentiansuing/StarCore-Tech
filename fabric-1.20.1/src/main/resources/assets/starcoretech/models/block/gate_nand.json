@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/gate_nand"
+    "down": "starcoretech:block/gate_nand_top",
+    "up": "starcoretech:block/gate_nand_top",
+    "north": "starcoretech:block/gate_nand_side",
+    "south": "starcoretech:block/gate_nand",
+    "west": "starcoretech:block/gate_nand_side",
+    "east": "starcoretech:block/gate_nand_side"
   }
 }

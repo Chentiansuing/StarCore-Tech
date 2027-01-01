@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/brine_tank"
+    "down": "starcoretech:block/brine_tank_top",
+    "up": "starcoretech:block/brine_tank_top",
+    "north": "starcoretech:block/brine_tank_side",
+    "south": "starcoretech:block/brine_tank",
+    "west": "starcoretech:block/brine_tank_side",
+    "east": "starcoretech:block/brine_tank_side"
   }
 }

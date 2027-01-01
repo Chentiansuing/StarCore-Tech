@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/resonant_cavity"
+    "down": "starcoretech:block/resonant_cavity_top",
+    "up": "starcoretech:block/resonant_cavity_top",
+    "north": "starcoretech:block/resonant_cavity_side",
+    "south": "starcoretech:block/resonant_cavity",
+    "west": "starcoretech:block/resonant_cavity_side",
+    "east": "starcoretech:block/resonant_cavity_side"
   }
 }

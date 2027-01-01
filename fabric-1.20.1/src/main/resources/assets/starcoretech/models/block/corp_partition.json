@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_partition"
+    "down": "starcoretech:block/corp_partition_top",
+    "up": "starcoretech:block/corp_partition_top",
+    "north": "starcoretech:block/corp_partition_side",
+    "south": "starcoretech:block/corp_partition",
+    "west": "starcoretech:block/corp_partition_side",
+    "east": "starcoretech:block/corp_partition_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_barcode_scanner"
+    "down": "starcoretech:block/corp_barcode_scanner_top",
+    "up": "starcoretech:block/corp_barcode_scanner_top",
+    "north": "starcoretech:block/corp_barcode_scanner_side",
+    "south": "starcoretech:block/corp_barcode_scanner",
+    "west": "starcoretech:block/corp_barcode_scanner_side",
+    "east": "starcoretech:block/corp_barcode_scanner_side"
   }
 }

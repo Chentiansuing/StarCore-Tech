@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fuel_tank"
+    "down": "starcoretech:block/fuel_tank_top",
+    "up": "starcoretech:block/fuel_tank_top",
+    "north": "starcoretech:block/fuel_tank_side",
+    "south": "starcoretech:block/fuel_tank",
+    "west": "starcoretech:block/fuel_tank_side",
+    "east": "starcoretech:block/fuel_tank_side"
   }
 }

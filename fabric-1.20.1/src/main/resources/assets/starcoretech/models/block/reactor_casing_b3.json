@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/reactor_casing_b3"
+    "down": "starcoretech:block/reactor_casing_b3_top",
+    "up": "starcoretech:block/reactor_casing_b3_top",
+    "north": "starcoretech:block/reactor_casing_b3_side",
+    "south": "starcoretech:block/reactor_casing_b3",
+    "west": "starcoretech:block/reactor_casing_b3_side",
+    "east": "starcoretech:block/reactor_casing_b3_side"
   }
 }

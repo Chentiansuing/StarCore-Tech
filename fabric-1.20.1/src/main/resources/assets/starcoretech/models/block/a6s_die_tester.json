@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a6s_die_tester"
+    "down": "starcoretech:block/a6s_die_tester_top",
+    "up": "starcoretech:block/a6s_die_tester_top",
+    "north": "starcoretech:block/a6s_die_tester_side",
+    "south": "starcoretech:block/a6s_die_tester",
+    "west": "starcoretech:block/a6s_die_tester_side",
+    "east": "starcoretech:block/a6s_die_tester_side"
   }
 }

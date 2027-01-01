@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/oil_drum"
+    "down": "starcoretech:block/oil_drum_top",
+    "up": "starcoretech:block/oil_drum_top",
+    "north": "starcoretech:block/oil_drum_side",
+    "south": "starcoretech:block/oil_drum",
+    "west": "starcoretech:block/oil_drum_side",
+    "east": "starcoretech:block/oil_drum_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/rate_limiter"
+    "down": "starcoretech:block/rate_limiter_top",
+    "up": "starcoretech:block/rate_limiter_top",
+    "north": "starcoretech:block/rate_limiter_side",
+    "south": "starcoretech:block/rate_limiter",
+    "west": "starcoretech:block/rate_limiter_side",
+    "east": "starcoretech:block/rate_limiter_side"
   }
 }

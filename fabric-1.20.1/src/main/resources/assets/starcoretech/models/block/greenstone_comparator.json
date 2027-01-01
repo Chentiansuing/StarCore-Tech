@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/greenstone_comparator"
+    "down": "starcoretech:block/greenstone_comparator_top",
+    "up": "starcoretech:block/greenstone_comparator_top",
+    "north": "starcoretech:block/greenstone_comparator_side",
+    "south": "starcoretech:block/greenstone_comparator",
+    "west": "starcoretech:block/greenstone_comparator_side",
+    "east": "starcoretech:block/greenstone_comparator_side"
   }
 }

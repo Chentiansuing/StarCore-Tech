@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a3i_research_rig"
+    "down": "starcoretech:block/a3i_research_rig_top",
+    "up": "starcoretech:block/a3i_research_rig_top",
+    "north": "starcoretech:block/a3i_research_rig_side",
+    "south": "starcoretech:block/a3i_research_rig",
+    "west": "starcoretech:block/a3i_research_rig_side",
+    "east": "starcoretech:block/a3i_research_rig_side"
   }
 }

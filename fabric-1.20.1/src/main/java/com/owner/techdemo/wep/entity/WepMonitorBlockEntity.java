@@ -1,55 +1,84 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.wep.entity;
 
-import com.owner.techdemo.api.IEnergyHandler;
 import com.owner.techdemo.wep.WepBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
+import com.owner.techdemo.wep.entity.ReceiverBlockEntity;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build254a — 波束监视器。无线能量网络设备，真实逻辑+NBT。
- */
-public class WepMonitorBlockEntity extends BlockEntity {
-
+public class WepMonitorBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     public static final int CAPACITY = 8000;
     private int linkedCount = 0;
-    private float peakEff = 0f;
+    private float peakEff = 0.0f;
 
-    public WepMonitorBlockEntity(BlockPos pos, BlockState state) {
+    public WepMonitorBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(WepBlockEntities.MONITOR, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public int getLinkedCount(){return linkedCount;} public float getPeakEff(){return peakEff;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    public static void tick(World world, BlockPos pos, BlockState state, WepMonitorBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
+    public int getLinkedCount() {
+        return this.linkedCount;
+    }
 
-        // 监视器：扫描附近接收器的链路效率与频率
-        int linked = 0; float eff = 0f;
-        for (int x=-8;x<=8;x+=2) for (int y=-4;y<=4;y+=2) for (int z=-8;z<=8;z+=2) {
-            BlockEntity n = world.getBlockEntity(pos.add(x,y,z));
-            if (n instanceof ReceiverBlockEntity r && r.isLinked()) { linked++; eff = Math.max(eff, r.getEfficiency()); }
+    public float getPeakEff() {
+        return this.peakEff;
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, WepMonitorBlockEntity be) {
+        if (world.isClient) {
+            return;
         }
-        be.linkedCount = linked; be.peakEff = eff;
-        be.cycles++;
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        int linked = 0;
+        float eff = 0.0f;
+        for (int x = -8; x <= 8; x += 2) {
+            for (int y = -4; y <= 4; y += 2) {
+                for (int z = -8; z <= 8; z += 2) {
+                    ReceiverBlockEntity r;
+                    net.minecraft.block.entity.BlockEntity n = world.getBlockEntity(pos.add(x, y, z));
+                    if (!(n instanceof ReceiverBlockEntity) || !(r = (ReceiverBlockEntity)n).isLinked()) continue;
+                    ++linked;
+                    eff = Math.max(eff, r.getEfficiency());
+                }
+            }
+        }
+        be.linkedCount = linked;
+        be.peakEff = eff;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putInt("linked", linkedCount); nbt.putFloat("eff", peakEff);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putInt("linked", this.linkedCount);
+        nbt.putFloat("eff", this.peakEff);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        linkedCount = nbt.getInt("linked"); peakEff = nbt.getFloat("eff");
+        this.cycles = nbt.getInt("cycles");
+        this.linkedCount = nbt.getInt("linked");
+        this.peakEff = nbt.getFloat("eff");
     }
 }
+

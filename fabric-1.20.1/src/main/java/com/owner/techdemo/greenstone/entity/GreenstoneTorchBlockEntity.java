@@ -1,25 +1,61 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.greenstone.entity;
 
 import com.owner.techdemo.greenstone.GreenstoneBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** 1.3 Prototype 1: 绿石火把 - 信号源，向相邻绿石线注入满强度信号 15 */
-public class GreenstoneTorchBlockEntity extends BlockEntity {
+public class GreenstoneTorchBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private boolean powered = true;
-    public GreenstoneTorchBlockEntity(BlockPos pos, BlockState state) { super(GreenstoneBlockEntities.GREENSTONE_TORCH, pos, state); }
-    public boolean getPowered() { return powered; }
-    public boolean isPowered() { return powered; }
-    public void setPowered(boolean v) { this.powered = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, GreenstoneTorchBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
-        // 源点：保持激活，绿石线 tick 会读取本 BE 的 isPowered()
+
+    public GreenstoneTorchBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(GreenstoneBlockEntities.GREENSTONE_TORCH, pos, state);
+    }
+
+    public boolean getPowered() {
+        return this.powered;
+    }
+
+    public boolean isPowered() {
+        return this.powered;
+    }
+
+    public void setPowered(boolean v) {
+        this.powered = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, GreenstoneTorchBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
         be.markDirty();
     }
-    @Override protected void writeNbt(NbtCompound nbt) { super.writeNbt(nbt);         nbt.putBoolean("powered", powered); }
-    @Override public void readNbt(NbtCompound nbt) { super.readNbt(nbt);         this.powered = nbt.getBoolean("powered"); }
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putBoolean("powered", this.powered);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.readNbt(nbt);
+        this.powered = nbt.getBoolean("powered");
+    }
 }
+

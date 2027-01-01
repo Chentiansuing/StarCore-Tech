@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/biogas_generator"
+    "down": "starcoretech:block/biogas_generator_top",
+    "up": "starcoretech:block/biogas_generator_top",
+    "north": "starcoretech:block/biogas_generator_side",
+    "south": "starcoretech:block/biogas_generator",
+    "west": "starcoretech:block/biogas_generator_side",
+    "east": "starcoretech:block/biogas_generator_side"
   }
 }

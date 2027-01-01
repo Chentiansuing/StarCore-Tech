@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/cart_loader"
+    "down": "starcoretech:block/cart_loader_top",
+    "up": "starcoretech:block/cart_loader_top",
+    "north": "starcoretech:block/cart_loader_side",
+    "south": "starcoretech:block/cart_loader",
+    "west": "starcoretech:block/cart_loader_side",
+    "east": "starcoretech:block/cart_loader_side"
   }
 }

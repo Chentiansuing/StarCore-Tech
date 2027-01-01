@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/mushroom_farm"
+    "down": "starcoretech:block/mushroom_farm_top",
+    "up": "starcoretech:block/mushroom_farm_top",
+    "north": "starcoretech:block/mushroom_farm_side",
+    "south": "starcoretech:block/mushroom_farm",
+    "west": "starcoretech:block/mushroom_farm_side",
+    "east": "starcoretech:block/mushroom_farm_side"
   }
 }

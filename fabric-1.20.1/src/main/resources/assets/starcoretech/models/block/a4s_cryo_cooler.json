@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a4s_cryo_cooler"
+    "down": "starcoretech:block/a4s_cryo_cooler_top",
+    "up": "starcoretech:block/a4s_cryo_cooler_top",
+    "north": "starcoretech:block/a4s_cryo_cooler_side",
+    "south": "starcoretech:block/a4s_cryo_cooler",
+    "west": "starcoretech:block/a4s_cryo_cooler_side",
+    "east": "starcoretech:block/a4s_cryo_cooler_side"
   }
 }

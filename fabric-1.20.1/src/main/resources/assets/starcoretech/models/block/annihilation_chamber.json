@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/annihilation_chamber"
+    "down": "starcoretech:block/annihilation_chamber_top",
+    "up": "starcoretech:block/annihilation_chamber_top",
+    "north": "starcoretech:block/annihilation_chamber_side",
+    "south": "starcoretech:block/annihilation_chamber",
+    "west": "starcoretech:block/annihilation_chamber_side",
+    "east": "starcoretech:block/annihilation_chamber_side"
   }
 }

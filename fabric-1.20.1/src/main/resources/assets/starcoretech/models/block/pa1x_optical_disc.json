@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/pa1x_optical_disc"
+    "down": "starcoretech:block/pa1x_optical_disc_top",
+    "up": "starcoretech:block/pa1x_optical_disc_top",
+    "north": "starcoretech:block/pa1x_optical_disc_side",
+    "south": "starcoretech:block/pa1x_optical_disc",
+    "west": "starcoretech:block/pa1x_optical_disc_side",
+    "east": "starcoretech:block/pa1x_optical_disc_side"
   }
 }

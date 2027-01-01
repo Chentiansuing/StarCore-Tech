@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/seed_analyzer"
+    "down": "starcoretech:block/seed_analyzer_top",
+    "up": "starcoretech:block/seed_analyzer_top",
+    "north": "starcoretech:block/seed_analyzer_side",
+    "south": "starcoretech:block/seed_analyzer",
+    "west": "starcoretech:block/seed_analyzer_side",
+    "east": "starcoretech:block/seed_analyzer_side"
   }
 }

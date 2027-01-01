@@ -1,59 +1,83 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.inventory.SimpleInventory
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.loginet.entity;
 
 import com.owner.techdemo.loginet.LogiNetBlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.inventory.Inventory;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
+import com.owner.techdemo.loginet.entity.StorageCoreBlockEntity;
+import net.minecraft.inventory.SimpleInventory;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/**
- * 1.2 Beta 1.1 build83a — 物品过滤器。智能物流网络节点，真实逻辑+NBT。
- */
-public class FilterBlockEntity extends BlockEntity {
-
+public class FilterBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int cycles = 0;
     private final net.minecraft.inventory.SimpleInventory filterInv = new net.minecraft.inventory.SimpleInventory(9);
     private int checked = 0;
 
-    public FilterBlockEntity(BlockPos pos, BlockState state) {
+    public FilterBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
         super(LogiNetBlockEntities.FILTER, pos, state);
     }
 
-    public int getCycles() { return cycles; }
-    public net.minecraft.inventory.SimpleInventory getFilterInv(){return filterInv;} public int getChecked(){return checked;}
+    public int getCycles() {
+        return this.cycles;
+    }
 
-    /** 在范围内找存储核心 */
-    public static StorageCoreBlockEntity findCore(World world, BlockPos pos) {
-        for (int x=-6;x<=6;x++) for (int y=-3;y<=3;y++) for (int z=-6;z<=6;z++) {
-            BlockEntity be = world.getBlockEntity(pos.add(x,y,z));
-            if (be instanceof StorageCoreBlockEntity core) return core;
+    public net.minecraft.inventory.SimpleInventory getFilterInv() {
+        return this.filterInv;
+    }
+
+    public int getChecked() {
+        return this.checked;
+    }
+
+    public static StorageCoreBlockEntity findCore(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos) {
+        for (int x = -6; x <= 6; ++x) {
+            for (int y = -3; y <= 3; ++y) {
+                for (int z = -6; z <= 6; ++z) {
+                    net.minecraft.block.entity.BlockEntity be = world.getBlockEntity(pos.add(x, y, z));
+                    if (!(be instanceof StorageCoreBlockEntity)) continue;
+                    StorageCoreBlockEntity core = (StorageCoreBlockEntity)be;
+                    return core;
+                }
+            }
         }
         return null;
     }
 
-    public static void tick(World world, BlockPos pos, BlockState state, FilterBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 10 != 0) return;
-
-        // 过滤器：记录允许通过的物品（右击手持物品设定），供总线读取
-        be.checked++;
-        be.cycles++;
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, FilterBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 10L != 0L) {
+            return;
+        }
+        ++be.checked;
+        ++be.cycles;
         be.markDirty();
     }
 
-    @Override protected void writeNbt(NbtCompound nbt) {
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.writeNbt(nbt);
-        nbt.putInt("cycles", cycles);
-        nbt.putInt("checked", checked);
+        nbt.putInt("cycles", this.cycles);
+        nbt.putInt("checked", this.checked);
     }
 
-    @Override public void readNbt(NbtCompound nbt) {
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
         super.readNbt(nbt);
-        cycles = nbt.getInt("cycles");
-        checked = nbt.getInt("checked");
+        this.cycles = nbt.getInt("cycles");
+        this.checked = nbt.getInt("checked");
     }
 }
+

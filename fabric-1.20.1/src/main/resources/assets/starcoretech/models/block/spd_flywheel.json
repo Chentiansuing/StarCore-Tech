@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/spd_flywheel"
+    "down": "starcoretech:block/spd_flywheel_top",
+    "up": "starcoretech:block/spd_flywheel_top",
+    "north": "starcoretech:block/spd_flywheel_side",
+    "south": "starcoretech:block/spd_flywheel",
+    "west": "starcoretech:block/spd_flywheel_side",
+    "east": "starcoretech:block/spd_flywheel_side"
   }
 }

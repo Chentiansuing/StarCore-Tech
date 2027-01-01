@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/deep_space_radar"
+    "down": "starcoretech:block/deep_space_radar_top",
+    "up": "starcoretech:block/deep_space_radar_top",
+    "north": "starcoretech:block/deep_space_radar_side",
+    "south": "starcoretech:block/deep_space_radar",
+    "west": "starcoretech:block/deep_space_radar_side",
+    "east": "starcoretech:block/deep_space_radar_side"
   }
 }

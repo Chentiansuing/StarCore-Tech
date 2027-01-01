@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/program_reader"
+    "down": "starcoretech:block/program_reader_top",
+    "up": "starcoretech:block/program_reader_top",
+    "north": "starcoretech:block/program_reader_side",
+    "south": "starcoretech:block/program_reader",
+    "west": "starcoretech:block/program_reader_side",
+    "east": "starcoretech:block/program_reader_side"
   }
 }

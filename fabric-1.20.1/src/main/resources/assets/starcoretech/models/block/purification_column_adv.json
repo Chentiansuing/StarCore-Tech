@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/purification_column_adv"
+    "down": "starcoretech:block/purification_column_adv_top",
+    "up": "starcoretech:block/purification_column_adv_top",
+    "north": "starcoretech:block/purification_column_adv_side",
+    "south": "starcoretech:block/purification_column_adv",
+    "west": "starcoretech:block/purification_column_adv_side",
+    "east": "starcoretech:block/purification_column_adv_side"
   }
 }

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/smart_farm"
+    "down": "starcoretech:block/smart_farm_top",
+    "up": "starcoretech:block/smart_farm_top",
+    "north": "starcoretech:block/smart_farm_side",
+    "south": "starcoretech:block/smart_farm",
+    "west": "starcoretech:block/smart_farm_side",
+    "east": "starcoretech:block/smart_farm_side"
   }
 }

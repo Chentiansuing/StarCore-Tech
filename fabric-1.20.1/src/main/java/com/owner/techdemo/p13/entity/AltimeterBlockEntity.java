@@ -1,35 +1,84 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.World
+ *  net.minecraft.util.math.BlockPos
+ *  net.minecraft.nbt.NbtCompound
+ *  net.minecraft.block.entity.BlockEntity
+ *  net.minecraft.block.BlockState
+ */
 package com.owner.techdemo.p13.entity;
 
 import com.owner.techdemo.p13.P13BlockEntities;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.entity.BlockEntity;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.block.entity.BlockEntity;
+import net.minecraft.block.BlockState;
 
-/** 1.3 Prototype 1: 海拔计 - 实时显示所在 Y 坐标与相对海平面的高度差 */
-public class AltimeterBlockEntity extends BlockEntity {
+public class AltimeterBlockEntity
+extends net.minecraft.block.entity.BlockEntity {
     private int altitude = 0;
     private int peak = -999;
     private int samples = 0;
-    public AltimeterBlockEntity(BlockPos pos, BlockState state) { super(P13BlockEntities.ALTIMETER, pos, state); }
-    public int getAltitude() { return altitude; }
-    public void setAltitude(int v) { this.altitude = v; markDirty(); }
-    public int getPeak() { return peak; }
-    public void setPeak(int v) { this.peak = v; markDirty(); }
-    public int getSamples() { return samples; }
-    public void setSamples(int v) { this.samples = v; markDirty(); }
-    public static void tick(World world, BlockPos pos, BlockState state, AltimeterBlockEntity be) {
-        if (world.isClient) return;
-        if (world.getTime() % 20 != 0) return;
+
+    public AltimeterBlockEntity(net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state) {
+        super(P13BlockEntities.ALTIMETER, pos, state);
+    }
+
+    public int getAltitude() {
+        return this.altitude;
+    }
+
+    public void setAltitude(int v) {
+        this.altitude = v;
+        this.markDirty();
+    }
+
+    public int getPeak() {
+        return this.peak;
+    }
+
+    public void setPeak(int v) {
+        this.peak = v;
+        this.markDirty();
+    }
+
+    public int getSamples() {
+        return this.samples;
+    }
+
+    public void setSamples(int v) {
+        this.samples = v;
+        this.markDirty();
+    }
+
+    public static void tick(net.minecraft.world.World world, net.minecraft.util.math.BlockPos pos, net.minecraft.block.BlockState state, AltimeterBlockEntity be) {
+        if (world.isClient) {
+            return;
+        }
+        if (world.getTime() % 20L != 0L) {
+            return;
+        }
         be.setAltitude(pos.getY());
         be.setPeak(Math.max(be.getPeak(), pos.getY()));
-        be.setSamples(be.getSamples()+1); be.markDirty();
+        be.setSamples(be.getSamples() + 1);
+        be.markDirty();
     }
-    @Override protected void writeNbt(NbtCompound nbt) { super.writeNbt(nbt);         nbt.putInt("altitude", altitude);
-        nbt.putInt("peak", peak);
-        nbt.putInt("samples", samples); }
-    @Override public void readNbt(NbtCompound nbt) { super.readNbt(nbt);         this.altitude = nbt.getInt("altitude");
+
+    protected void writeNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.writeNbt(nbt);
+        nbt.putInt("altitude", this.altitude);
+        nbt.putInt("peak", this.peak);
+        nbt.putInt("samples", this.samples);
+    }
+
+    public void readNbt(net.minecraft.nbt.NbtCompound nbt) {
+        super.readNbt(nbt);
+        this.altitude = nbt.getInt("altitude");
         this.peak = nbt.getInt("peak");
-        this.samples = nbt.getInt("samples"); }
+        this.samples = nbt.getInt("samples");
+    }
 }
+

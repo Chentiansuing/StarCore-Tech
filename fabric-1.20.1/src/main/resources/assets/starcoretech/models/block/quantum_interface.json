@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/quantum_interface"
+    "down": "starcoretech:block/quantum_interface_top",
+    "up": "starcoretech:block/quantum_interface_top",
+    "north": "starcoretech:block/quantum_interface_side",
+    "south": "starcoretech:block/quantum_interface",
+    "west": "starcoretech:block/quantum_interface_side",
+    "east": "starcoretech:block/quantum_interface_side"
   }
 }

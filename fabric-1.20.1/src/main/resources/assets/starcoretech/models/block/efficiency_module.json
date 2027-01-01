@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/efficiency_module"
+    "down": "starcoretech:block/efficiency_module_top",
+    "up": "starcoretech:block/efficiency_module_top",
+    "north": "starcoretech:block/efficiency_module_side",
+    "south": "starcoretech:block/efficiency_module",
+    "west": "starcoretech:block/efficiency_module_side",
+    "east": "starcoretech:block/efficiency_module_side"
   }
 }

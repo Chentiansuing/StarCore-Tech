@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/fuel_injector"
+    "down": "starcoretech:block/fuel_injector_top",
+    "up": "starcoretech:block/fuel_injector_top",
+    "north": "starcoretech:block/fuel_injector_side",
+    "south": "starcoretech:block/fuel_injector",
+    "west": "starcoretech:block/fuel_injector_side",
+    "east": "starcoretech:block/fuel_injector_side"
   }
 }

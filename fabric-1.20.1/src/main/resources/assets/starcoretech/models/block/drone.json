@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/drone"
+    "down": "starcoretech:block/drone_top",
+    "up": "starcoretech:block/drone_top",
+    "north": "starcoretech:block/drone_side",
+    "south": "starcoretech:block/drone",
+    "west": "starcoretech:block/drone_side",
+    "east": "starcoretech:block/drone_side"
   }
 }

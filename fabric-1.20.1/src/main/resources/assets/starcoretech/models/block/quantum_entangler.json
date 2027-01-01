@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/quantum_entangler"
+    "down": "starcoretech:block/quantum_entangler_top",
+    "up": "starcoretech:block/quantum_entangler_top",
+    "north": "starcoretech:block/quantum_entangler_side",
+    "south": "starcoretech:block/quantum_entangler",
+    "west": "starcoretech:block/quantum_entangler_side",
+    "east": "starcoretech:block/quantum_entangler_side"
   }
 }

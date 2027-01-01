@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/clutch"
+    "down": "starcoretech:block/clutch_top",
+    "up": "starcoretech:block/clutch_top",
+    "north": "starcoretech:block/clutch_side",
+    "south": "starcoretech:block/clutch",
+    "west": "starcoretech:block/clutch_side",
+    "east": "starcoretech:block/clutch_side"
   }
 }

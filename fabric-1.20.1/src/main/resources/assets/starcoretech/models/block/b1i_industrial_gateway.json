@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/b1i_industrial_gateway_top",
+    "up": "starcoretech:block/b1i_industrial_gateway_top",
+    "north": "starcoretech:block/b1i_industrial_gateway_side",
+    "south": "starcoretech:block/b1i_industrial_gateway",
+    "west": "starcoretech:block/b1i_industrial_gateway_side",
+    "east": "starcoretech:block/b1i_industrial_gateway_side"
+  }
+}

@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/torque_converter"
+    "down": "starcoretech:block/torque_converter_top",
+    "up": "starcoretech:block/torque_converter_top",
+    "north": "starcoretech:block/torque_converter_side",
+    "south": "starcoretech:block/torque_converter",
+    "west": "starcoretech:block/torque_converter_side",
+    "east": "starcoretech:block/torque_converter_side"
   }
 }

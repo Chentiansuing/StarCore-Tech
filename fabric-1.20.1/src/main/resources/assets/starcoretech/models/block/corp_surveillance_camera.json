@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/corp_surveillance_camera"
+    "down": "starcoretech:block/corp_surveillance_camera_top",
+    "up": "starcoretech:block/corp_surveillance_camera_top",
+    "north": "starcoretech:block/corp_surveillance_camera_side",
+    "south": "starcoretech:block/corp_surveillance_camera",
+    "west": "starcoretech:block/corp_surveillance_camera_side",
+    "east": "starcoretech:block/corp_surveillance_camera_side"
   }
 }

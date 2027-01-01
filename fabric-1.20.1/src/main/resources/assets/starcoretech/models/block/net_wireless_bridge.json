@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/net_wireless_bridge"
+    "down": "starcoretech:block/net_wireless_bridge_top",
+    "up": "starcoretech:block/net_wireless_bridge_top",
+    "north": "starcoretech:block/net_wireless_bridge_side",
+    "south": "starcoretech:block/net_wireless_bridge",
+    "west": "starcoretech:block/net_wireless_bridge_side",
+    "east": "starcoretech:block/net_wireless_bridge_side"
   }
 }

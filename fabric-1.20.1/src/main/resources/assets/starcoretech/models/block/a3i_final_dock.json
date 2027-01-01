@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cube",
   "textures": {
-    "all": "starcoretech:block/a3i_final_dock"
+    "down": "starcoretech:block/a3i_final_dock_top",
+    "up": "starcoretech:block/a3i_final_dock_top",
+    "north": "starcoretech:block/a3i_final_dock_side",
+    "south": "starcoretech:block/a3i_final_dock",
+    "west": "starcoretech:block/a3i_final_dock_side",
+    "east": "starcoretech:block/a3i_final_dock_side"
   }
 }
