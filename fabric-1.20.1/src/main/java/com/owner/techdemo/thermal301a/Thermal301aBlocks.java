@@ -92,7 +92,8 @@ public final class Thermal301aBlocks {
                 || com.owner.techdemo.pr4media.Pr4Blocks.isPr4Thermal(b)
                 || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Thermal(b)
                 || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Thermal(b)
-                || com.owner.techdemo.relswitch.RelBlocks.isRelThermal(b); // 1.3 正式版 触头/温继排热
+                || com.owner.techdemo.relswitch.RelBlocks.isRelThermal(b)
+                || com.owner.techdemo.p20proto.P20Blocks.isP20Thermal(b); // 2.0 原型 1 动力排热
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

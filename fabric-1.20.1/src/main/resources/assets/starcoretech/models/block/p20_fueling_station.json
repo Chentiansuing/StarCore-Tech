@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20_fueling_station_bottom",
+    "up": "starcoretech:block/p20_fueling_station_top",
+    "north": "starcoretech:block/p20_fueling_station_side",
+    "south": "starcoretech:block/p20_fueling_station",
+    "west": "starcoretech:block/p20_fueling_station_side",
+    "east": "starcoretech:block/p20_fueling_station_side"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20_level_crossing_bottom",
+    "up": "starcoretech:block/p20_level_crossing_top",
+    "north": "starcoretech:block/p20_level_crossing_side",
+    "south": "starcoretech:block/p20_level_crossing",
+    "west": "starcoretech:block/p20_level_crossing_side",
+    "east": "starcoretech:block/p20_level_crossing_side"
+  }
+}

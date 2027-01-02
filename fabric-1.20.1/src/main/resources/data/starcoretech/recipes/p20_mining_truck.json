@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "AWA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "W": {
+      "item": "minecraft:stone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p20_mining_truck",
+    "count": 1
+  }
+}

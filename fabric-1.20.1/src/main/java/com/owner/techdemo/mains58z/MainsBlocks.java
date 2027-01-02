@@ -91,7 +91,8 @@ public final class MainsBlocks {
                 || com.owner.techdemo.pr4media.Pr4Blocks.isPr4Mains(b)
                 || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Mains(b)
                 || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Mains(b)
-                || com.owner.techdemo.relswitch.RelBlocks.isRelMains(b); // 1.3 正式版 拉闸器/开关
+                || com.owner.techdemo.relswitch.RelBlocks.isRelMains(b)
+                || com.owner.techdemo.p20proto.P20Blocks.isP20Mains(b); // 2.0 原型 1 机车/信号
     }
 
     /** 交流发电机 */

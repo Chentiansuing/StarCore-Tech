@@ -19,7 +19,7 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 56; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4 + Prerelease 2 重工业产线 4 + Prerelease 3 实用机械 4 + Prerelease 4 影像与绿石 4 + Prerelease 5 化工仓储电气 4 + Prerelease 6 化学与 SSAA 4 + 1.3 正式版 拉闸与交互 4
+    public static final int COUNT = 60; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4 + Prerelease 2 重工业产线 4 + Prerelease 3 实用机械 4 + Prerelease 4 影像与绿石 4 + Prerelease 5 化工仓储电气 4 + Prerelease 6 化学与 SSAA 4 + 1.3 正式版 拉闸与交互 4 + 2.0 原型 1 重载运输 4
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
@@ -35,7 +35,8 @@ public final class A3Tech extends PersistentState {
             "pr4_photo", "pr4_disc", "pr4_calc", "pr4_greenstone",
             "pr5_chemical", "pr5_warehouse", "pr5_power", "pr5_grid",
             "pr6_screen", "pr6_salt", "pr6_chem", "pr6_ssaa",
-            "rel_knife", "rel_protect", "rel_estop", "rel_interlock"
+            "rel_knife", "rel_protect", "rel_estop", "rel_interlock",
+            "p20_traction", "p20_rail", "p20_logistics", "p20_braking"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
@@ -56,7 +57,9 @@ public final class A3Tech extends PersistentState {
             "矿石筛网与传动粉碎轮粉碎功耗", "粗盐提取细盐与蒸发结晶衡算",
             "完整化学系统与 118 元素周期表", "SSAA 邮件报表 / 工业打印机 / 待办清单",
             "拉闸器与刀闸触头温升、电弧能量与短路分断", "跌落熔断 I²t 与漏电保护",
-            "急停链条响应与一键产线锁断", "旋钮四档、按钮脉冲与门锁联锁"
+            "急停链条响应与一键产线锁断", "旋钮四档、按钮脉冲与门锁联锁",
+            "粘着牵引力、均衡速度与轴重", "重轨道岔与铁路信号联锁",
+            "装车站/卸车机/称重桥与调度群控", "列车制动距离与弯道超高"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -114,7 +117,11 @@ public final class A3Tech extends PersistentState {
             "1.3 正式版：解锁拉闸器/负荷开关/隔离开关/防爆拉闸器（合闸直接向市电网馈电）",
             "1.3 正式版：解锁跌落式熔断器/漏电保护器/热继/相序与缺相保护",
             "1.3 正式版：解锁急停按钮（一键锁断 12 格产线）与声光报警",
-            "1.3 正式版：解锁旋钮选择器/按钮盒/接地开关/门锁联锁/液位压力流量开关"
+            "1.3 正式版：解锁旋钮选择器/按钮盒/接地开关/门锁联锁/液位压力流量开关",
+            "2.0 原型 1：解锁柴油/电力机车与矿用自卸车，实时牵引计算",
+            "2.0 原型 1：解锁重轨/道岔/信号灯/道口栏杆/机车转盘",
+            "2.0 原型 1：解锁装车站/卸车机/称重桥/加油机/调度塔群控",
+            "2.0 原型 1：解锁制动试验台/检修台与弯道超高校核"
     };
     public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220, 280, 260, 340, 420,
             520, 560, 640, 760, 900, 1050, 1200, 1400, 1600, 1800, 2000, 2200,
@@ -124,7 +131,8 @@ public final class A3Tech extends PersistentState {
             4800, 5000, 5200, 5400,
             5600, 5800, 6000, 6200,
             6400, 6600, 6800, 7000,
-            7200, 7400, 7600, 7800 };
+            7200, 7400, 7600, 7800,
+            8000, 8200, 8400, 8600 };
     public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000,
             18000, 16000, 22000, 30000, 38000, 42000, 50000, 65000, 80000, 95000, 110000, 130000,
             150000, 170000, 190000, 210000,
@@ -134,7 +142,8 @@ public final class A3Tech extends PersistentState {
             480000, 500000, 520000, 540000,
             560000, 580000, 600000, 620000,
             640000, 660000, 680000, 700000,
-            720000, 740000, 760000, 780000 };
+            720000, 740000, 760000, 780000,
+            800000, 820000, 840000, 860000 };
     public static final int[][] REQUIRES = {
             {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
             {3, 6}, {8, 1}, {9, 5}, {10, 7},
@@ -148,7 +157,8 @@ public final class A3Tech extends PersistentState {
             {39}, {41}, {39, 34}, {38, 42},
             {43, 6}, {43, 44}, {44, 33}, {45, 46},
             {43, 28}, {48, 0}, {49, 12}, {50, 47},
-            {45, 46}, {51, 39}, {51, 44}, {52, 53}
+            {45, 46}, {51, 39}, {51, 44}, {52, 53},
+            {53, 45}, {56, 0}, {57, 12}, {56, 59}
     };
 
     public double rp;

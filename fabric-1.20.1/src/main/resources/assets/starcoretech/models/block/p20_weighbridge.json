@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20_weighbridge_bottom",
+    "up": "starcoretech:block/p20_weighbridge_top",
+    "north": "starcoretech:block/p20_weighbridge_side",
+    "south": "starcoretech:block/p20_weighbridge",
+    "west": "starcoretech:block/p20_weighbridge_side",
+    "east": "starcoretech:block/p20_weighbridge_side"
+  }
+}

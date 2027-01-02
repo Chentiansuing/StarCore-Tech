@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "AMA",
+    "SIS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p20_diesel_loco",
+    "count": 1
+  }
+}

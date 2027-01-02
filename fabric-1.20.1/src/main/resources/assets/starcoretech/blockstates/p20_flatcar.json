@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "p20_signal=0": {
+      "model": "starcoretech:block/p20_flatcar"
+    },
+    "p20_signal=1": {
+      "model": "starcoretech:block/p20_flatcar"
+    },
+    "p20_signal=2": {
+      "model": "starcoretech:block/p20_flatcar"
+    },
+    "p20_signal=3": {
+      "model": "starcoretech:block/p20_flatcar"
+    }
+  }
+}

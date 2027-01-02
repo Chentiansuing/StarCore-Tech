@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20_unloader_bottom",
+    "up": "starcoretech:block/p20_unloader_top",
+    "north": "starcoretech:block/p20_unloader_side",
+    "south": "starcoretech:block/p20_unloader",
+    "west": "starcoretech:block/p20_unloader_side",
+    "east": "starcoretech:block/p20_unloader_side"
+  }
+}

@@ -358,6 +358,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.relswitch.RelItems.register();
         com.owner.techdemo.relswitch.RelEvents.register();
 
+        // 2.0 原型 1: 重载运输与动力机械
+        com.owner.techdemo.p20proto.P20Blocks.register();
+        com.owner.techdemo.p20proto.P20BlockEntities.register();
+        com.owner.techdemo.p20proto.P20Items.register();
+        com.owner.techdemo.p20proto.P20Events.register();
+
         // 1.3 Prerelease 1: 游戏内教程（替代已移除的 Ponder）
         com.owner.techdemo.tutorial.SctTutorial.register();
 
