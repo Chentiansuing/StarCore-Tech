@@ -1,9 +1,9 @@
-# TORQUEFIELD · 矩场工业 2.0 原型 4 — 场物理与全新品牌
+# StarCore Comprehensive · 星核综合 2.0 原型 4 — 场物理与工程结构
 
-> **TF — Real Steel, Real Fields · 真钢实场，工程无界**
+> **WCCE — We Create and Cover Everything · 我们创造并覆盖一切**
 > 硬工 + 加科幻 + 现实 · 零魔法 · 零奇幻 · 零玄学 · 全部机制基于真实 SI 单位
 
-从本版起，模组正式更名为 **TORQUEFIELD · 矩场工业**（TF），告别 StarCore Tech / WCCE 旧品牌。内部命名空间保留 `starcoretech` 与命令总入口 `/starcoremain`，既有世界存档与配方无缝延续。
+模组正式定名为 **StarCore Comprehensive · 星核综合**（WCCE），沿用 **We Create and Cover Everything** 标语，Tech 一词改为 Comprehensive。内部命名空间保留 `starcoretech` 与命令总入口 `/starcoremain`，既有世界存档与配方无缝延续。
 
 ## 🪢 固定绳、螺丝与紧固
 - **固定绳锚点 / 绳索张紧器 / 固定拉索**：潜行右键切换 30°/45°/60°/75°，按 `T = m·g/(2·sinθ)` 计算双索张力，锚栓抗拔按混凝土锥体 `F = π·h·(D+h)·τ` 校核。

@@ -19,7 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 1.3-prerelease1 — 进入主菜单前强制展示的 TORQUEFIELD 自有 EULA。
+ * 1.3-prerelease1 — 进入主菜单前强制展示的 StarCore Comprehensive 自有 EULA。
  *
  * <p>纯原版 API，无外部依赖；Esc 不能绕过，不同意即退出游戏。
  * 条款正文来自 {@code assets/starcoretech/eula.txt}，与仓库根目录 EULA.md 一致。
@@ -38,7 +38,7 @@ public class SctEulaScreen extends Screen {
     private int viewportH;
 
     public SctEulaScreen() {
-        super(Text.literal("TORQUEFIELD · 最终用户许可证"));
+        super(Text.literal("StarCore Comprehensive · 最终用户许可证"));
     }
 
     @Override
@@ -86,7 +86,7 @@ public class SctEulaScreen extends Screen {
             String line;
             while ((line = r.readLine()) != null) out.add(line);
         } catch (IOException | RuntimeException e) {
-            out.add("TORQUEFIELD（矩场工业）最终用户许可证（EULA）");
+            out.add("StarCore Comprehensive（星核综合）最终用户许可证（EULA）");
             out.add("");
             out.add("1. 本模组为纯科技设定，零魔法 / 零奇幻 / 零玄学，全部机制与数值基于真实工程原理与 SI 单位。");
             out.add("2. 源代码依 Apache-2.0 许可开放；美术与资源随模组分发，不得单独售卖或冒充官方版本。");
@@ -137,7 +137,7 @@ public class SctEulaScreen extends Screen {
         ctx.fill(px + 1, py + 1, px + PANEL_W - 1, py + PANEL_H - 1, 0xFF1A2233);
         ctx.drawBorder(px, py, PANEL_W, PANEL_H, 0xFF3A5A88);
 
-        ctx.drawCenteredTextWithShadow(textRenderer, "§bTORQUEFIELD · 最终用户许可证 (EULA)", width / 2, py + 12, 0xFFFFFF);
+        ctx.drawCenteredTextWithShadow(textRenderer, "§bStarCore Comprehensive · 最终用户许可证 (EULA)", width / 2, py + 12, 0xFFFFFF);
         ctx.drawCenteredTextWithShadow(textRenderer, "§7" + BuildInfo.ALIAS + " — " + BuildInfo.TAGLINE + "  |  " + BuildInfo.display() + "  |  " + SctEula.REVISION,
                 width / 2, py + 28, 0x99AACC);
         ctx.fill(px + 20, py + 44, px + PANEL_W - 20, py + 45, 0xFF3A5A88);

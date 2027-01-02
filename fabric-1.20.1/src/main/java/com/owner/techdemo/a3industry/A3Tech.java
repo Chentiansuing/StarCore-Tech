@@ -10,7 +10,7 @@ import net.minecraft.world.PersistentState;
 import java.util.Arrays;
 
 /**
- * 1.3 Alpha 3 — TORQUEFIELD 独有科技树（世界级持久化）。
+ * 1.3 Alpha 3 — StarCore Comprehensive 独有科技树（世界级持久化）。
  *
  * 与旧版 1.2 「研究台」完全独立：本科技树是 1.3 四网工业化进程的专属分支，
  * 以「研究点 RP」+「企业币」双重门控，RP 只能由研究装置真实消耗市电生成，
@@ -275,7 +275,7 @@ public final class A3Tech extends PersistentState {
 
     public String[] list() {
         String[] out = new String[COUNT + 2];
-        out[0] = "§b=== TORQUEFIELD 独有科技树 §7| §f" + Units.fmt(rp) + " RP §7| 已解锁 §f" + unlockCount + "/" + COUNT;
+        out[0] = "§b=== StarCore Comprehensive 独有科技树 §7| §f" + Units.fmt(rp) + " RP §7| 已解锁 §f" + unlockCount + "/" + COUNT;
         for (int i = 0; i < COUNT; i++) {
             String mark = unlocked[i] ? "§a✔" : prereqsMet(i) ? "§e○" : "§c✖";
             String req = REQUIRES[i].length == 0 ? "无"

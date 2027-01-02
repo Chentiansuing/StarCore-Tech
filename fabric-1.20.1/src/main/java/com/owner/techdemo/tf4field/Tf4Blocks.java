@@ -25,7 +25,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * 2.0 原型 4 — TORQUEFIELD 30 个场物理与工业结构方块。
+ * 2.0 原型 4 — StarCore Comprehensive 30 个场物理与工业结构方块。
  * p30_signal 属性 0..3 表示档位/状态，输出红石。
  */
 public final class Tf4Blocks {

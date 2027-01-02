@@ -130,7 +130,7 @@ public final class Units {
     /** /units 命令打印的换算速查表 */
     public static String[] table() {
         return new String[] {
-                "§b=== TORQUEFIELD 统一工程计量单位 (SI / IEC) ===",
+                "§b=== StarCore Comprehensive 统一工程计量单位 (SI / IEC) ===",
                 "§7电力 §f1 kW = 1000 W = 220 V × 4.545 A §7| 1 kWh = 3.6 MJ",
                 "§7流体 §f1 L = 1000 mB §7| 1 MPa = 1000 kPa = 1,000,000 Pa",
                 "§7热工 §fT(K) = t(°C) + 273.15 §7| Q(kJ) = C(kJ/°C) × ΔT",

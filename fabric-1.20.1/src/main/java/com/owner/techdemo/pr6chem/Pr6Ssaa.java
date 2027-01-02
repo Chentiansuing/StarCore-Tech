@@ -26,7 +26,7 @@ public final class Pr6Ssaa {
                 .htmlBody(html == null || html.isBlank() ? "<h2>" + title + "</h2><pre>" + csv + "</pre>" : html)
                 .priority(priority)
                 .messageId(id)
-                .header("X-SCT-Module", "TF Prerelease 6")
+                .header("X-SCT-Module", "WCCE Prerelease 6")
                 .header("X-SCT-Version", BuildInfo.VERSION);
         if (recipient != null && !recipient.isBlank()) m.to(recipient.trim());
         if (csv != null && !csv.isBlank()) {
@@ -40,7 +40,7 @@ public final class Pr6Ssaa {
     public static SendRecord sendAlert(String device, String metric, String recipient) {
         String csv = "device,metric,timestamp\n\"" + safe(device) + "\",\"" + safe(metric)
                 + "\"," + System.currentTimeMillis() + "\n";
-        String html = "<h2>TORQUEFIELD 设备报警</h2><p>设备：" + safe(device)
+        String html = "<h2>StarCore Comprehensive 设备报警</h2><p>设备：" + safe(device)
                 + "</p><p>实时 SI 指标：" + safe(metric) + "</p>";
         return SmtpApi.enqueuePriority(
                 reportMail("[SCT 报警] " + device, "工业设备异常报警", csv, html, 2, recipient), 2);
@@ -66,7 +66,7 @@ public final class Pr6Ssaa {
             sb.append(t.id).append(',').append(t.dueEpochSec).append(",\"")
                     .append(t.text.replace("\"", "'")).append("\"\n");
         }
-        String html = "<h2>TORQUEFIELD 待办到期提醒</h2><p>共 " + due.size()
+        String html = "<h2>StarCore Comprehensive 待办到期提醒</h2><p>共 " + due.size()
                 + " 项任务到期或即将到期。</p><pre>" + safe(sb.toString()) + "</pre>";
         return SmtpApi.enqueuePriority(
                 reportMail("[SCT 待办] " + due.size() + " 项到期", "待办到期提醒",

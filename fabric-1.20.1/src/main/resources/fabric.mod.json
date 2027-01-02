@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "starcoretech",
   "version": "${version}",
-  "name": "TORQUEFIELD · 矩场工业",
-  "description": "TORQUEFIELD (矩场工业) — Real Steel, Real Fields · 真钢实场，工程无界 | 2.0-proto4 | 1240+ 方块 / 1539+ 配方 / 真实结构力学 / 重力与磁场 / labPBR 与 CPU 软件光追",
+  "name": "StarCore Comprehensive · 星核综合",
+  "description": "StarCore Comprehensive (星核综合) — We Create and Cover Everything · 我们创造并覆盖一切 | 2.0-proto4 | 1240+ 方块 / 1539+ 配方 / 真实结构力学 / 重力与磁场 / labPBR 与 CPU 软件光追",
   "authors": [
     "Owner"
   ],

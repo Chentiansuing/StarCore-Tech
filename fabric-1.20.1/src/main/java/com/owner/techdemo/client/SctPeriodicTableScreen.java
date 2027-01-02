@@ -26,7 +26,7 @@ public class SctPeriodicTableScreen extends Screen {
     private ChemElements.Element selected = ChemElements.byZ(17); // 默认选中氯
 
     public SctPeriodicTableScreen() {
-        super(Text.literal("TORQUEFIELD · 元素周期表"));
+        super(Text.literal("StarCore Comprehensive · 元素周期表"));
     }
 
     @Override

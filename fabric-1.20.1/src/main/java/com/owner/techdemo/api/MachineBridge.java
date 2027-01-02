@@ -15,7 +15,7 @@ import net.minecraft.world.World;
  */
 public final class MachineBridge {
 
-    /** True if the block at pos belongs to TORQUEFIELD (by registry namespace). */
+    /** True if the block at pos belongs to StarCore Comprehensive (by registry namespace). */
     public boolean isStarCoreBlock(World world, BlockPos pos) {
         if (world == null || pos == null) return false;
         Block b = world.getBlockState(pos).getBlock();

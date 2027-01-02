@@ -23,7 +23,7 @@ public class SctTodoScreen extends Screen {
     private String hint = "";
 
     public SctTodoScreen() {
-        super(Text.literal("TORQUEFIELD · 待办清单"));
+        super(Text.literal("StarCore Comprehensive · 待办清单"));
     }
 
     @Override

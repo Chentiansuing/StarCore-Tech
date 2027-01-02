@@ -1,13 +1,13 @@
 {
-  "alias": "TF",
-  "tagline": "Real Steel, Real Fields",
-  "tagline_cn": "真钢实场，工程无界",
+  "alias": "WCCE",
+  "tagline": "We Create and Cover Everything",
+  "tagline_cn": "我们创造并覆盖一切",
   "version": "2.0-proto4",
-  "phase": "2.0 原型 4 · 场物理与矩场工业",
+  "phase": "2.0 原型 4 · 场物理与星核综合",
   "minecraft": "1.20.1 Fabric",
   "java": ">=17",
   "prereq": "SMTP Server API Addon (SSAA) 1.1-beta2 · Jar-In-Jar 内嵌 · 缺失时崩溃拒绝启动",
-  "license": "Apache-2.0（源码）· TORQUEFIELD EULA 2（模组本体与内嵌资源）",
+  "license": "Apache-2.0（源码）· StarCore Comprehensive EULA 2（模组本体与内嵌资源）",
   "contact": "abcdefgabcdefg2026@yeah.net",
   "principles": [
     "硬工 + 加科幻 + 现实：零魔法、零奇幻、零玄学",
@@ -30,10 +30,10 @@
     "1.3 正式版：拉闸器与开关保护 / 大量交互 / 3D 图标重写 / 关于模组页",
     "2.0 原型 1~2：重载运输 / 可驾驶实体机车与货厢 / 轨道图寻路 / 多方块结构引擎",
     "2.0 原型 3：真实结构力学 / 22 承重构件 / 2D 桁架有限元 / labPBR 与 CPU 软件光追",
-    "2.0 原型 4：固定绳与螺丝 / 抗震结构 / 插口线缆 / 重力与磁场物理 / TORQUEFIELD 品牌"
+    "2.0 原型 4：固定绳与螺丝 / 抗震结构 / 插口线缆 / 重力与磁场物理 / StarCore Comprehensive 定名"
   ],
   "changelog": [
-    "2.0-proto4：TORQUEFIELD 矩场工业品牌启用；30 场物理方块 + 8 紧固件线缆物品；重力板 0.2g~2.0g、N52/电磁铁/超导磁体真实吸力、抗震隔震与固定绳预紧",
+    "2.0-proto4：StarCore Comprehensive 星核综合品牌启用；30 场物理方块 + 8 紧固件线缆物品；重力板 0.2g~2.0g、N52/电磁铁/超导磁体真实吸力、抗震隔震与固定绳预紧",
     "2.0-proto3：22 真实承重构件、9 工程材料、结构力学有限元、超载坍塌、labPBR 光追材质与 R 键 CPU 软件光追",
     "2.0-proto2：可驾驶实体机车与挂接货厢、轨道图寻路、多方块结构引擎",
     "1.3 正式版：36 拉闸器与交互开关、1437 个 3D 图标重写、关于模组页",

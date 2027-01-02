@@ -3,7 +3,7 @@ package com.owner.techdemo.tf4field;
 import java.util.Locale;
 
 /**
- * 2.0 原型 4 — TORQUEFIELD 场物理与工程结构核心（全 SI：kg, m, s, N, T, A, W, Pa）。
+ * 2.0 原型 4 — StarCore Comprehensive 场物理与工程结构核心（全 SI：kg, m, s, N, T, A, W, Pa）。
  * 重力场 / 磁场 / 固定绳与螺栓预紧 / 抗震隔震 / 线缆电气，全部真实工程公式。
  */
 public final class Tf4FieldMechanics {
@@ -162,7 +162,7 @@ public final class Tf4FieldMechanics {
         double preload = boltPreloadN(210.0, 0.20, 0.020);
         double iso = isolationPeriodS(80_000.0, 2.0e6);
         return new String[]{
-                "§b=== TORQUEFIELD · 场物理与工程结构 SI 核心 ===",
+                "§b=== StarCore Comprehensive · 场物理与工程结构 SI 核心 ===",
                 "§f[重力] 地球表面 g=" + String.format(Locale.ROOT, "%.5f m/s²", earthGravity())
                         + " | 0.2g 下 2m 落体 t=" + String.format(Locale.ROOT, "%.2f s", fallTimeS(2.0, 0.2 * G0))
                         + " | 单摆 1m T=" + String.format(Locale.ROOT, "%.2f s", pendulumPeriodS(1.0, G0)),

@@ -16,7 +16,7 @@ import java.util.Locale;
 
 import static net.minecraft.server.command.CommandManager.literal;
 
-/** 2.0 原型 4 — TORQUEFIELD 交互与 /starcoremain tf4 命令树。 */
+/** 2.0 原型 4 — StarCore Comprehensive 交互与 /starcoremain tf4 命令树。 */
 public final class Tf4Events {
 
     public static final String[] FLOW = {
@@ -41,8 +41,8 @@ public final class Tf4Events {
             LiteralArgumentBuilder<ServerCommandSource> root = literal("tf4")
                     .executes(ctx -> {
                         send(ctx.getSource(), new String[]{
-                                "§b=== TORQUEFIELD · 矩场工业 2.0 原型 4 ===",
-                                "§fReal Steel, Real Fields — 真钢实场，工程无界",
+                                "§b=== StarCore Comprehensive · 星核综合 2.0 原型 4 ===",
+                                "§fWe Create and Cover Everything — 我们创造并覆盖一切",
                                 "§7/starcoremain tf4 physics|gravity|magnet|seismic|rope|cable|recipes|status"
                         });
                         return 1;

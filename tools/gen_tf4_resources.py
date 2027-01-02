@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""2.0 原型 4 — TORQUEFIELD 资源：30 方块 + 8 物品 + 38 配方 + 8 语言 + 掉落表 + labPBR。"""
+"""2.0 原型 4 — StarCore Comprehensive 资源：30 方块 + 8 物品 + 38 配方 + 8 语言 + 掉落表 + labPBR。"""
 import json
 import pathlib
 import sys

@@ -72,7 +72,7 @@ public class ContactScreen extends Screen {
         // 1) 本地兜底日志：无论通道是否可用，反馈先落盘
         writeLocalLog(body);
 
-        String subject = "TORQUEFIELD 玩家反馈";
+        String subject = "StarCore Comprehensive 玩家反馈";
 
         // 2) 优先走前置模组的 SMTP API（真发邮件，异步，不阻塞游戏）
         if (SmtpBridge.isAvailable() && SmtpBridge.send(AUTHOR_EMAIL, subject, body)) {

@@ -8,7 +8,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
 /**
- * Registration helpers for addons building on TORQUEFIELD.
+ * Registration helpers for addons building on StarCore Comprehensive.
  * IDs are always namespaced to the caller's mod — never to starcoretech.
  *
  * @since 1.2.0-dev1 (build 221a)

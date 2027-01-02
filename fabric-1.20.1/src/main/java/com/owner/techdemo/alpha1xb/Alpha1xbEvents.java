@@ -129,7 +129,7 @@ public final class Alpha1xbEvents {
                     .append(Text.literal("（高级 → 跳转项目地址）后重启生效。")), false);
             return;
         }
-        player.sendMessage(Text.literal("§b[TORQUEFIELD] §f点击下面的链接，一键跳转到 GitHub 仓库："), false);
+        player.sendMessage(Text.literal("§b[StarCore Comprehensive] §f点击下面的链接，一键跳转到 GitHub 仓库："), false);
         player.sendMessage(Text.literal("§n" + REPO_URL)
                 .styled(s -> s.withClickEvent(new ClickEvent(ClickEvent.Action.OPEN_URL, REPO_URL))), false);
     }

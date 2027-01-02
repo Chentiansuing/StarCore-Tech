@@ -1,12 +1,12 @@
-# TORQUEFIELD · TF — 发布说明
+# StarCore Comprehensive · WCCE — 发布说明
 
-> **TF** — *Real Steel, Real Fields*（正式宣传语 / 项目别名）
+> **WCCE** — *We Create and Cover Everything*（正式宣传语 / 项目别名）
 > 科技 / 自动化大型 Minecraft Fabric 模组
 > 分支：`Future-Platform` · **仅支持 Minecraft 1.20.1**
 
 ## 版本线状态
 
-- 🧪 **v2.0-proto4**（2027-01-02）：**TORQUEFIELD · 矩场工业品牌启用**（TF · Real Steel, Real Fields）；30 场物理方块 + 8 物品 + 38 配方：固定绳/螺丝/抗震结构/插口线缆/重力与磁场物理；`/starcoremain tf4`；1240 方块/1539 配方；jar **20.34 MB**；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
+- 🧪 **v2.0-proto4**（2027-01-02）：**StarCore Comprehensive · 星核综合品牌启用**（WCCE · We Create and Cover Everything）；30 场物理方块 + 8 物品 + 38 配方：固定绳/螺丝/抗震结构/插口线缆/重力与磁场物理；`/starcoremain tf4`；1240 方块/1539 配方；jar **20.34 MB**；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
 
 - 🧪 **v2.0-proto3**（2027-01-02）：2.0 原型 3——**真实物理结构与软件光追**：22 承重构件 + 9 工程材料 + 结构力学有限元 + 超载坍塌；112 套 labPBR 光追贴图与 R 键纯 CPU 软件路径追踪预览；`/starcoremain p30`；1202 方块/1501 配方；jar **18.12 MB**；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
 
@@ -26,7 +26,7 @@
 
 - 🧪 **v1.3-prerelease2**（2027-01-01）：Prerelease 2——**矿山采选与重工业产线（纯科技）**：36 方块（矿山采选 12 / 冶金轧制 12 / 厂房物流 12）+ 19 物料 + 55 配方，完整闭环「原矿→破碎筛洗→高炉→转炉→连铸→加热粗精轧→淬火回火→Beta 4 精密传动件→铁路装车楼企业币出货」；`Pr2Mechanics` 全 SI 工程物理（Teale 比能、邦德功耗、带式输送、热风显热、Chvorinov、轧制力、Abrams 混凝土、起重机力矩）；四网全接，`A3Tech` 32→36；`/starcoremain pr2`。全模组 3286 张纹理升级 32×32 高清工业细节，8 语言完整本地化。930 方块/1156 配方；jar **7.56 MB**；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
 
-- 🧪 **v1.3-prerelease1**（2027-01-01）：Prerelease 1——**自有 EULA / 游戏内教程 / 彻底移除 Ponder**：进入主菜单前强制展示 TORQUEFIELD 自有最终用户许可证（`EULA.md`，可滚动阅读、Esc 不可绕过、不同意即退出，同意状态与修订号存入 `config/starcoretech_eula.properties`）；4 页低门槛游戏内教程（首次进世界自动弹出，`H` 键 / `/starcoremain tutorial` / `O` 键配置菜单随时重开）；彻底删除 Ponder 系统（源码包、536 KB 场景 JSON、思索方块/配方/纹理/键位/命令/成就），以游戏内教程替代。894 方块/1101 配方；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
+- 🧪 **v1.3-prerelease1**（2027-01-01）：Prerelease 1——**自有 EULA / 游戏内教程 / 彻底移除 Ponder**：进入主菜单前强制展示 StarCore Comprehensive 自有最终用户许可证（`EULA.md`，可滚动阅读、Esc 不可绕过、不同意即退出，同意状态与修订号存入 `config/starcoretech_eula.properties`）；4 页低门槛游戏内教程（首次进世界自动弹出，`H` 键 / `/starcoremain tutorial` / `O` 键配置菜单随时重开）；彻底删除 Ponder 系统（源码包、536 KB 场景 JSON、思索方块/配方/纹理/键位/命令/成就），以游戏内教程替代。894 方块/1101 配方；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
 
 - 🔶 **v1.3-beta4**（2027-01-01）：Beta 4——**机械传动与热工动力（纯科技）**：`PowerUnits` 动力/热力 SI 单位体系 + `TransmissionMechanics` 全 SI 传动与热功物理；12 传动方块 + 10 机壳装饰方块（含传动机壳、齿轮机壳）+ 8 部件 + 30 配方；四网全接，`A3Tech` 28→32；全模组 985 方块 2977 面与 85 物品图标宣传片级重制；`/starcoremain beta4`。895 方块/1102 配方；**Jar-in-Jar 内嵌 SSAA 1.1-beta2**。
 
@@ -75,9 +75,9 @@
 
 - 🔶 **v1.3-beta3**（2027-01-01）：Beta 3——**纹理模型与 Ponder 体验打磨**：963 方块升级多面细节纹理（新增 1926 张，jar 4.35 MiB）、25 个 32×32 纹理统一 16×16、11 个纯色占位重画；Ponder 长按 0.4s 跟手、25% 台阶刷新、键位冲突明确提示、中文按字符换行、478 个场景按同系列真实方块重排（0 无效 ID）、163 条模板套话改操作提示；纹理/模型引用 0 缺失。
 
-## v2.0-proto4 — 场物理与 TORQUEFIELD 矩场工业（纯科技）
+## v2.0-proto4 — 场物理与 StarCore Comprehensive 星核综合（纯科技）
 
-- **品牌重塑**：正式更名 **TORQUEFIELD · 矩场工业（TF）**，新标语 **Real Steel, Real Fields — 真钢实场，工程无界**；定位「硬工 + 加科幻 + 现实」，内部命名空间 `starcoretech` 与 `/starcoremain` 保留以兼容既有存档。
+- **名称启用**：正式定名 **StarCore Comprehensive · 星核综合（WCCE）**，标语 **We Create and Cover Everything — 我们创造并覆盖一切**；定位「硬工 + 加科幻 + 现实」，内部命名空间 `starcoretech` 与 `/starcoremain` 保留以兼容既有存档。
 - **固定绳与螺丝**：固定绳锚点/张紧器/固定拉索（30°~75°，`T=m·g/(2sinθ)`、锚栓抗拔 `πh(D+h)τ`），M8/M12/M16 螺栓、螺母、垫圈、化学锚栓、高强螺栓库与扭矩扳手台（`F=T/(K·d)`）。
 - **抗震结构**：铅芯橡胶隔震支座、调谐质量阻尼器、X 形抗震支撑、剪力键、柔性接头、地震动传感器（PGA 红石）；`T=2π√(m/k)`、`f_d=f_s/(1+μ)`、`F_Ek=αG`、层间位移角 1/250。
 - **插口与线缆**：两孔插座 / 三相 400V 工业插座 / 配线架 / 接线盒 / 电缆桥架 / 穿线管 / 电力电缆 / 单模光纤 + 铜芯与光纤物品；三相压降、最小铜芯截面、光纤衰减全 SI。
@@ -160,7 +160,7 @@
 ## v1.3-prerelease1 — 自有 EULA / 游戏内教程 / 移除 Ponder
 
 - **进入游戏前必须同意本模组 EULA**：主菜单初始化前由 `TitleScreenMixin` 拦截，展示 `SctEulaScreen` 滚动阅读 `assets/starcoretech/eula.txt`（与仓库根目录 `EULA.md` 一致）；条款涵盖适用范围、Apache-2.0 许可、使用条件、SSAA 内嵌前置、数据隐私与免责声明。Esc 不能绕过，点「不同意并退出游戏」直接退出；点「我已阅读并同意」写入 `config/starcoretech_eula.properties`（含 `eula.revision`，修订号变更时自动重新确认）。与 Minecraft 原版 `eula.txt` 完全独立。
-- **游戏内教程**：`SctTutorialScreen` 4 页中文图文（TF 纯科技 / 三步上手 / 四网与 SI 单位 / 命令与帮助），首次进入世界自动弹出一次，之后 `H` 键、`/starcoremain tutorial` 或 `O` 键配置菜单均可随时重开；服务端通过 `starcoretech:tutorial` 网络包触发。
+- **游戏内教程**：`SctTutorialScreen` 4 页中文图文（WCCE 纯科技 / 三步上手 / 四网与 SI 单位 / 命令与帮助），首次进入世界自动弹出一次，之后 `H` 键、`/starcoremain tutorial` 或 `O` 键配置菜单均可随时重开；服务端通过 `starcoretech:tutorial` 网络包触发。
 - **彻底移除 Ponder**：删除 `com.owner.techdemo.ponder` 全部 7 个类、`data/starcoretech/ponder/scenes.json`（536 KB）、`ponder` 方块/配方/纹理/模型/语言项、旧 U 键绑定、`/starcore ponder` 命令与「思索者」成就；客户端入口改为 `com.owner.techdemo.client.SctClient`，仅保留 GUI、粒子引擎、O 键配置与 H 键教程。
 - 全模组 894 方块/物品 + 1101 配方；Jar-in-Jar 内嵌 SSAA 1.1-beta1，单 jar 开箱即用。
 
@@ -548,7 +548,7 @@
 旧的"文字成书"替换为**真正的 3D 场景演示 Screen**：等距舞台摆放真实物品方块，分 3 步演示，A/D 翻步骤、拖动旋转视角。共 **478 场景 / 1434 步骤**，数据驱动（`scenes.json`），手持模组物品**或准星指向模组方块**均可触发。
 
 ### ④ 独立创造标签页
-新增 `TORQUEFIELD` 专属创造模式标签页，全部模组物品集中收录，不再挤在红石组。
+新增 `StarCore Comprehensive` 专属创造模式标签页，全部模组物品集中收录，不再挤在红石组。
 
 ### ⑤ 纹理精细化
 纯物品图标从 16×16 方块贴图升级为 32×32 可辨识形状纹理。

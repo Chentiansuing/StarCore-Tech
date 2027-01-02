@@ -11,14 +11,14 @@ package com.owner.techdemo;
 public final class BuildInfo {
 
     /** 正式项目别名与宣传语 */
-    public static final String ALIAS = "TF";
-    public static final String TAGLINE = "Real Steel, Real Fields";
+    public static final String ALIAS = "WCCE";
+    public static final String TAGLINE = "We Create and Cover Everything";
 
     /** 完整版本字符串（与 fabric.mod.json 的 version 一致） */
     public static final String VERSION = "2.0-proto4";
 
     /** 阶段中文名：Demo / Alpha / Beta / Beta 1.1 / RC / 正式 / 预发布 / 原型 / 预Alpha */
-    public static final String PHASE = "2.0 原型 4 · 场物理与矩场工业";
+    public static final String PHASE = "2.0 原型 4 · 场物理与星核综合";
 
     /** 目标 Minecraft 版本 */
     public static final String MC_VERSION = "1.20.1";

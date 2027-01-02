@@ -10,7 +10,7 @@ import net.minecraft.text.Text;
 
 /**
  * Alpha2 build171a — 独立创造标签页。
- * 171a 之前所有模组物品挤在红石组里，现在单独开 "TORQUEFIELD" 标签页，
+ * 171a 之前所有模组物品挤在红石组里，现在单独开 "StarCore Comprehensive" 标签页，
  * 收录全部模组物品（不再塞进红石组）。
  */
 public final class StarCoreItemGroup {
@@ -19,7 +19,7 @@ public final class StarCoreItemGroup {
             Registries.ITEM_GROUP,
             TechDemo.id("starcoretech"),
             FabricItemGroup.builder()
-                    .displayName(Text.literal("§bTORQUEFIELD"))
+                    .displayName(Text.literal("§bStarCore Comprehensive"))
                     .icon(() -> new ItemStack(TechDemo.TECH_CORE))
                     .entries((ctx, entries) -> {
                         // 全部模组物品/方块，一处集中

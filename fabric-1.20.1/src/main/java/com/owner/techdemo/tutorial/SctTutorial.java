@@ -22,7 +22,7 @@ public final class SctTutorial {
         StarCoreMainCommands.add(literal("tutorial").executes(ctx -> {
             ServerPlayerEntity player = ctx.getSource().getPlayerOrThrow();
             ServerPlayNetworking.send(player, PACKET, new PacketByteBuf(Unpooled.buffer()));
-            player.sendMessage(Text.literal("§b[教程] 已打开 TORQUEFIELD 游戏内教程（按 H 可随时重开）"), false);
+            player.sendMessage(Text.literal("§b[教程] 已打开 StarCore Comprehensive 游戏内教程（按 H 可随时重开）"), false);
             return 1;
         }));
     }

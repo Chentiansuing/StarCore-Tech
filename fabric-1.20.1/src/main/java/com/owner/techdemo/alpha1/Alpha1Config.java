@@ -47,7 +47,7 @@ public final class Alpha1Config {
             p.setProperty("language", defaultLanguage);
             p.setProperty("advanced.jump.project.url", String.valueOf(advancedJumpProjectUrl));
             try (Writer w = Files.newBufferedWriter(CONFIG_PATH, StandardCharsets.UTF_8)) {
-                p.store(w, "TORQUEFIELD config");
+                p.store(w, "StarCore Comprehensive config");
             }
         } catch (Exception e) {
             System.err.println("[StarCore] Config save failed: " + e.getMessage());

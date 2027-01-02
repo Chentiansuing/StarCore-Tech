@@ -15,7 +15,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
 /**
- * TORQUEFIELD - 科技 / 自动化模组入口 (Fabric 1.20.1)
+ * StarCore Comprehensive - 科技 / 自动化模组入口 (Fabric 1.20.1)
  */
 public class TechDemo implements ModInitializer {
 
@@ -377,7 +377,7 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.p30struct.P30Items.register();
         com.owner.techdemo.p30struct.P30Events.register();
 
-        // 2.0 原型 4: TORQUEFIELD 场物理（重力/磁力/抗震/紧固/线缆）
+        // 2.0 原型 4: StarCore Comprehensive 场物理（重力/磁力/抗震/紧固/线缆）
         com.owner.techdemo.tf4field.Tf4Blocks.register();
         com.owner.techdemo.tf4field.Tf4BlockEntities.register();
         com.owner.techdemo.tf4field.Tf4Items.register();
@@ -420,7 +420,7 @@ public class TechDemo implements ModInitializer {
         // 1.3 Alpha 4.1: 唯一命令总入口 /starcoremain（必须在所有模块命令注册之后安装）
         com.owner.techdemo.command.StarCoreMainCommands.install();
 
-        System.out.println("[TORQUEFIELD] Core online. (Fabric " + BuildInfo.MC_VERSION + ", " + BuildInfo.display() + " / " + BuildInfo.BRANCH + ")");
+        System.out.println("[StarCore Comprehensive] Core online. (Fabric " + BuildInfo.MC_VERSION + ", " + BuildInfo.display() + " / " + BuildInfo.BRANCH + ")");
     }
 
     public static Identifier id(String path) {
