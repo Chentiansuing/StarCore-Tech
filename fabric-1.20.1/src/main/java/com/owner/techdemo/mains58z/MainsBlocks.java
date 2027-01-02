@@ -92,7 +92,8 @@ public final class MainsBlocks {
                 || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Mains(b)
                 || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Mains(b)
                 || com.owner.techdemo.relswitch.RelBlocks.isRelMains(b)
-                || com.owner.techdemo.p20proto.P20Blocks.isP20Mains(b); // 2.0 原型 1 机车/信号
+                || com.owner.techdemo.p20proto.P20Blocks.isP20Mains(b)
+                || com.owner.techdemo.p20b.P20bBlocks.isP20bMains(b); // 2.0 原型 2 多方块核心/调度
     }
 
     /** 交流发电机 */

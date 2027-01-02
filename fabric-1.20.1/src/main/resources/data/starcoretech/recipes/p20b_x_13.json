@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    " W ",
+    " W "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "W": {
+      "item": "minecraft:stone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p20_milestone",
+    "count": 4
+  }
+}

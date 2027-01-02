@@ -91,7 +91,8 @@ public final class Fluid220bBlocks {
                 || com.owner.techdemo.pr5utility.Pr5Blocks.isPr5Fluid(b)
                 || com.owner.techdemo.pr6chem.Pr6Blocks.isPr6Fluid(b)
                 || com.owner.techdemo.relswitch.RelBlocks.isRelFluid(b)
-                || com.owner.techdemo.p20proto.P20Blocks.isP20Fluid(b); // 2.0 原型 1 燃油/冷却
+                || com.owner.techdemo.p20proto.P20Blocks.isP20Fluid(b)
+                || com.owner.techdemo.p20b.P20bBlocks.isP20bFluid(b); // 2.0 原型 2 整备/装车
     }
 
     public static final class TankBlock extends MachineBlock<TankBlockEntity> {

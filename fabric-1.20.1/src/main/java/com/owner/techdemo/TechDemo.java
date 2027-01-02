@@ -364,6 +364,13 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.p20proto.P20Items.register();
         com.owner.techdemo.p20proto.P20Events.register();
 
+        // 2.0 原型 2: 实体化重载铁路 / 轨道图寻路 / 多方块结构引擎
+        com.owner.techdemo.p20b.P20bBlocks.register();
+        com.owner.techdemo.p20b.P20bBlockEntities.register();
+        com.owner.techdemo.p20b.P20bItems.register();
+        com.owner.techdemo.p20b.P20bEntities.register();
+        com.owner.techdemo.p20b.P20bEvents.register();
+
         // 1.3 Prerelease 1: 游戏内教程（替代已移除的 Ponder）
         com.owner.techdemo.tutorial.SctTutorial.register();
 

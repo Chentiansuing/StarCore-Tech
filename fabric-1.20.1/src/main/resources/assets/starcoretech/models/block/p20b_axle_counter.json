@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20b_axle_counter_bottom",
+    "up": "starcoretech:block/p20b_axle_counter_top",
+    "north": "starcoretech:block/p20b_axle_counter_side",
+    "south": "starcoretech:block/p20b_axle_counter",
+    "west": "starcoretech:block/p20b_axle_counter_side",
+    "east": "starcoretech:block/p20b_axle_counter_side"
+  }
+}

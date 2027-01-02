@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "SKS",
+    "R R"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "K": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p20b_axle_counter",
+    "count": 2
+  }
+}

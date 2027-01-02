@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20b_layer_core_bottom",
+    "up": "starcoretech:block/p20b_layer_core_top",
+    "north": "starcoretech:block/p20b_layer_core_side",
+    "south": "starcoretech:block/p20b_layer_core",
+    "west": "starcoretech:block/p20b_layer_core_side",
+    "east": "starcoretech:block/p20b_layer_core_side"
+  }
+}

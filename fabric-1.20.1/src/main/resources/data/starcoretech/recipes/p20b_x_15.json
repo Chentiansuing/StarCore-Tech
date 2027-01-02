@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "KAK",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "K": {
+      "item": "starcoretech:p58z_coil"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p20b_block_signal",
+    "count": 2
+  }
+}

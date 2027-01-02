@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PAP",
+    "AHA",
+    "PAP"
+  ],
+  "key": {
+    "P": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "H": {
+      "item": "starcoretech:pr5i_catalyst"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p20b_tower_core",
+    "count": 1
+  }
+}

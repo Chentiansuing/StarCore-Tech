@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p20b_rail_terminal_bottom",
+    "up": "starcoretech:block/p20b_rail_terminal_top",
+    "north": "starcoretech:block/p20b_rail_terminal_side",
+    "south": "starcoretech:block/p20b_rail_terminal",
+    "west": "starcoretech:block/p20b_rail_terminal_side",
+    "east": "starcoretech:block/p20b_rail_terminal_side"
+  }
+}

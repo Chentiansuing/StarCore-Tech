@@ -18,7 +18,8 @@
       "com.owner.techdemo.client.SctClient",
       "com.owner.techdemo.a3industry.client.A3Client",
       "com.owner.techdemo.a4space.client.A4Client",
-      "com.owner.techdemo.a5deepspace.client.A5Client"
+      "com.owner.techdemo.a5deepspace.client.A5Client",
+      "com.owner.techdemo.p20b.client.P20bClient"
     ]
   },
   "mixins": [
