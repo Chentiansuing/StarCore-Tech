@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SSS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    }
+  },
+  "result": {
+    "item": "starcoretech:tf4i_bolt_m12",
+    "count": 8
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIS",
+    "IMI",
+    "SIS"
+  ],
+  "key": {
+    "S": {
+      "item": "starcoretech:t301a_steel_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "M": {
+      "item": "starcoretech:m113a_motor"
+    }
+  },
+  "result": {
+    "item": "starcoretech:tf4_conduit",
+    "count": 1
+  }
+}

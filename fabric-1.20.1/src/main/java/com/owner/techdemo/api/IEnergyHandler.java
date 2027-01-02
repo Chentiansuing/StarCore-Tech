@@ -3,7 +3,7 @@ package com.owner.techdemo.api;
 import net.minecraft.nbt.NbtCompound;
 
 /**
- * Implement this on a BlockEntity to expose an energy buffer to StarCore Tech
+ * Implement this on a BlockEntity to expose an energy buffer to TORQUEFIELD
  * and to other mods via {@link StarCoreApi#energy()}.
  *
  * Minimal, vanilla-only interface — addons can implement it without depending

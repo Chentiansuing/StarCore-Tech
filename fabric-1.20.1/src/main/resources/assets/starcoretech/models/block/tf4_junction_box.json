@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_junction_box_bottom",
+    "up": "starcoretech:block/tf4_junction_box_top",
+    "north": "starcoretech:block/tf4_junction_box_side",
+    "south": "starcoretech:block/tf4_junction_box",
+    "west": "starcoretech:block/tf4_junction_box_side",
+    "east": "starcoretech:block/tf4_junction_box_side"
+  }
+}

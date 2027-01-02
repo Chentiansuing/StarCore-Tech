@@ -27,7 +27,7 @@ public final class UnifiedCommands {
         return literal("help")
                 .executes(c -> {
                     ServerCommandSource src = c.getSource();
-                    src.sendMessage(Text.literal("§b=== StarCore Tech 命令帮助 ==="));
+                    src.sendMessage(Text.literal("§b=== TORQUEFIELD 命令帮助 ==="));
                     src.sendMessage(Text.literal("§7共 " + CommandRegistry.count() + " 条命令 / "
                             + CommandRegistry.categoryCount() + " 个类别"));
                     for (Map.Entry<String, List<CommandRegistry.Entry>> g : CommandRegistry.byCategory().entrySet()) {
@@ -98,7 +98,7 @@ public final class UnifiedCommands {
     /** /starcoremain version */
     public static LiteralArgumentBuilder<ServerCommandSource> versionNode() {
         return literal("version").executes(c -> {
-            c.getSource().sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.VERSION
+            c.getSource().sendMessage(Text.literal("§b[TORQUEFIELD] §f" + com.owner.techdemo.BuildInfo.VERSION
                     + " §7| " + com.owner.techdemo.BuildInfo.PHASE + " | Minecraft " + com.owner.techdemo.BuildInfo.MC_VERSION + " Fabric"));
             return 1;
         });

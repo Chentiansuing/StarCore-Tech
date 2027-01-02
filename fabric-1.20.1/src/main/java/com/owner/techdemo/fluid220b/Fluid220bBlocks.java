@@ -93,7 +93,8 @@ public final class Fluid220bBlocks {
                 || com.owner.techdemo.relswitch.RelBlocks.isRelFluid(b)
                 || com.owner.techdemo.p20proto.P20Blocks.isP20Fluid(b)
                 || com.owner.techdemo.p20b.P20bBlocks.isP20bFluid(b)
-                || com.owner.techdemo.p30struct.P30Blocks.isP30Fluid(b); // 2.0 原型 3 阻尼器冷却
+                || com.owner.techdemo.p30struct.P30Blocks.isP30Fluid(b)
+                || com.owner.techdemo.tf4field.Tf4Blocks.isTf4Fluid(b); // 2.0 原型 4 隔震/超导冷却
     }
 
     public static final class TankBlock extends MachineBlock<TankBlockEntity> {

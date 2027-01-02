@@ -94,7 +94,8 @@ public final class MainsBlocks {
                 || com.owner.techdemo.relswitch.RelBlocks.isRelMains(b)
                 || com.owner.techdemo.p20proto.P20Blocks.isP20Mains(b)
                 || com.owner.techdemo.p20b.P20bBlocks.isP20bMains(b)
-                || com.owner.techdemo.p30struct.P30Blocks.isP30Mains(b); // 2.0 原型 3 应变片/监测仪
+                || com.owner.techdemo.p30struct.P30Blocks.isP30Mains(b)
+                || com.owner.techdemo.tf4field.Tf4Blocks.isTf4Mains(b); // 2.0 原型 4 插口/线缆/场设备
     }
 
     /** 交流发电机 */

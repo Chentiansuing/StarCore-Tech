@@ -33,7 +33,7 @@ public class SctAboutScreen extends Screen {
     private int viewportH;
 
     public SctAboutScreen() {
-        super(Text.literal("StarCore Tech · 关于模组"));
+        super(Text.literal("TORQUEFIELD · 关于模组"));
     }
 
     @Override
@@ -102,8 +102,8 @@ public class SctAboutScreen extends Screen {
             return JsonParser.parseReader(r).getAsJsonObject();
         } catch (Exception e) {
             JsonObject fallback = new JsonObject();
-            fallback.addProperty("alias", "WCCE");
-            fallback.addProperty("tagline", "We Create and Cover Everything");
+            fallback.addProperty("alias", "TF");
+            fallback.addProperty("tagline", "Real Steel, Real Fields");
             fallback.addProperty("phase", "正式版");
             fallback.addProperty("minecraft", "1.20.1 Fabric");
             fallback.addProperty("prereq", "内嵌 SSAA 1.1-beta2");
@@ -134,7 +134,7 @@ public class SctAboutScreen extends Screen {
         context.fill(px, py, px + PANEL_W, py + 2, 0xFF4EC9A0);
         context.fill(px, py + PANEL_H - 2, px + PANEL_W, py + PANEL_H, 0xFF4EC9A0);
         context.drawCenteredTextWithShadow(textRenderer,
-                "§bStarCore Tech · 关于模组 §f| WCCE", width / 2, py + 12, 0xFFFFFF);
+                "§bTORQUEFIELD · 关于模组 §f| TF", width / 2, py + 12, 0xFFFFFF);
         context.drawCenteredTextWithShadow(textRenderer,
                 "§7" + BuildInfo.display() + " · 1134 方块/物品 · 1413 配方 · 8 语言 · 1437 个 3D 图标",
                 width / 2, py + 28, 0x9AA8B8);

@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_seismic_base_bottom",
+    "up": "starcoretech:block/tf4_seismic_base_top",
+    "north": "starcoretech:block/tf4_seismic_base_side",
+    "south": "starcoretech:block/tf4_seismic_base",
+    "west": "starcoretech:block/tf4_seismic_base_side",
+    "east": "starcoretech:block/tf4_seismic_base_side"
+  }
+}

@@ -9,10 +9,10 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
 /**
- * StarCore Tech — public developer API (Dev 1.0, build 221a).
+ * TORQUEFIELD — public developer API (Dev 1.0, build 221a).
  *
  * This is the stable entry point for OTHER mods that want to integrate with
- * StarCore Tech. Everything here is intentionally small, dependency-free and
+ * TORQUEFIELD. Everything here is intentionally small, dependency-free and
  * uses only vanilla Minecraft types, so addons never need to touch internals.
  *
  * Usage from another mod:
@@ -44,7 +44,7 @@ public final class StarCoreApi {
     /** Build a StarCore namespaced id. */
     public static Identifier id(String path) { return new Identifier(MOD_ID, path); }
 
-    /** True if the stack/world object belongs to StarCore Tech by id namespace. */
+    /** True if the stack/world object belongs to TORQUEFIELD by id namespace. */
     public static boolean isStarCore(Identifier id) {
         return id != null && MOD_ID.equals(id.getNamespace());
     }

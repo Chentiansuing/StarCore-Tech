@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_gravimeter_bottom",
+    "up": "starcoretech:block/tf4_gravimeter_top",
+    "north": "starcoretech:block/tf4_gravimeter_side",
+    "south": "starcoretech:block/tf4_gravimeter",
+    "west": "starcoretech:block/tf4_gravimeter_side",
+    "east": "starcoretech:block/tf4_gravimeter_side"
+  }
+}

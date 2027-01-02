@@ -95,7 +95,8 @@ public final class Thermal301aBlocks {
                 || com.owner.techdemo.relswitch.RelBlocks.isRelThermal(b)
                 || com.owner.techdemo.p20proto.P20Blocks.isP20Thermal(b)
                 || com.owner.techdemo.p20b.P20bBlocks.isP20bThermal(b)
-                || com.owner.techdemo.p30struct.P30Blocks.isP30Thermal(b); // 2.0 原型 3 阻尼/伸缩缝
+                || com.owner.techdemo.p30struct.P30Blocks.isP30Thermal(b)
+                || com.owner.techdemo.tf4field.Tf4Blocks.isTf4Thermal(b); // 2.0 原型 4 电磁/线圈排热
     }
 
     public static final class HeatValveBlock extends MachineBlock<HeatValveBlockEntity> {

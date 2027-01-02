@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_magnetic_separator_bottom",
+    "up": "starcoretech:block/tf4_magnetic_separator_top",
+    "north": "starcoretech:block/tf4_magnetic_separator_side",
+    "south": "starcoretech:block/tf4_magnetic_separator",
+    "west": "starcoretech:block/tf4_magnetic_separator_side",
+    "east": "starcoretech:block/tf4_magnetic_separator_side"
+  }
+}

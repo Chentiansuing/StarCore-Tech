@@ -20,7 +20,7 @@ public final class PA1Events {
     public static void register() {
         // 1) 物品更新通知：玩家进服时广播一条通知
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
-            handler.player.sendMessage(Text.literal("§b[StarCore Tech] §fPre-Alpha 1 已加载 — 19 个新方块/物品 + 更新通知系统在线！"), false);
+            handler.player.sendMessage(Text.literal("§b[TORQUEFIELD] §fPre-Alpha 1 已加载 — 19 个新方块/物品 + 更新通知系统在线！"), false);
             handler.player.sendMessage(Text.literal("§7提示：试试便携传送器、爆炸发生器、物品查看器等新内容。"), false);
         });
 

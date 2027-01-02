@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CAC",
+    "AKA",
+    "CAC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "A": {
+      "item": "starcoretech:t301a_alloy_plate"
+    },
+    "K": {
+      "item": "starcoretech:p58z_coil"
+    }
+  },
+  "result": {
+    "item": "starcoretech:tf4_magnet_electro",
+    "count": 1
+  }
+}

@@ -1,9 +1,9 @@
-StarCore Tech（星核科技）最终用户许可证（EULA 2）
+TORQUEFIELD（矩场工业）最终用户许可证（EULA 2）
 版本：1.3-prerelease6 · 修订 eula2
-正式别名 / 宣传语：WCCE — We Create and Cover Everything
+正式别名 / 宣传语：TF — Real Steel, Real Fields
 
 1. 适用范围
-本许可证适用于 StarCore Tech 模组本体（含内置纹理、模型、配方、文档、游戏内教程、元素周期表、待办清单与随包内嵌的 SMTP Server API Addon / SSAA 1.1-beta2）。本许可证与 Mojang Studios 的《Minecraft 最终用户许可协议》相互独立；使用本模组仍须遵守 Minecraft 原版 EULA 及所在服务器规则。
+本许可证适用于 TORQUEFIELD 模组本体（含内置纹理、模型、配方、文档、游戏内教程、元素周期表、待办清单与随包内嵌的 SMTP Server API Addon / SSAA 1.1-beta2）。本许可证与 Mojang Studios 的《Minecraft 最终用户许可协议》相互独立；使用本模组仍须遵守 Minecraft 原版 EULA 及所在服务器规则。
 
 2. 使用许可
 在同意本许可证的前提下，作者授予你非独占、不可转让的权利，在 Minecraft 1.20.1 Fabric 环境中安装并运行本模组，可用于个人游玩、服务器运营、整合包集成与二次开发。模组源代码依 Apache-2.0 许可开放；美术、文案与内嵌资源随本模组分发，但不得单独售卖、不得冒充官方版本，也不得删除或篡改版权与许可声明。

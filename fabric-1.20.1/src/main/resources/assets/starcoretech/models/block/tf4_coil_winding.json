@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_coil_winding_bottom",
+    "up": "starcoretech:block/tf4_coil_winding_top",
+    "north": "starcoretech:block/tf4_coil_winding_side",
+    "south": "starcoretech:block/tf4_coil_winding",
+    "west": "starcoretech:block/tf4_coil_winding_side",
+    "east": "starcoretech:block/tf4_coil_winding_side"
+  }
+}

@@ -20,7 +20,7 @@ public class ConfigScreen extends Screen {
     private static final int PANEL_H = 250;
 
     public ConfigScreen() {
-        super(Text.literal("StarCore Tech §7配置"));
+        super(Text.literal("TORQUEFIELD §7配置"));
     }
 
     @Override
@@ -104,7 +104,7 @@ public class ConfigScreen extends Screen {
         ctx.fill(px + 1, py + 1, px + PANEL_W - 1, py + PANEL_H - 1, 0xFF1A2233);
         ctx.drawBorder(px, py, PANEL_W, PANEL_H, 0xFF3A5A88);
 
-        ctx.drawCenteredTextWithShadow(textRenderer, "§b=== StarCore Tech 配置 ===", width / 2, py + 12, 0xFFFFFF);
+        ctx.drawCenteredTextWithShadow(textRenderer, "§b=== TORQUEFIELD 配置 ===", width / 2, py + 12, 0xFFFFFF);
         ctx.drawTextWithShadow(textRenderer, "§8" + BuildInfo.display(), px + 12, py + 24, 0x888888);
 
         // 重绘各按钮的动态标签（放在超类渲染之前，按钮文字随后覆盖）

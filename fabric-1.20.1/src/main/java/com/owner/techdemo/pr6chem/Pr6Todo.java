@@ -47,7 +47,7 @@ public final class Pr6Todo {
                 }
             }
         } catch (Exception e) {
-            System.err.println("[StarCore Tech] 待办读取失败: " + e.getMessage());
+            System.err.println("[TORQUEFIELD] 待办读取失败: " + e.getMessage());
         }
         return out;
     }
@@ -59,7 +59,7 @@ public final class Pr6Todo {
                 for (Task t : tasks) w.write(t.line() + "\n");
             }
         } catch (Exception e) {
-            System.err.println("[StarCore Tech] 待办保存失败: " + e.getMessage());
+            System.err.println("[TORQUEFIELD] 待办保存失败: " + e.getMessage());
         }
     }
 

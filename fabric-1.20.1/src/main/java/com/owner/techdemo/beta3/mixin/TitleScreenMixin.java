@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * 1.3-prerelease1 — 进入主菜单前强制展示 StarCore Tech 自有 EULA。
+ * 1.3-prerelease1 — 进入主菜单前强制展示 TORQUEFIELD 自有 EULA。
  * 未同意（或许可证修订号变更）时阻止主菜单初始化并跳到 EULA 屏幕。
  */
 @Environment(EnvType.CLIENT)

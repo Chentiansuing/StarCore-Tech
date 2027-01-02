@@ -6,7 +6,7 @@ import java.lang.reflect.Method;
  * 1.2.1 prerelease 2 — SMTP API 反射桥接（可选前置，编译期零硬依赖）。
  *
  * <p>前置模组 SMTP Server API Addon 提供 {@code com.owner.smtpapi.SmtpApi}。
- * 本桥接用反射调用，因此即使玩家没装前置，StarCore Tech 也能独立加载运行，
+ * 本桥接用反射调用，因此即使玩家没装前置，TORQUEFIELD 也能独立加载运行，
  * 只是发送功能降级为 mailto。</p>
  */
 public final class SmtpBridge {

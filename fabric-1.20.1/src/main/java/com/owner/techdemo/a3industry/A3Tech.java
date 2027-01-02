@@ -10,7 +10,7 @@ import net.minecraft.world.PersistentState;
 import java.util.Arrays;
 
 /**
- * 1.3 Alpha 3 — StarCore Tech 独有科技树（世界级持久化）。
+ * 1.3 Alpha 3 — TORQUEFIELD 独有科技树（世界级持久化）。
  *
  * 与旧版 1.2 「研究台」完全独立：本科技树是 1.3 四网工业化进程的专属分支，
  * 以「研究点 RP」+「企业币」双重门控，RP 只能由研究装置真实消耗市电生成，
@@ -19,7 +19,7 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 68; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4 + Prerelease 2 重工业产线 4 + Prerelease 3 实用机械 4 + Prerelease 4 影像与绿石 4 + Prerelease 5 化工仓储电气 4 + Prerelease 6 化学与 SSAA 4 + 1.3 正式版 拉闸与交互 4 + 2.0 原型 1 重载运输 4 + 2.0 原型 2 实体铁路与多方块 4 + 2.0 原型 3 结构与光追 4
+    public static final int COUNT = 72; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4 + Prerelease 2 重工业产线 4 + Prerelease 3 实用机械 4 + Prerelease 4 影像与绿石 4 + Prerelease 5 化工仓储电气 4 + Prerelease 6 化学与 SSAA 4 + 1.3 正式版 拉闸与交互 4 + 2.0 原型 1 重载运输 4 + 2.0 原型 2 实体铁路与多方块 4 + 2.0 原型 3 结构与光追 4 + 2.0 原型 4 场物理 4
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
@@ -38,7 +38,8 @@ public final class A3Tech extends PersistentState {
             "rel_knife", "rel_protect", "rel_estop", "rel_interlock",
             "p20_traction", "p20_rail", "p20_logistics", "p20_braking",
             "p20b_entity", "p20b_network", "p20b_multiblock", "p20b_dispatch",
-            "p30_material", "p30_beam", "p30_stability", "p30_raytrace"
+            "p30_material", "p30_beam", "p30_stability", "p30_raytrace",
+            "tf4_gravity", "tf4_magnet", "tf4_seismic", "tf4_field"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
@@ -65,7 +66,9 @@ public final class A3Tech extends PersistentState {
             "可驾驶实体机车、货厢车钩与 Nadal 脱轨校核", "轨道图寻路、道岔分支与信号闭塞",
             "多方块结构引擎与整备库/轨道衡/铺设机/装车塔", "计轴器与调度终端自动发车",
             "9 种真实工程材料与型钢截面库", "弯曲剪切挠度与 1.2G+1.4Q 荷载组合",
-            "欧拉压杆屈曲与 2D 桁架有限元", "labPBR 光追材质与 CPU 软件路径追踪"
+            "欧拉压杆屈曲与 2D 桁架有限元", "labPBR 光追材质与 CPU 软件路径追踪",
+            "局部重力场与落体/单摆 SI 物理", "N52/电磁铁/超导磁体与洛伦兹力",
+            "隔震支座与调谐质量阻尼器抗震设计", "固定绳锚固/螺栓预紧/线缆压降与插口"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -135,8 +138,13 @@ public final class A3Tech extends PersistentState {
             "2.0 原型 3：解锁 I20a/H300/RC/GL24h 等 22 种真实承重构件与 9 种工程材料",
             "2.0 原型 3：解锁弯曲/剪切/挠度验算、1.2G+1.4Q 荷载组合与超载坍塌",
             "2.0 原型 3：解锁欧拉屈曲、2D 桁架有限元与地基沉降校核",
-            "2.0 原型 3：解锁 labPBR 光追材质、R 键 CPU 软件路径追踪预览"
+            "2.0 原型 3：解锁 labPBR 光追材质、R 键 CPU 软件路径追踪预览",
+            "2.0 原型 4：解锁重力板/重力升降机/重力仪，可调 0.2g~2.0g 局部重力",
+            "2.0 原型 4：解锁 N52/电磁铁/超导磁体/磁力夹具/霍尔传感器与励磁线圈",
+            "2.0 原型 4：解锁固定绳/螺丝/抗震结构/工业插口线缆与场发生器",
+            "2.0 原型 4：解锁场发生器合成重力与磁场并接入四网"
     };
+
     public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220, 280, 260, 340, 420,
             520, 560, 640, 760, 900, 1050, 1200, 1400, 1600, 1800, 2000, 2200,
             2400, 2600, 2800, 3000,
@@ -148,7 +156,8 @@ public final class A3Tech extends PersistentState {
             7200, 7400, 7600, 7800,
             8000, 8200, 8400, 8600,
             8800, 9000, 9200, 9400,
-            9600, 9800, 10000, 10200 };
+            9600, 9800, 10000, 10200,
+            10400, 10600, 10800, 11000 };
     public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000,
             18000, 16000, 22000, 30000, 38000, 42000, 50000, 65000, 80000, 95000, 110000, 130000,
             150000, 170000, 190000, 210000,
@@ -161,7 +170,8 @@ public final class A3Tech extends PersistentState {
             720000, 740000, 760000, 780000,
             800000, 820000, 840000, 860000,
             880000, 900000, 920000, 940000,
-            960000, 980000, 1000000, 1020000 };
+            960000, 980000, 1000000, 1020000,
+            1040000, 1060000, 1080000, 1100000 };
     public static final int[][] REQUIRES = {
             {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
             {3, 6}, {8, 1}, {9, 5}, {10, 7},
@@ -178,7 +188,8 @@ public final class A3Tech extends PersistentState {
             {45, 46}, {51, 39}, {51, 44}, {52, 53},
             {53, 45}, {56, 0}, {57, 12}, {56, 59},
             {59, 28}, {60, 57}, {60, 56}, {62, 61},
-            {0}, {64, 28}, {65, 64}, {66, 50}
+            {0}, {64, 28}, {65, 64}, {66, 50},
+            {43, 64}, {43, 66}, {65, 28}, {68, 69}
     };
 
     public double rp;
@@ -264,7 +275,7 @@ public final class A3Tech extends PersistentState {
 
     public String[] list() {
         String[] out = new String[COUNT + 2];
-        out[0] = "§b=== StarCore Tech 独有科技树 §7| §f" + Units.fmt(rp) + " RP §7| 已解锁 §f" + unlockCount + "/" + COUNT;
+        out[0] = "§b=== TORQUEFIELD 独有科技树 §7| §f" + Units.fmt(rp) + " RP §7| 已解锁 §f" + unlockCount + "/" + COUNT;
         for (int i = 0; i < COUNT; i++) {
             String mark = unlocked[i] ? "§a✔" : prereqsMet(i) ? "§e○" : "§c✖";
             String req = REQUIRES[i].length == 0 ? "无"

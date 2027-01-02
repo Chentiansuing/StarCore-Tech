@@ -11,7 +11,7 @@ import java.nio.file.Paths;
 import java.util.Properties;
 
 /**
- * 1.3-prerelease1 — StarCore Tech 自有最终用户许可证（EULA）状态存储。
+ * 1.3-prerelease1 — TORQUEFIELD 自有最终用户许可证（EULA）状态存储。
  *
  * <p>与 Minecraft 原版 eula.txt 完全独立，保存在
  * {@code config/starcoretech_eula.properties}。许可证修订号变更时会重新请求确认。
@@ -32,7 +32,7 @@ public final class SctEula {
                 }
             }
         } catch (Exception e) {
-            System.err.println("[StarCore Tech] EULA 状态读取失败: " + e.getMessage());
+            System.err.println("[TORQUEFIELD] EULA 状态读取失败: " + e.getMessage());
         }
         return p;
     }
@@ -41,10 +41,10 @@ public final class SctEula {
         try {
             Files.createDirectories(CONFIG.getParent());
             try (Writer w = Files.newBufferedWriter(CONFIG, StandardCharsets.UTF_8)) {
-                p.store(w, "StarCore Tech EULA & tutorial state");
+                p.store(w, "TORQUEFIELD EULA & tutorial state");
             }
         } catch (Exception e) {
-            System.err.println("[StarCore Tech] EULA 状态保存失败: " + e.getMessage());
+            System.err.println("[TORQUEFIELD] EULA 状态保存失败: " + e.getMessage());
         }
     }
 

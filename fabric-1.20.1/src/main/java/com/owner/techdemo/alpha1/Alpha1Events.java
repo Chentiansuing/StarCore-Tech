@@ -35,7 +35,7 @@ public final class Alpha1Events {
             com.owner.techdemo.command.StarCoreMainCommands.add(literal("starcore")
                     .then(literal("info").executes(ctx -> {
                         ServerCommandSource src = ctx.getSource();
-                        src.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.display()));
+                        src.sendMessage(Text.literal("§b[TORQUEFIELD] §f" + com.owner.techdemo.BuildInfo.display()));
                         src.sendMessage(Text.literal("§7内容: " + com.owner.techdemo.BuildInfo.BLOCKS + " 方块/物品 | "
                                 + com.owner.techdemo.BuildInfo.RECIPES + " 配方 | "
                                 + com.owner.techdemo.BuildInfo.LANGUAGES + " 语言 | Minecraft "
@@ -71,7 +71,7 @@ public final class Alpha1Events {
         // === 更新通知 ===
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             if (Alpha1Config.enableUpdateNotification) {
-                handler.player.sendMessage(Text.literal("§b[StarCore Tech] §f" + com.owner.techdemo.BuildInfo.VERSION
+                handler.player.sendMessage(Text.literal("§b[TORQUEFIELD] §f" + com.owner.techdemo.BuildInfo.VERSION
                         + " 已加载 — 输入 /starcoremain help 查看命令"), false);
             }
         });

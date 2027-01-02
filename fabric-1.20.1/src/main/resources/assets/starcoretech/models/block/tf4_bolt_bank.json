@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_bolt_bank_bottom",
+    "up": "starcoretech:block/tf4_bolt_bank_top",
+    "north": "starcoretech:block/tf4_bolt_bank_side",
+    "south": "starcoretech:block/tf4_bolt_bank",
+    "west": "starcoretech:block/tf4_bolt_bank_side",
+    "east": "starcoretech:block/tf4_bolt_bank_side"
+  }
+}

@@ -23,7 +23,7 @@ public class SctTutorialScreen extends Screen {
     private static final int LINE_H = 14;
 
     private static final String[] TITLES = {
-            "欢迎 · WCCE 纯科技",
+            "欢迎 · TF 纯科技",
             "三步上手 · 零门槛",
             "四网与 SI 单位",
             "命令与帮助"
@@ -33,7 +33,7 @@ public class SctTutorialScreen extends Screen {
             {
                     "§b" + BuildInfo.ALIAS + " — " + BuildInfo.TAGLINE,
                     "",
-                    "§fStarCore Tech 是纯科技与工业自动化大型模组：",
+                    "§fTORQUEFIELD 是纯科技与工业自动化大型模组：",
                     "  §a零魔法 · 零奇幻 · 零玄学§f，所有方块、配方与数值",
                     "  都落到真实工程原理与 SI 单位上。",
                     "",
@@ -92,7 +92,7 @@ public class SctTutorialScreen extends Screen {
     private int page = 0;
 
     public SctTutorialScreen() {
-        super(Text.literal("StarCore Tech · 游戏内教程"));
+        super(Text.literal("TORQUEFIELD · 游戏内教程"));
     }
 
     @Override
@@ -130,7 +130,7 @@ public class SctTutorialScreen extends Screen {
         ctx.fill(px + 1, py + 1, px + PANEL_W - 1, py + PANEL_H - 1, 0xFF1A2233);
         ctx.drawBorder(px, py, PANEL_W, PANEL_H, 0xFF3A5A88);
 
-        ctx.drawCenteredTextWithShadow(textRenderer, "§bStarCore Tech · 游戏内教程", width / 2, py + 12, 0xFFFFFF);
+        ctx.drawCenteredTextWithShadow(textRenderer, "§bTORQUEFIELD · 游戏内教程", width / 2, py + 12, 0xFFFFFF);
         ctx.drawCenteredTextWithShadow(textRenderer, "§7第 " + (page + 1) + " / " + TITLES.length
                 + " 页 · " + TITLES[page], width / 2, py + 28, 0x99AACC);
         ctx.fill(px + 20, py + 44, px + PANEL_W - 20, py + 45, 0xFF3A5A88);

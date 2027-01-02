@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/tf4_shear_key_bottom",
+    "up": "starcoretech:block/tf4_shear_key_top",
+    "north": "starcoretech:block/tf4_shear_key_side",
+    "south": "starcoretech:block/tf4_shear_key",
+    "west": "starcoretech:block/tf4_shear_key_side",
+    "east": "starcoretech:block/tf4_shear_key_side"
+  }
+}

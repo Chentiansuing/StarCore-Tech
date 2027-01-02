@@ -12,7 +12,7 @@ import java.util.LinkedHashMap;
 import static net.minecraft.server.command.CommandManager.literal;
 
 /**
- * 1.3 Alpha 4.1 — StarCore Tech 唯一命令总入口 {@code /starcoremain}。
+ * 1.3 Alpha 4.1 — TORQUEFIELD 唯一命令总入口 {@code /starcoremain}。
  *
  * <p>所有模块（含后续新增功能）通过 {@link #add(LiteralArgumentBuilder)} 挂接自己的命令子树，
  * 不再各自注册独立根命令。同名根/子节点会递归合并，避免 Brigadier 重复子节点异常。
@@ -47,7 +47,7 @@ public final class StarCoreMainCommands {
             LiteralCommandNode<ServerCommandSource> main = literal("starcoremain")
                     .requires(src -> true)
                     .executes(ctx -> {
-                        ctx.getSource().sendMessage(Text.literal("§b=== StarCore Tech 命令总入口 /starcoremain ==="));
+                        ctx.getSource().sendMessage(Text.literal("§b=== TORQUEFIELD 命令总入口 /starcoremain ==="));
                         ctx.getSource().sendMessage(Text.literal("§f版本 §a" + com.owner.techdemo.BuildInfo.display()));
                         ctx.getSource().sendMessage(Text.literal("§7已挂载 §f" + groupCount
                                 + " 个命令组 §7| 输入 §f/starcoremain help §7查看完整目录"));
@@ -61,7 +61,7 @@ public final class StarCoreMainCommands {
             main.addChild(UnifiedCommands.versionNode().build());
             main.addChild(UnifiedCommands.modulesNode().build());
             main.addChild(literal("about").executes(ctx -> {
-                ctx.getSource().sendMessage(Text.literal("§b=== StarCore Tech · WCCE — We Create and Cover Everything ==="));
+                ctx.getSource().sendMessage(Text.literal("§b=== TORQUEFIELD · TF — Real Steel, Real Fields ==="));
                 ctx.getSource().sendMessage(Text.literal("§f版本 §a" + com.owner.techdemo.BuildInfo.display()));
                 ctx.getSource().sendMessage(Text.literal("§f纯科技 · 零魔法 / 零奇幻 / 零玄学 · 全部机制与数值基于真实工程原理与 SI 单位"));
                 ctx.getSource().sendMessage(Text.literal("§f前置 §eSSAA 1.1-beta2（Jar-In-Jar 内嵌，缺失即崩溃）| 许可 Apache-2.0 / EULA 2"));

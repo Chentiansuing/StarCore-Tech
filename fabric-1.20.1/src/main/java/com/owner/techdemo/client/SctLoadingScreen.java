@@ -12,7 +12,7 @@ import java.util.List;
 
 /**
  * 1.3 Prerelease 6 — 注册加载动画。
- * 按真实 {@link RegistrationProgress} 阶段逐项点亮，带进度条与 WCCE 标语，可跳过。
+ * 按真实 {@link RegistrationProgress} 阶段逐项点亮，带进度条与 TF 标语，可跳过。
  */
 public class SctLoadingScreen extends Screen {
 
@@ -21,7 +21,7 @@ public class SctLoadingScreen extends Screen {
     private boolean finished = false;
 
     public SctLoadingScreen() {
-        super(Text.literal("StarCore Tech · 注册加载"));
+        super(Text.literal("TORQUEFIELD · 注册加载"));
     }
 
     @Override
@@ -57,9 +57,9 @@ public class SctLoadingScreen extends Screen {
         context.fill(px, py, px + panelW, py + 2, 0xFF4EC9A0);
         context.fill(px, py + 274, px + panelW, py + 276, 0xFF4EC9A0);
 
-        // 标题与 WCCE 标语
-        context.drawCenteredTextWithShadow(textRenderer, "§bStarCore Tech", cx, py + 18, 0xFFFFFF);
-        context.drawCenteredTextWithShadow(textRenderer, "§aWCCE — We Create and Cover Everything", cx, py + 36, 0xB8F4D8);
+        // 标题与 TF 标语
+        context.drawCenteredTextWithShadow(textRenderer, "§bTORQUEFIELD", cx, py + 18, 0xFFFFFF);
+        context.drawCenteredTextWithShadow(textRenderer, "§aTF — Real Steel, Real Fields", cx, py + 36, 0xB8F4D8);
         context.drawCenteredTextWithShadow(textRenderer,
                 "§7" + BuildInfo.VERSION + " · " + BuildInfo.display(), cx, py + 52, 0x9AA8B8);
 

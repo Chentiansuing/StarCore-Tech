@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "tf4_mode=0": {
+      "model": "starcoretech:block/tf4_guyline"
+    },
+    "tf4_mode=1": {
+      "model": "starcoretech:block/tf4_guyline"
+    },
+    "tf4_mode=2": {
+      "model": "starcoretech:block/tf4_guyline"
+    },
+    "tf4_mode=3": {
+      "model": "starcoretech:block/tf4_guyline"
+    }
+  }
+}
