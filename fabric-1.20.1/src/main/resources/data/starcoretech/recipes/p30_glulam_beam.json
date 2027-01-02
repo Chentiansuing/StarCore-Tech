@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    " L ",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:oak_log"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p30_glulam_beam",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "starcoretech:p30_cable_anchor",
+    "starcoretech:p30_damper",
+    "starcoretech:p30_deck_plate",
+    "starcoretech:p30_expansion_joint",
+    "starcoretech:p30_gusset_joint",
+    "starcoretech:p30_load_cell",
+    "starcoretech:p30_shs_column",
+    "starcoretech:p30_steel_beam",
+    "starcoretech:p30_steel_column",
+    "starcoretech:p30_tie_rod",
+    "starcoretech:p30_truss_diagonal"
+  ]
+}

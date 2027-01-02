@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_deck_plate_bottom",
+    "up": "starcoretech:block/p30_deck_plate_top",
+    "north": "starcoretech:block/p30_deck_plate_side",
+    "south": "starcoretech:block/p30_deck_plate",
+    "west": "starcoretech:block/p30_deck_plate_side",
+    "east": "starcoretech:block/p30_deck_plate_side"
+  }
+}

@@ -371,6 +371,12 @@ public class TechDemo implements ModInitializer {
         com.owner.techdemo.p20b.P20bEntities.register();
         com.owner.techdemo.p20b.P20bEvents.register();
 
+        // 2.0 原型 3: 真实物理结构 / 结构力学有限元 / labPBR 光追材质
+        com.owner.techdemo.p30struct.P30Blocks.register();
+        com.owner.techdemo.p30struct.P30BlockEntities.register();
+        com.owner.techdemo.p30struct.P30Items.register();
+        com.owner.techdemo.p30struct.P30Events.register();
+
         // 1.3 Prerelease 1: 游戏内教程（替代已移除的 Ponder）
         com.owner.techdemo.tutorial.SctTutorial.register();
 

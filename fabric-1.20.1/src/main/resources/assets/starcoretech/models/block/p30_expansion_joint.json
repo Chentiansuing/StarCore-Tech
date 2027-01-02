@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_expansion_joint_bottom",
+    "up": "starcoretech:block/p30_expansion_joint_top",
+    "north": "starcoretech:block/p30_expansion_joint_side",
+    "south": "starcoretech:block/p30_expansion_joint",
+    "west": "starcoretech:block/p30_expansion_joint_side",
+    "east": "starcoretech:block/p30_expansion_joint_side"
+  }
+}

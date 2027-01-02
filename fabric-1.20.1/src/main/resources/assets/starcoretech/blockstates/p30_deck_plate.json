@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "p30_stress=0": {
+      "model": "starcoretech:block/p30_deck_plate"
+    },
+    "p30_stress=1": {
+      "model": "starcoretech:block/p30_deck_plate"
+    },
+    "p30_stress=2": {
+      "model": "starcoretech:block/p30_deck_plate"
+    },
+    "p30_stress=3": {
+      "model": "starcoretech:block/p30_deck_plate"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "starcoretech:p30_concrete_footing",
+    "starcoretech:p30_glulam_beam",
+    "starcoretech:p30_glulam_column",
+    "starcoretech:p30_masonry_wall",
+    "starcoretech:p30_pile_cap",
+    "starcoretech:p30_rc_beam",
+    "starcoretech:p30_rc_column",
+    "starcoretech:p30_rc_slab",
+    "starcoretech:p30_shear_wall"
+  ]
+}

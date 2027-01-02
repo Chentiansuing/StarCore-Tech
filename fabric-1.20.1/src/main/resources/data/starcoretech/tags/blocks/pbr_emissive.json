@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "starcoretech:p30_load_cell",
+    "starcoretech:p30_strain_gauge",
+    "starcoretech:p30_struct_monitor"
+  ]
+}

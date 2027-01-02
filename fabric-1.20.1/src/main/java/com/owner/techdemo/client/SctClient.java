@@ -42,6 +42,10 @@ public class SctClient implements ClientModInitializer {
             new KeyBinding("key.starcoretech.about", InputUtil.Type.KEYSYM,
                     GLFW.GLFW_KEY_B, "category.starcoretech.main"));
 
+    private static final KeyBinding RT_KEY = KeyBindingHelper.registerKeyBinding(
+            new KeyBinding("key.starcoretech.rt", InputUtil.Type.KEYSYM,
+                    GLFW.GLFW_KEY_R, "category.starcoretech.main"));
+
     @Override
     public void onInitializeClient() {
         // Alpha 4: 注册多方块工厂 GUI 客户端界面
@@ -99,6 +103,9 @@ public class SctClient implements ClientModInitializer {
             }
             if (ABOUT_KEY.wasPressed()) {
                 client.setScreen(new SctAboutScreen());
+            }
+            if (RT_KEY.wasPressed() && client.player != null) {
+                client.setScreen(new SctRtPreviewScreen());
             }
         });
     }

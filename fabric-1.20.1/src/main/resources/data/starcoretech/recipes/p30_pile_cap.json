@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "WWW",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:stone"
+    }
+  },
+  "result": {
+    "item": "starcoretech:p30_pile_cap",
+    "count": 1
+  }
+}

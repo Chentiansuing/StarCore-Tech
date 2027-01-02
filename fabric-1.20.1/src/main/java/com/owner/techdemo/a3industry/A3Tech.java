@@ -19,7 +19,7 @@ import java.util.Arrays;
 public final class A3Tech extends PersistentState {
 
     public static final String KEY = "starcoretech_a3_tech";
-    public static final int COUNT = 64; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4 + Prerelease 2 重工业产线 4 + Prerelease 3 实用机械 4 + Prerelease 4 影像与绿石 4 + Prerelease 5 化工仓储电气 4 + Prerelease 6 化学与 SSAA 4 + 1.3 正式版 拉闸与交互 4 + 2.0 原型 1 重载运输 4 + 2.0 原型 2 实体铁路与多方块 4
+    public static final int COUNT = 68; // Alpha 3 首发 8 + Alpha 4 航天 4 + Alpha 5 深空 4 + Alpha 6 半导体 4 + Beta 1 闭环 4 + Beta 2 数字孪生 4 + Beta 4 机械传动 4 + Prerelease 2 重工业产线 4 + Prerelease 3 实用机械 4 + Prerelease 4 影像与绿石 4 + Prerelease 5 化工仓储电气 4 + Prerelease 6 化学与 SSAA 4 + 1.3 正式版 拉闸与交互 4 + 2.0 原型 1 重载运输 4 + 2.0 原型 2 实体铁路与多方块 4 + 2.0 原型 3 结构与光追 4
 
     public static final String[] IDS = {
             "a3i_precision", "a3i_combustion", "a3i_magneto", "a3i_metallurgy",
@@ -37,7 +37,8 @@ public final class A3Tech extends PersistentState {
             "pr6_screen", "pr6_salt", "pr6_chem", "pr6_ssaa",
             "rel_knife", "rel_protect", "rel_estop", "rel_interlock",
             "p20_traction", "p20_rail", "p20_logistics", "p20_braking",
-            "p20b_entity", "p20b_network", "p20b_multiblock", "p20b_dispatch"
+            "p20b_entity", "p20b_network", "p20b_multiblock", "p20b_dispatch",
+            "p30_material", "p30_beam", "p30_stability", "p30_raytrace"
     };
     public static final String[] NAMES = {
             "绿石精密传动", "高压内燃动力", "磁流体耦合", "分子级航空冶金",
@@ -62,7 +63,9 @@ public final class A3Tech extends PersistentState {
             "粘着牵引力、均衡速度与轴重", "重轨道岔与铁路信号联锁",
             "装车站/卸车机/称重桥与调度群控", "列车制动距离与弯道超高",
             "可驾驶实体机车、货厢车钩与 Nadal 脱轨校核", "轨道图寻路、道岔分支与信号闭塞",
-            "多方块结构引擎与整备库/轨道衡/铺设机/装车塔", "计轴器与调度终端自动发车"
+            "多方块结构引擎与整备库/轨道衡/铺设机/装车塔", "计轴器与调度终端自动发车",
+            "9 种真实工程材料与型钢截面库", "弯曲剪切挠度与 1.2G+1.4Q 荷载组合",
+            "欧拉压杆屈曲与 2D 桁架有限元", "labPBR 光追材质与 CPU 软件路径追踪"
     };
     public static final String[] DESCS = {
             "解锁精密伺服、电控模块与车架装配台",
@@ -128,7 +131,11 @@ public final class A3Tech extends PersistentState {
             "2.0 原型 2：解锁柴油/电力机车钥匙与货厢挂签，生成可驾驶实体列车与 27 格货厢",
             "2.0 原型 2：解锁轨道图寻路、道岔分支与信号闭塞，支持目的地自动发车",
             "2.0 原型 2：解锁结构钢框架与整备库/轨道衡/轨枕铺设机/装车塔多方块核心",
-            "2.0 原型 2：解锁计轴器、闭塞信号与调度终端，实现自动寻路发车"
+            "2.0 原型 2：解锁计轴器、闭塞信号与调度终端，实现自动寻路发车",
+            "2.0 原型 3：解锁 I20a/H300/RC/GL24h 等 22 种真实承重构件与 9 种工程材料",
+            "2.0 原型 3：解锁弯曲/剪切/挠度验算、1.2G+1.4Q 荷载组合与超载坍塌",
+            "2.0 原型 3：解锁欧拉屈曲、2D 桁架有限元与地基沉降校核",
+            "2.0 原型 3：解锁 labPBR 光追材质、R 键 CPU 软件路径追踪预览"
     };
     public static final int[] RP_COST = { 12, 20, 24, 32, 45, 40, 60, 80, 120, 150, 180, 220, 280, 260, 340, 420,
             520, 560, 640, 760, 900, 1050, 1200, 1400, 1600, 1800, 2000, 2200,
@@ -140,7 +147,8 @@ public final class A3Tech extends PersistentState {
             6400, 6600, 6800, 7000,
             7200, 7400, 7600, 7800,
             8000, 8200, 8400, 8600,
-            8800, 9000, 9200, 9400 };
+            8800, 9000, 9200, 9400,
+            9600, 9800, 10000, 10200 };
     public static final long[] COIN_COST = { 150, 300, 420, 650, 1100, 900, 1600, 2400, 4500, 6000, 8000, 12000,
             18000, 16000, 22000, 30000, 38000, 42000, 50000, 65000, 80000, 95000, 110000, 130000,
             150000, 170000, 190000, 210000,
@@ -152,7 +160,8 @@ public final class A3Tech extends PersistentState {
             640000, 660000, 680000, 700000,
             720000, 740000, 760000, 780000,
             800000, 820000, 840000, 860000,
-            880000, 900000, 920000, 940000 };
+            880000, 900000, 920000, 940000,
+            960000, 980000, 1000000, 1020000 };
     public static final int[][] REQUIRES = {
             {}, {0}, {0}, {1}, {2, 3}, {3}, {2, 5}, {4, 6},
             {3, 6}, {8, 1}, {9, 5}, {10, 7},
@@ -168,7 +177,8 @@ public final class A3Tech extends PersistentState {
             {43, 28}, {48, 0}, {49, 12}, {50, 47},
             {45, 46}, {51, 39}, {51, 44}, {52, 53},
             {53, 45}, {56, 0}, {57, 12}, {56, 59},
-            {59, 28}, {60, 57}, {60, 56}, {62, 61}
+            {59, 28}, {60, 57}, {60, 56}, {62, 61},
+            {0}, {64, 28}, {65, 64}, {66, 50}
     };
 
     public double rp;

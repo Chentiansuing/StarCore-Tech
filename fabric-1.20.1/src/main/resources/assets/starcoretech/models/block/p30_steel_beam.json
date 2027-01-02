@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_steel_beam_bottom",
+    "up": "starcoretech:block/p30_steel_beam_top",
+    "north": "starcoretech:block/p30_steel_beam_side",
+    "south": "starcoretech:block/p30_steel_beam",
+    "west": "starcoretech:block/p30_steel_beam_side",
+    "east": "starcoretech:block/p30_steel_beam_side"
+  }
+}

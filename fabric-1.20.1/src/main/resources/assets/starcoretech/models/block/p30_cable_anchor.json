@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_cable_anchor_bottom",
+    "up": "starcoretech:block/p30_cable_anchor_top",
+    "north": "starcoretech:block/p30_cable_anchor_side",
+    "south": "starcoretech:block/p30_cable_anchor",
+    "west": "starcoretech:block/p30_cable_anchor_side",
+    "east": "starcoretech:block/p30_cable_anchor_side"
+  }
+}

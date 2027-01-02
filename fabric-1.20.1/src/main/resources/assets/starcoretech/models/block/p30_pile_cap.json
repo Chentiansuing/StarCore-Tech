@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_pile_cap_bottom",
+    "up": "starcoretech:block/p30_pile_cap_top",
+    "north": "starcoretech:block/p30_pile_cap_side",
+    "south": "starcoretech:block/p30_pile_cap",
+    "west": "starcoretech:block/p30_pile_cap_side",
+    "east": "starcoretech:block/p30_pile_cap_side"
+  }
+}

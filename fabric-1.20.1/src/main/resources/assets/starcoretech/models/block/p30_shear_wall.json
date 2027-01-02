@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_shear_wall_bottom",
+    "up": "starcoretech:block/p30_shear_wall_top",
+    "north": "starcoretech:block/p30_shear_wall_side",
+    "south": "starcoretech:block/p30_shear_wall",
+    "west": "starcoretech:block/p30_shear_wall_side",
+    "east": "starcoretech:block/p30_shear_wall_side"
+  }
+}

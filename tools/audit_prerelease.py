@@ -42,6 +42,9 @@ for v in versions:
 
     # 孤儿纹理（无 blockstate 且未被任何模型引用）
     for name in sorted(textures - blockstates - referenced):
+        # labPBR / Iris 光追材质贴图由着色器按后缀自动加载，不出现在模型 JSON 中
+        if name.endswith(("_s", "_n", "_e")):
+            continue
         if name not in ("corp_coin","uranium_ore_item","enriched_uranium","fuel_rod_item","corp_seal",
                         "corp_contract","corp_badge","corp_stock","corp_bond","corp_briefcase",
                         "portal_key","nanite",

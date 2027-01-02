@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "starcoretech:block/p30_strain_gauge_bottom",
+    "up": "starcoretech:block/p30_strain_gauge_top",
+    "north": "starcoretech:block/p30_strain_gauge_side",
+    "south": "starcoretech:block/p30_strain_gauge",
+    "west": "starcoretech:block/p30_strain_gauge_side",
+    "east": "starcoretech:block/p30_strain_gauge_side"
+  }
+}
